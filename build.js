@@ -819,7 +819,7 @@ function buildProjects() {
     page({
       title: `Projeler | Referans Listesi | ${site.name}`,
       description:
-        "Metropol İstanbul, Zorlu Center, Emaar Square, Medine Havalimanı, İFM VakıfBank ve Ziraat Bankası, Address Hotel İstanbul ve endüstriyel tesisler dahil referans projelerimiz.",
+        "İFM VakıfBank, İFM Ziraat Bankası ve Address Hotel İstanbul projelerimiz; Metropol İstanbul, Zorlu Center ve Emaar Square'de görev almış mühendislik kadromuz.",
       path: "/projeler/",
       body,
       crumbs: [["Projeler"]],
@@ -902,8 +902,8 @@ function buildProjects() {
     emit(
       `/projeler/${p.slug}/`,
       page({
-        title: `${p.name} — ${p.subtitle} | ${site.name}`,
-        description: p.summary,
+        title: p.seoTitle || `${p.name} — ${p.subtitle} | ${site.name}`,
+        description: p.description || p.summary,
         path: `/projeler/${p.slug}/`,
         body: pbody,
         crumbs: [["Projeler", "/projeler/"], [p.name]],
@@ -960,7 +960,7 @@ function buildAbout() {
     page({
       title: `Hakkımızda | ${site.name}`,
       description:
-        "MBO Yapı Sistem; AVM, rezidans, otel ve endüstriyel tesisler için elektrik, mekanik ve zayıf akım sistemlerinde tasarım, uygulama ve devreye alma hizmetleri sunan mühendislik ve taahhüt firmasıdır.",
+        "AVM, otel, ofis ve endüstriyel tesislerde elektrik, mekanik ve zayıf akım sistemleri: tasarım, uygulama, devreye alma ve bakım. MBO Yapı Sistem hakkında.",
       path: "/hakkimizda/",
       body,
       crumbs: [["Hakkımızda"]],
@@ -1424,8 +1424,8 @@ function buildDocuments() {
     emit(
       `/dokuman-merkezi/${a.slug}/`,
       page({
-        title: `${a.title} | ${site.name}`,
-        description: a.summary,
+        title: a.seoTitle || `${a.title} | ${site.name}`,
+        description: a.description || a.summary,
         path: `/dokuman-merkezi/${a.slug}/`,
         body: abody,
         crumbs: [["Doküman Merkezi", "/dokuman-merkezi/"], [a.title]],
@@ -1600,7 +1600,7 @@ function buildForms() {
     emit(
       `/dokuman-merkezi/formlar/${f.slug}/`,
       page({
-        title: `${f.title} | ${site.name}`,
+        title: f.seoTitle || `${f.title} | ${site.name}`,
         description: f.summary,
         path: `/dokuman-merkezi/formlar/${f.slug}/`,
         body,

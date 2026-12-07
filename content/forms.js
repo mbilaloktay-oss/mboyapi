@@ -17,6 +17,7 @@
 export const forms = [
   {
     slug: "elektrik-tesisati-devreye-alma-kontrol-listesi",
+    seoTitle: "Elektrik Tesisatı Test ve Devreye Alma Listesi | MBO",
     code: "MBO-F-01",
     rev: "Rev. 1",
     topic: "Devreye alma",
@@ -164,6 +165,7 @@ export const forms = [
 
   {
     slug: "yangin-algilama-devreye-alma-test-formu",
+    seoTitle: "Yangın Algılama Devreye Alma ve Senaryo Test Formu | MBO",
     code: "MBO-F-03",
     rev: "Rev. 1",
     topic: "Yangın güvenliği",
@@ -237,6 +239,7 @@ export const forms = [
 
   {
     slug: "periyodik-bakim-kontrol-formu",
+    seoTitle: "Periyodik Bakım Kontrol Formu: Elektrik ve Mekanik | MBO",
     code: "MBO-F-04",
     rev: "Rev. 1",
     topic: "Bakım ve işletme",
@@ -307,6 +310,7 @@ export const forms = [
 
   {
     slug: "as-built-isletmeye-devir-dosyasi",
+    seoTitle: "As-Built ve İşletmeye Devir Dosyası Listesi | MBO",
     code: "MBO-F-05",
     rev: "Rev. 1",
     topic: "İşletmeye devir",

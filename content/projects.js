@@ -4,6 +4,8 @@
 export const projects = [
   {
     slug: "metropol-istanbul",
+    seoTitle: "Metropol İstanbul — AVM ve Rezidans Kompleksi | MBO",
+    description: "Metropol İstanbul AVM, rezidans ve ofis bloklarında teknik ofis ve saha koordinasyonunda görev almış mühendislik kadromuzun deneyimi.",
     index: "01",
     name: "Metropol İstanbul",
     subtitle: "AVM & Rezidans Kompleksi",
@@ -33,6 +35,7 @@ export const projects = [
 
   {
     slug: "zorlu-center",
+    description: "Zorlu Center AVM altyapısında elektrik ve mekanik sistemlerin keşif, metraj ve dizayn çalışmalarında görev almış mühendislik kadromuzun deneyimi.",
     index: "02",
     name: "Zorlu Center",
     subtitle: "Karma Kullanım Projesi",
@@ -62,6 +65,7 @@ export const projects = [
 
   {
     slug: "emaar-square",
+    description: "Emaar Square alışveriş merkezi ve otel projesinde, uygulama ve devreye alma aşamalarında teknik sorumluluk üstlenmiş mühendislik kadromuzun deneyimi.",
     index: "03",
     name: "Emaar Square",
     subtitle: "Alışveriş Merkezi ve Otel",
@@ -91,6 +95,8 @@ export const projects = [
 
   {
     slug: "medine-havalimani",
+    seoTitle: "Medine Havalimanı — HBMS ve Mekanik Otomasyon | MBO",
+    description: "Medine Havalimanı terminalinde HBMS ve mekanik otomasyonun uygulama ve devreye alma çalışmalarında şantiye şefi olarak görev almış mühendislik kadromuz.",
     index: "04",
     name: "Medine Havalimanı",
     subtitle: "HBMS & Mekanik Otomasyon",
@@ -108,6 +114,8 @@ export const projects = [
 
   {
     slug: "ifm-vakifbank",
+    seoTitle: "İFM VakıfBank — Elektrik Kesin Hesap Çalışmaları | MBO",
+    description: "İstanbul Finans Merkezi VakıfBank projesinde yüklenici adına elektrik as-built çizimleri, hakediş birleştirme ve kesin hesap dosyalarının yönetimi.",
     index: "05",
     name: "İFM VakıfBank",
     subtitle: "Elektrik Kesin Hesap Çalışmaları",
@@ -137,6 +145,8 @@ export const projects = [
 
   {
     slug: "ifm-ziraat-bankasi",
+    seoTitle: "İFM Ziraat Bankası — Elektrik ve Mekanik Projeler | MBO",
+    description: "İFM Ziraat Bankası başkanlık katlarında elektrik ve mekanik uygulama projeleri, sahaya uygun as-built çizimleri ve teknik dokümantasyon.",
     index: "06",
     name: "İFM Ziraat Bankası",
     subtitle: "Başkanlık Katları Elektrik & Mekanik Projeler",
@@ -166,6 +176,8 @@ export const projects = [
 
   {
     slug: "address-hotel-istanbul",
+    seoTitle: "Address Hotel İstanbul — Elektrik Taahhüt İşleri | MBO",
+    description: "Address Hotel İstanbul'da otelin 23 katındaki elektrik tesisat işlerinin saha uygulamasında teknik sorumluluk: oda, koridor, ortak alan ve teknik hacimler.",
     index: "07",
     name: "Address Hotel İstanbul",
     subtitle: "Elektrik Taahhüt İşleri",
@@ -195,6 +207,8 @@ export const projects = [
 
   {
     slug: "restoran-kafe-projeleri",
+    seoTitle: "Restoran ve Kafe Projeleri — Elektrik ve Mekanik | MBO",
+    description: "Big Chefs ve The House Cafe dahil restoran ve kafe projelerinde mutfak, bar, salon ve teras alanlarının güç, aydınlatma, havalandırma ve zayıf akım sistemleri.",
     index: "08",
     name: "Restoran & Kafe Projeleri",
     subtitle: "Elektrik, Mekanik ve İnce İşler",
@@ -224,6 +238,8 @@ export const projects = [
 
   {
     slug: "magaza-perakende-alanlari",
+    seoTitle: "Mağaza ve Perakende Fit-Out — Elektrik ve Mekanik | MBO",
+    description: "AVM içi ve cadde mağazalarında elektrik ve mekanik fit-out: aydınlatma, priz-data altyapısı, VRV/VRF bağlantıları ve yangın-zayıf akım entegrasyonu.",
     index: "09",
     name: "Mağaza ve Perakende Alanları",
     subtitle: "Fit-Out Elektrik & Mekanik",
@@ -241,6 +257,8 @@ export const projects = [
 
   {
     slug: "ofis-yonetim-katlari",
+    seoTitle: "Ofis ve Yönetim Katları — Elektrik, Mekanik, BMS | MBO",
+    description: "Kurumsal ofis ve yönetim katlarında esnek yerleşime uygun priz-data, aydınlatma, iklimlendirme ve BMS entegrasyonu: elektrik, mekanik ve otomasyon.",
     index: "10",
     name: "Ofis & Yönetim Katları",
     subtitle: "Elektrik, Mekanik ve Otomasyon",
@@ -258,6 +276,8 @@ export const projects = [
 
   {
     slug: "catering-tesisleri",
+    seoTitle: "Catering Tesisleri — Elektrik ve Mekanik Sistemler | MBO",
+    description: "Toplu yemek üretim tesislerinde mutfak, soğuk depo, hazırlık ve pişirme alanlarının elektrik ve mekanik altyapısı: güç, havalandırma ve otomasyon.",
     index: "11",
     name: "Catering Tesisleri",
     subtitle: "Elektrik & Mekanik Sistemler",
@@ -275,6 +295,8 @@ export const projects = [
 
   {
     slug: "biyolojik-aritma-tesisleri",
+    seoTitle: "Biyolojik Arıtma Tesisleri — Elektrik ve Otomasyon | MBO",
+    description: "Biyolojik atıksu arıtma tesislerinde pompa, blower ve karıştırıcıların elektrik, enstrümantasyon ve mekanik altyapısı; MCC panoları ve otomasyon.",
     index: "12",
     name: "Biyolojik Arıtma Tesisleri",
     subtitle: "Elektrik, Enstrümantasyon & Mekanik",

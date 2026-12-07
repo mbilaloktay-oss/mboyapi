@@ -365,6 +365,7 @@ export const systems = [
     index: "03.1",
     title: "Elektrikli Araç Şarj",
     pageTitle: "Elektrikli Araç Şarj Sistemleri: Site, İş Yeri ve Otopark",
+    seoTitle: "Elektrikli Araç Şarj: Site, İş Yeri ve Otopark | MBO",
     summary:
       "Konut, site, iş yeri ve otoparklar için elektrikli araç şarj ünitelerini keşiften devreye almaya kadar kuruyoruz.",
     description:

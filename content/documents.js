@@ -53,6 +53,7 @@ export const templatesDisclaimer =
 export const articles = [
   {
     slug: "shop-drawing-uygulama-projesi-nedir",
+    seoTitle: "Shop Drawing Nedir? Uygulama Projesinin Etkisi | MBO",
     date: "2026-09-15",
     topic: "Proje ve tasarım",
     title: "Shop-Drawing Nedir? Uygulama Projesi Sahada Neyi Değiştirir?",
@@ -79,6 +80,7 @@ export const articles = [
 
   {
     slug: "devreye-alma-commissioning-sureci",
+    seoTitle: "Commissioning Nedir? Tesisi Kontrollü İşletmeye Almak | MBO",
     date: "2026-09-15",
     topic: "Devreye alma",
     title: "Devreye Alma (Commissioning): Bir Tesis Nasıl Kontrollü İşletmeye Alınır?",
@@ -106,6 +108,8 @@ export const articles = [
 
   {
     slug: "ev-sarj-unitesi-kurulumu",
+    seoTitle: "Konutta EV Şarj Ünitesi Kurulumu: Bilmeniz Gerekenler | MBO",
+    description: "Konutta elektrikli araç şarj ünitesi kurulumu: mevcut elektrik altyapısının kapasitesi, kaçak akım koruması ve bina tipine göre doğru çözüm.",
     date: "2026-08-27",
     topic: "Elektrikli araç şarjı",
     title: "Konutlarda Elektrikli Araç Şarj Ünitesi Kurulumu: Bilmeniz Gerekenler",
@@ -133,6 +137,7 @@ export const articles = [
 
   {
     slug: "gunes-enerjisi-aku-jenerator",
+    seoTitle: "Güneş Enerjisi, Akü ve Jeneratör: Hibrit Sistem | MBO",
     date: "2026-08-27",
     topic: "Enerji ve depolama",
     title: "Güneş Enerjisi + Akü + Jeneratör: Kesintisiz ve Sürdürülebilir Enerji Çözümü",
@@ -158,6 +163,8 @@ export const articles = [
 
   {
     slug: "panolar-yangin-algilama-gazli-sondurme",
+    seoTitle: "Panolar, Yangın Algılama ve Gazlı Söndürme | MBO Yapı Sistem",
+    description: "Elektrik altyapısı ne kadar iyi tasarlanmış olursa olsun, doğru pano sistemleri ve yangın güvenliği önlemleri olmadan bina tam anlamıyla güvenli sayılmaz.",
     date: "2026-08-27",
     topic: "Pano ve yangın güvenliği",
     title: "Elektrik Panoları, Yangın Algılama ve Gazlı Söndürme Sistemleri: Bina Güvenliğinin Temeli",
