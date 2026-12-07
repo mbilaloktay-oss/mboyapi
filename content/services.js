@@ -6,34 +6,121 @@ export const services = [
   {
     slug: "elektrik-taahhut-guc-sistemleri",
     index: "01",
-    title: "Elektrik Taahhüt & Zayıf Akım",
-    pageTitle: "Elektrik Taahhüt ve Kesintisiz Güç Sistemleri",
+    title: "Elektrik Taahhüt ve Güç Sistemleri",
+    pageTitle: "Elektrik Taahhüt ve Güç Sistemleri",
+    seoTitle: "Elektrik Taahhüt ve Güç Sistemleri | MBO Yapı Sistem",
+    description:
+      "AG dağıtım, pano, kompanzasyon, aydınlatma, topraklama ve yedek güç entegrasyonu: kapsamı ve arayüzleri yazılı, testleri kayıtlı uygulama. MBO Yapı Sistem.",
     summary:
-      "Mimari projeyle koordineli olarak; AG güç dağıtımı, kesintisiz enerji (UPS) ve tüm zayıf akım (Yangın, CCTV, Data) sistemlerini anahtar teslim kuruyoruz.",
+      "AG dağıtım, pano, kompanzasyon, aydınlatma, topraklama ve yedek güç entegrasyonu: kapsamı ve arayüzleri yazılı, testleri kayıtlı uygulama.",
     lead:
-      "Her tesisin kalbi, kesintisiz ve güvenli enerji altyapısıdır. MBO Yapı Sistem olarak, dizayn ofislerden gelen konsept elektrik projelerini sahanın dinamiklerine uygun uygulama projelerine (Shop-Drawing) çeviriyor; otel, finans merkezi ve endüstriyel tesislerin güç altyapılarını test ve kabul kriterleriyle hayata geçiriyoruz. Butik projelerde (Fit-Out) ise yük hesaplamalarından as-built teslimine kadar uçtan uca taahhüt hizmeti sunuyoruz.",
-    points: [
-      {
-        term: "Uygulama Mühendisliği ve Koordinasyon",
-        text:
-          "Mekanik ve mimari gruplarla sahada oluşabilecek çakışmaları (clash) önceden tespit ederek; pano dizaynları ve kablo taşıma (tava/busbar) güzergahlarının optimize edilmesi.",
-      },
-      {
-        term: "AG ve Dağıtım Sistemleri",
-        text:
-          "Projede esas alınan standart ve şartnamelere göre ana/tali dağıtım panoları ve kompanzasyon sistemlerinin kurulumu.",
-      },
-      {
-        term: "Kesintisiz Enerji (UPS & Jeneratör)",
-        text:
-          "Data center, hastane ve finans merkezleri gibi kritik tesisler için hayati önem taşıyan senkron jeneratör senaryoları ile yedekli UPS altyapılarının entegrasyonu.",
-      },
-      {
-        term: "Aydınlatma ve Otomasyon Entegrasyonu",
-        text:
-          "İç/dış aydınlatma armatürlerinin montajı, KNX/DALI gibi aydınlatma otomasyon sistemlerinin altyapı kurulumu ve acil durum senaryolarının devreye alınması.",
-      },
+      "Binanın elektrik altyapısında tasarımdan devreye almaya tek muhatap oluyoruz: AG dağıtımı, panoları, aydınlatmayı, topraklamayı ve yedek güç entegrasyonunu kuruyor, test edip kayıtlarıyla teslim ediyoruz. Kapsamı ve diğer disiplinlerle sınırı işe başlamadan yazarız; küçük işleri kendi ekibimizle, büyük işleri alt yüklenicilerle yapar, uygulamayı biz yönetiriz. Zayıf akım, yangın ve güvenlik sistemleri için: BMS, Zayıf Akım ve Yangın Güvenliği.",
+    blocks: [
+      { t: "h2", x: "Ne zaman çağrılırız?" },
+      { t: "ul", x: [
+        "Yeni bir yapıda AG dağıtım, pano ve aydınlatma işlerini kapsamı yazılı tek bir yükleniciye vermek istiyorsanız",
+        "Ana yüklenici olarak elektrik paketini mekanik, otomasyon ve yangın arayüzleriyle birlikte devretmek istiyorsanız",
+        "Tadilat ya da yeni yükler (EV şarj, güneş, jeneratör) için mevcut tesisatın yeniden ele alınması gerekiyorsa",
+        "Reaktif enerji bedeli, ısınan pano ya da sık açan koruma gibi sorunlar ölçümle çözülmek isteniyorsa",
+      ] },
+      { t: "h2", x: "Kapsam" },
+      { t: "table", head: ["Kalem", "Kapsam"], rows: [
+        ["AG dağıtım ve tesisat", "Ana ve tali dağıtım hatları, kablo taşıma sistemleri, kuvvet ve priz tesisatı, mekanik cihaz beslemeleri"],
+        ["Dağıtım panoları ve MCC", "Ana, kat ve tali panolar; motor kontrol (MCC) panoları: seçim, FAT, montaj ve devreye alma (Pano Çözümleri)"],
+        ["Kompanzasyon", "Enerji analizörüyle ölçüm, kademe ve reaktör kararı, kurulum ve röle ayarları (Pano Çözümleri)"],
+        ["Aydınlatma ve aydınlatma kontrolü", "Genel ve acil aydınlatma; KNX ve DALI altyapısının kurulumu ve devreye alınması. Programlamayı proje bazlı entegratör yapar; testleri biz planlar ve kayda alırız"],
+        ["Topraklama ve paratoner", "Topraklama tesisi, eş potansiyel bağlantıları, paratoner tesisatı ve kabul ölçümleri"],
+        ["Jeneratör, ATS ve UPS entegrasyonu", "Kritik yüklerin ayrı panoda toplanması, ATS geçiş senaryosu, UPS beslemeleri ve geçiş testleri (Enerji Sürekliliği)"],
+        ["Güneş paneli ve akü", "Pano bağlantısı, koruma ve kesintide besleme senaryosu; villalarda Yeşil Evler (Enerji Sürekliliği)"],
+        ["EV şarj", "Bağlantı gücü ve kablo hesabı, ayrı devre ve kaçak akım koruması, yük yönetimi (Enerji Sürekliliği)"],
+        ["Enerji ölçümü", "Enerji analizörleri ve izleme altyapısı; ölçüme dayalı verimlilik raporu"],
+        ["Dağıtım şirketi süreçleri", "Bağlantı, güç artırımı ve enerjilendirme başvuruları: belgeler yetkili müellif mühendislerle hazırlanır, takibini biz yürütürüz"],
+      ] },
+      { t: "h2", x: "Arayüzler: kim neyi sağlar, nerede biter" },
+      { t: "p", x: "Arayüzleri teklifte satır satır yazarız; tipik ayrım aşağıdadır, kesin sınır şartname ve sözleşmeyle netleşir." },
+      { t: "table", head: ["Arayüz", "Elektrik tarafında biz", "Karşı taraf", "Sınır"], rows: [
+        ["Mekanik", "Cihaz ve mekanik pano beslemeleri; MCC bizdeyse motor güç ve kumanda bağlantıları", "Cihaz montajı, cihaz içi kablaj, üretici devreye alması", "Cihaz panosu ya da motor klemensi"],
+        ["BMS ve otomasyon", "DDC (SBS) pano beslemeleri; panolarda durum, arıza ve ölçüm sinyalleri", "Nokta listesi, kontrolör programlaması, grafik ekranlar", "Pano klemensi ya da haberleşme portu"],
+        ["Yangın algılama ve söndürme", "Panel beslemeleri; yangın sinyaliyle kesilecek ya da çalışacak devreler", "Algılama ve söndürme sistemi, yangın matrisi", "Matristeki her çıkışın kontağı"],
+        ["Zayıf akım", "Kabin ve sistem beslemeleri, topraklama barası, güç ve data güzergâhlarının ayrılması", "Kablolama, cihazlar ve testleri", "Kabin besleme girişi"],
+        ["Mimari", "Pano odası, şaft, tavan ve cihaz yerleşimi ihtiyaçları", "Mekânların yapımı, asma tavan ve nişler", "Mimari projeyle koordineli onaylı plan"],
+      ] },
+      { t: "h2", x: "Test ve kabul" },
+      { t: "p", x: "İzolasyon, döngü empedansı, termal ve enerji ölçümlerini kendi cihazlarımızla yaparız." },
+      { t: "ul", x: [
+        "**FAT:** panolar sevkiyattan önce imalatçı atölyesinde kablaj ve fonksiyon kontrolünden geçer.",
+        "**Saha ölçümleri:** izolasyon, süreklilik, döngü empedansı ve kaçak akım testleri; topraklama ölçümü.",
+        "**Fonksiyon testleri:** koruma ayarları, kompanzasyon kademeleri, ATS ve UPS geçişleri, aydınlatma senaryoları ve acil aydınlatma.",
+        "**Termal kontrol:** Panolar yük altındayken termal kamerayla taranır; ısınan bağlantı ve elemanlar arıza ya da yangına dönüşmeden tespit edilir, bulgular fotoğraflı raporla önceliklendirilir.",
+        "**Entegre testler:** elektrik kesintisi, jeneratöre geçiş ve yangın senaryolarında sistemlerin birlikte çalışması ilgili taraflarla doğrulanır.",
+      ] },
+      { t: "p", x: "Test seviyeleri ve kabul düzeninin ayrıntısı: Test, Devreye Alma ve QA/QC." },
+      { t: "h2", x: "Nasıl çalışıyoruz" },
+      { t: "ol", x: [
+        "**Keşif ve doküman incelemesi:** projeler, şartname, yük listesi ve mevcut tesisat incelenir; gerekirse enerji analizörüyle ölçüm yapılır. Teslim: ön değerlendirme notu ve eksik bilgi listesi.",
+        "**Kapsam ve arayüzler:** kalemler, sınırlar ve kabul kriterleri yazılır. Teslim: kapsam tablosu ve arayüz listesi.",
+        "**Uygulama projesi ve malzeme onayı:** uygulama projesi, imalat çizimleri ve pano şemaları hazırlanır, malzemeler onaya sunulur. Teslim: onaylı çizimler ve malzeme onay dosyaları.",
+        "**Uygulama:** küçük işlerde kendi ekibimiz, büyük işlerde alt yüklenicilerimiz çalışır; saha kontrollerini biz yaparız. Teslim: ilerleme raporları ve saha kontrol formları.",
+        "**Test ve devreye alma:** FAT, saha ölçümleri, fonksiyon ve entegre testler yapılır. Teslim: test formları, ölçüm kayıtları ve açık madde listesi.",
+        "**Kabul ve teslim:** açık maddeler kapatılır, işletme ekibi bilgilendirilir. Teslim: teslim dosyası ve kabul tutanağı.",
+      ] },
+      { t: "h2", x: "Teslim dosyası" },
+      { t: "ul", x: [
+        "As-built çizimler, pano tek hat şemaları ve devre listeleri",
+        "FAT tutanakları ve saha ölçüm formları",
+        "Koruma, kompanzasyon rölesi ve ATS ayar listeleri",
+        "Yük altında termal tarama raporu",
+        "Malzeme onay dosyaları ve üretici dokümanları",
+        "Açık madde listesi, kabul tutanağı ve eğitim kaydı",
+      ] },
+      { t: "h2", x: "Sizden beklediklerimiz" },
+      { t: "ul", x: [
+        "Güncel mimari ve elektrik projeleri, şartname ve varsa yük listesi",
+        "Bağlantı gücü, abonelik bilgisi ve son dönem faturalar",
+        "Diğer disiplinlerin kapsam sınırları ve sorumluları",
+        "Çalışma ve enerji kesme izinleri; kabulü onaylayacak kişinin belirlenmesi",
+      ] },
+      { t: "h2", x: "Kapsam dışı" },
+      { t: "ul", x: [
+        "OG ve trafo merkezi kurulumu; OG tarafındaki yetkili firmayla arayüzü biz koordine ederiz",
+        "Proje imzası ve müelliflik",
+        "Yasal periyodik kontroller ve belgeleri",
+        "Üretici servis işlemleri",
+      ] },
+      { t: "h2", x: "Deneyim" },
+      { t: "ul", x: [
+        "MBO projesi: Address Hotel İstanbul, elektrik taahhüt işleri: saha uygulamasında teknik sorumluluk.",
+        "MBO projesi: İFM VakıfBank, elektrik kesin hesap çalışmaları (yüklenici adına): kesin hesap ve dokümantasyon yönetimi.",
+        "Önceki görevler: Emaar Square projesinde uygulama ve devreye almada teknik sorumlulukla, Metropol İstanbul projesinde teknik ofis ve saha koordinasyonunda görev almış mühendislik kadromuz, arayüzleri ve test planını uygulama başlamadan yazılı hâle getirir.",
+      ] },
     ],
+    faq: [
+      { q: "OG ve trafo merkezi kurulumu yapıyor musunuz?", a: "Hayır. AG tarafında çalışırız; OG tesisini kuran yetkili firmayla trafo çıkışı, ana pano girişi ve enerjilendirme takvimini koordine ederiz." },
+      { q: "Panoları siz mi üretiyorsunuz?", a: "Hayır. Panolar anlaşmalı imalatçı atölyesinde üretilir ve sevkiyattan önce fabrika kabul testinden (FAT) geçer; kurulum ve devreye almayı ekibimiz yürütür." },
+      { q: "Elektrik ruhsat projesini siz mi imzalıyorsunuz?", a: "Hayır. Elektrik ruhsat projesini yetkili müellif mühendislerle hazırlar, koordinasyonunu yürütürüz; projeyi müellif imzalar. Ayrıntı: Ruhsat Projeleri." },
+      { q: "Teklif için hangi bilgiler gerekir?", a: "Projeler ya da tek hat şeması, yük listesi, bağlantı gücü, işin aşaması, hedef takvim ve sahadaki diğer taraflar." },
+    ],
+    related: [
+      { label: "Pano Çözümleri", href: "/sistemler/pano-cozumleri/" },
+      { label: "Enerji Sürekliliği", href: "/sistemler/enerji-surekliligi/" },
+      { label: "Ruhsat Projeleri", href: "/hizmetler/ruhsat-projeleri/" },
+      { label: "Test, Devreye Alma ve QA/QC", href: "/hizmetler/test-devreye-alma/" },
+      { label: "BMS, Zayıf Akım ve Yangın Güvenliği", href: "/hizmetler/bms-zayif-akim-yangin-guvenligi/" },
+      { label: "Kompanzasyon Panosu: İşletmeler İçin Karar Rehberi", href: "/dokuman-merkezi/kompanzasyon-panosu-karar-rehberi/" },
+      { label: "MCC Panosu: Proje ve Sipariş Öncesi Kontrol Listesi", href: "/dokuman-merkezi/mcc-panosu-kontrol-listesi/" },
+      { label: "Enerji Sürekliliği: Karar Vermeden Önce 8 Soru", href: "/dokuman-merkezi/enerji-surekliligi-8-soru/" },
+      { label: "EV Şarj İstasyonu Kurulumu Öncesi Kontrol Listesi", href: "/dokuman-merkezi/ev-sarj-istasyonu-kontrol-listesi/" },
+      { label: "Aydınlatma Hesabı: Lüks, Kelvin, CRI ve Armatür Sayısı", href: "/dokuman-merkezi/aydinlatma-hesabi-luks-kelvin/" },
+      { label: "DALI Nedir? DALI-2, Adresleme ve Hat Hesabı", href: "/dokuman-merkezi/dali-nedir/" },
+      { label: "KNX Nedir? Akıllı Bina ve Villa Otomasyonu", href: "/dokuman-merkezi/knx-nedir/" },
+    ],
+    call: {
+      text: "Elektrik paketinizin kapsamını ve arayüzlerini birlikte netleştirmek isterseniz bilgi ve teklif için bizimle iletişime geçebilirsiniz.",
+      actions: [
+        { label: "Keşif İste", href: "/kesif-iste/" },
+        { label: "WhatsApp", href: "https://wa.me/905424747479" },
+      ],
+    },
   },
 
   {
