@@ -201,6 +201,7 @@ function buildHome() {
       description: home.description,
       path: "/",
       body,
+      hideCta: true,
       schema: [organizationSchema()],
     })
   );
