@@ -98,51 +98,23 @@ function buildHome() {
   const featured = featuredProjects
     .map((slug) => projects.find((p) => p.slug === slug))
     .filter(Boolean);
+  const bullets = (items) => `<ul>${items.map((i) => `<li>${rich(i)}</li>`).join("")}</ul>`;
 
   const body = `
   <section class="hero">
     <div class="wrap">
-      <span class="label">${esc(home.eyebrow)}</span>
       <h1>${esc(home.title)}</h1>
-      <p class="lead hero__lead">${esc(home.lead)}</p>
+      ${home.lead.map((p) => `<p class="lead hero__lead">${esc(p)}</p>`).join("\n      ")}
       <div class="hero__actions">
         <a class="btn" href="/kesif-iste/">Keşif İste</a>
-        <a class="btn btn--ghost" href="/projeler/">Referans projeler</a>
-      </div>
-      <div class="facts">
-        ${home.facts
-          .map(
-            (f) => `<div class="facts__item">
-          <div class="facts__value">${esc(f.value)}</div>
-          <div class="facts__label">${esc(f.label)}</div>
-        </div>`
-          )
-          .join("\n        ")}
+        <a class="btn btn--ghost" href="${site.contact.whatsapp}" rel="noopener">WhatsApp</a>
       </div>
     </div>
   </section>
 
   <section class="section">
     <div class="wrap">
-      ${sectionHead("01 — Uzmanlık", "Hizmetlerimiz", home.servicesIntro)}
-      <div class="grid-services">
-        ${services
-          .map(
-            (s) => `<a class="svc" href="/hizmetler/${s.slug}/">
-          <span class="svc__num">${esc(s.index)}</span>
-          <span class="svc__title">${esc(s.title)}</span>
-          <span class="svc__text">${esc(s.summary)}</span>
-          <span class="svc__more">Detaylı bilgi →</span>
-        </a>`
-          )
-          .join("\n        ")}
-      </div>
-    </div>
-  </section>
-
-  <section class="section section--alt">
-    <div class="wrap">
-      ${sectionHead("02 — Çözüm paketleri", "Sistem Çözümleri", systemsIntro.lead)}
+      ${sectionHead("01 — Çözüm paketleri", home.systemsTitle, home.systemsText)}
       <div class="grid-services">
         ${hubSystems
           .map(
@@ -155,17 +127,48 @@ function buildHome() {
           )
           .join("\n        ")}
       </div>
+      <div class="mt-6">
+        <a class="btn btn--ghost" href="/sistemler/">${esc(home.systemsLink)}</a>
+      </div>
     </div>
   </section>
 
-  <section class="section">
+  <section class="section section--alt">
     <div class="wrap">
-      ${sectionHead("03 — Referanslar", "Ekibimizin Görev Aldığı Projeler", home.projectsIntro)}
-      <div class="index">
-        <div class="index__head">
-          <span>No</span><span>Proje</span><span>Tür</span><span>Üstlenilen görev</span><span></span>
-        </div>
-        ${featured.map(projectRow).join("\n        ")}
+      ${sectionHead("02 — Uzmanlık", home.servicesTitle, home.servicesText)}
+      <div class="grid-services">
+        ${serviceGroups
+          .filter((g) => g.text)
+          .map(
+            (g, i) => `<a class="svc" href="/hizmetler/#${g.id}">
+          <span class="svc__num">${String(i + 1).padStart(2, "0")}</span>
+          <span class="svc__title">${esc(g.title)}</span>
+          <span class="svc__text">${esc(g.text)}</span>
+          <span class="svc__more">Detaylı bilgi →</span>
+        </a>`
+          )
+          .join("\n        ")}
+      </div>
+    </div>
+  </section>
+
+  <section class="section section--tight">
+    <div class="wrap">
+      ${sectionHead("03 — Yaklaşım", home.whyTitle)}
+      <div class="prose article">
+        ${bullets(home.why)}
+      </div>
+    </div>
+  </section>
+
+  <section class="section section--alt">
+    <div class="wrap">
+      ${sectionHead("04 — Referanslar", home.projectsTitle)}
+      <div class="prose article">
+        <p><strong>${esc(home.ownLabel)}</strong></p>
+        ${bullets(home.own)}
+        <p><strong>${esc(home.teamLabel)}</strong> ${esc(home.teamText)}</p>
+        ${bullets(home.team)}
       </div>
       <div class="plates mt-6">
         ${featured
@@ -175,23 +178,27 @@ function buildHome() {
           .join("\n        ")}
       </div>
       <div class="mt-6">
-        <a class="btn btn--ghost" href="/projeler/">Tüm referansları inceleyin</a>
+        <a class="btn btn--ghost" href="/projeler/">${esc(home.projectsLink)}</a>
       </div>
     </div>
   </section>
 
-  <section class="section section--alt section--tight">
+  <section class="section section--tight">
     <div class="wrap">
-      ${sectionHead("04 — Yaklaşım", "Neden MBO Yapı Sistem?")}
-      ${specList(about.why.items)}
+      <p class="lead">${esc(home.call)}</p>
+      <div class="hero__actions">
+        <a class="btn" href="/kesif-iste/">Keşif İste</a>
+        <a class="btn btn--ghost" href="${site.contact.whatsapp}" rel="noopener">WhatsApp</a>
+        <a class="btn btn--ghost" href="${site.contact.phoneHref}">Telefon</a>
+      </div>
     </div>
   </section>`;
 
   emit(
     "/",
     page({
-      title: `${site.name} | ${site.tagline}`,
-      description: site.description,
+      title: home.seoTitle,
+      description: home.description,
       path: "/",
       body,
       schema: [organizationSchema()],

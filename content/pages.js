@@ -1,18 +1,42 @@
 // Sabit sayfaların metinleri. Mevcut siteden birebir alınmıştır.
 
 export const home = {
-  eyebrow: "Elektromekanik Taahhüt ve Mühendislik",
+  seoTitle: "MBO Yapı Sistem | Elektrik, Mekanik ve Otomasyon Mühendisliği",
+  description: "Elektrik, mekanik, zayıf akım ve otomasyon sistemlerinde proje, uygulama, test, devreye alma ve bakım. İstanbul merkezli, Türkiye genelinde. MBO Yapı Sistem.",
   title: "Elektrik, mekanik ve otomasyon sistemlerinde mühendislik, devreye alma ve bakım",
-  lead:
-    "AVM, otel ve endüstriyel tesisler için projede esas alınan standart ve şartnamelere göre anahtar teslim elektrik, mekanik ve akıllı bina (BMS) çözümleri sunuyoruz. Mühendislik vizyonumuzla geleceği inşa ediyoruz.",
-  // Hero altındaki künye şeridi.
-  facts: [
-    { label: "Çalışılan standart", value: "IEC · EN · NFPA · ASHRAE" },
+  lead: [
+    "Elektrik, mekanik, zayıf akım ve otomasyon sistemlerini tesisin ihtiyacına göre, terzi hassasiyetiyle kuruyor; planlı testler ve kayıtlı kabulle devreye alıyoruz. Keşiften devreye almaya tek muhatap biziz; sonrasında isteğe bağlı periyodik bakım ve teknik işletmeyle süreç devam eder.",
+    "Ana yükleniciler, yatırımcılar, tesis yöneticileri, mimarlık ofisleri ve mağaza, restoran ya da mutfak projesi olan işletmeler için çalışıyoruz. 2021'den bu yana İstanbul merkezli olarak Türkiye genelinde proje alıyoruz.",
   ],
-  servicesIntro:
-    "AVM, plaza, otel, rezidans ve endüstriyel tesislerde elektrik, mekanik, ince işler ve otomasyon projelerinde uçtan uca mühendislik hizmetleri sunuyoruz.",
-  projectsIntro:
-    "Ekibimizin önceki görevlerinde yer aldığı projelerden bir seçki.",
+  systemsTitle: "Sistem Çözümleri",
+  systemsText: "Sık karşılaşılan ihtiyaçlar için çözüm paketleri: keşif, ürün seçimi, tedarik, kurulum ve devreye alma tek planla yürür.",
+  systemsLink: "Tüm çözümler",
+  servicesTitle: "Hizmetlerimiz",
+  servicesText: "Hizmetlerimizi dört başlıkta topladık; her kart ilgili hizmet sayfalarına açılır.",
+  whyTitle: "Neden MBO",
+  why: [
+    "**Tek muhatap:** keşif, tasarım ve ürün seçimi, tedarik, kurulum ve devreye alma tek planla yürür.",
+    "**Bağımsız ürün seçimi:** üretici ya da bayi değiliz; ürünleri şartnameye ve ihtiyaca göre seçip temin ederiz.",
+    "**Ölçerek ve kayıtla çalışırız:** testler plana bağlanır, sonuçlar ölçüm kaydı ve kabul tutanağıyla teslim edilir. Termal kamera, enerji analizörü ve test cihazları kendi ekipmanımızdır.",
+    "**Kurulumla bitmeyen hizmet:** isteğe bağlı periyodik bakım, teknik işletme ve enerji izlemeyle sistemlerin verimli çalışmasını sürdürmek hedefimiz.",
+  ],
+  projectsTitle: "Projeler",
+  ownLabel: "MBO projeleri:",
+  own: [
+    "İFM VakıfBank, elektrik kesin hesap çalışmaları (yüklenici adına): kesin hesap ve dokümantasyon yönetimi",
+    "İFM Ziraat Bankası, başkanlık katları elektrik ve mekanik projeleri: uygulama projeleri ve teknik dokümantasyon",
+    "Address Hotel İstanbul, elektrik taahhüt işleri: saha uygulamasında teknik sorumluluk",
+  ],
+  teamLabel: "Ekibimizin Görev Aldığı Projeler:",
+  teamText: "mühendislik kadromuzun MBO öncesinde görev aldığı projeler.",
+  team: [
+    "Metropol İstanbul: teknik ofis ve saha koordinasyonu",
+    "Zorlu Center: keşif, metraj, dizayn ve saha yönlendirmesi",
+    "Emaar Square: uygulama ve devreye almada teknik sorumluluk",
+    "Medine Havalimanı: şantiye şefi",
+  ],
+  projectsLink: "Tüm projeler ve rollerimiz",
+  call: "Projeniz hakkında bilgi ve teklif için bizimle iletişime geçebilirsiniz. Talebinize aynı gün dönmeyi hedefliyoruz; en geç 1 iş günü.",
 };
 
 export const about = {
