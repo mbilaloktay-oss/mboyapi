@@ -314,6 +314,236 @@ export const services = [
     ],
     service: true,
   },
+
+  {
+    slug: "mep-koordinasyon",
+    index: "11",
+    title: "MEP Koordinasyon ve Teknik Ofis",
+    pageTitle: "MEP Koordinasyon ve Teknik Ofis",
+    seoTitle: "MEP Koordinasyon ve Teknik Ofis Hizmeti – MBO Yapı Sistem",
+    description:
+      "Elektrik, mekanik ve mimari projelerin koordinasyonu: çakışma kontrolü, tavan aplikasyonu, proje ve iş sırası, kapatma öncesi kontroller.",
+    summary:
+      "Elektrik, mekanik ve mimari projelerin koordinasyonu: çakışma kontrolü, tavan aplikasyonu, proje ve iş sırası, kapatma öncesi kontroller.",
+    lead:
+      "Elektrik, mekanik ve mimari projeler ayrı ayrı doğru olabilir ama sahaya birlikte çıktıklarında çakışabilir. MEP koordinasyonla tesisatların tavanda, şaftta ve teknik hacimlerde birbirine çarpmadan yerleşmesini, projelerin ve şantiye işlerinin doğru sırayla ilerlemesini sağlıyoruz.",
+    blocks: [
+      { t: "h2", x: "Kimler için" },
+      { t: "ul", x: [
+        "Müteahhitler ve yatırımcılar: konut, ofis, otel, AVM ve karma projeler",
+        "Mimarlık ofisleri: tesisat projelerinin mimariyle eşzamanlı yürütülmesi",
+        "Kiracı projeleri: AVM ve ofis içi tadilatlar (bkz. [[/hizmetler/avm-magaza-projeleri/|AVM Mağaza Projeleri]])",
+      ] },
+      { t: "h2", x: "Kapsam" },
+      { t: "ul", x: [
+        "Koordineli tesisat planları ve kritik kesitler",
+        "Çakışma kontrolü (kombine plan ve kritik kesitler) ve çözüm toplantıları",
+        "Tavan aplikasyon planı",
+        "Elektrik-mimari yerleşim ve yükseklik tabloları",
+        "Proje takvimi, bilgi akışı ve revizyon yönetimi",
+        "İmalat çizimlerinin kontrolü",
+        "Şantiye iş programı ve kapatma öncesi kontrol planı",
+        "Test, devreye alma ve as-built yönetimi",
+      ] },
+      { t: "p", x: "**Süreç:** Proje setinin incelenmesi → koordinasyon planı ve öncelik kuralı → çakışma kontrolü ve toplantılar → onaylı koordineli set → sahada aplikasyon ve kapatma öncesi kontroller → test, devreye alma ve as-built." },
+      { t: "h2", x: "Neden MBO" },
+      { t: "ul", x: [
+        "Kurucumuz Mehmet Bilal Oktay; Metropol İstanbul'da teknik ofis ve saha koordinasyonunda, Emaar Square'de uygulama ve devreye almada teknik sorumlulukla, Zorlu Center'da keşif, metraj, dizayn ve saha yönlendirmesinde görev aldı",
+        "Mühendislik kadromuz Metropol İstanbul AVM ve rezidans kompleksinde teknik ofis ve saha koordinasyonunda, Zorlu Center karma kullanım projesinde keşif, metraj, dizayn ve saha yönlendirmesinde görev aldı",
+        "Elektrik, zayıf akım, otomasyon ve mekanik bilgisini aynı masada birleştiriyoruz",
+        "Koordinasyonu kağıtta bırakmıyor, sahada kapatma öncesi kontrollerle takip ediyoruz",
+      ] },
+    ],
+    faq: [
+      { q: "BIM (3B model) şart mı?", a: "Büyük projelerde 3B model çakışma kontrolünü hızlandırır. Küçük ve orta projelerde kombine planlar ve kritik kesitlerle de etkili koordinasyon yapılır." },
+      { q: "Projeleri başka ofisler çizdiyse koordinasyon yapar mısınız?", a: "Evet. Mevcut proje ekiplerinin çizimleri üzerinden koordinasyon, kontrol ve revizyon takibi yapılır." },
+      { q: "Sahada da yer alıyor musunuz?", a: "Aplikasyon, kapatma öncesi kontroller, test ve devreye alma yönetimiyle sahada da yer alırız." },
+    ],
+    quote: "MEP Koordinasyon",
+    quoteHeading: "Projeniz için bilgi ve teklif",
+    related: [
+      { label: "Elektrik-Mekanik Koordinasyon Nedir? Ne Yapılmalı?", href: "/dokuman-merkezi/elektrik-mekanik-koordinasyon/" },
+      { label: "Elektrik-Mimari Koordinasyon: Priz, Armatür ve Pano Yeri", href: "/dokuman-merkezi/elektrik-mimari-koordinasyon/" },
+      { label: "Tavan Aplikasyonu Nedir? Asma Tavanda Koordinasyon", href: "/dokuman-merkezi/tavan-aplikasyonu/" },
+      { label: "Proje Sırası: Mimari, Elektrik ve Mekanik Hangi Sırayla?", href: "/dokuman-merkezi/proje-sirasi/" },
+      { label: "Şantiyede İş Sırası: Kaba İnşaattan Teslime MEP İşleri", href: "/dokuman-merkezi/santiye-is-sirasi/" },
+      { label: "AVM'de Mağaza Projesi: Teslimden Açılışa Koordinasyon", href: "/dokuman-merkezi/avm-magaza-koordinasyonu/" },
+      { label: "Dekorasyon Şartnamesi Nedir? AVM Kiracı Kriterleri", href: "/dokuman-merkezi/dekorasyon-sartnamesi/" },
+      { label: "Endüstriyel Mutfak Projeleri", href: "/hizmetler/endustriyel-mutfak-projeleri/" },
+    ],
+    service: true,
+  },
+
+  {
+    slug: "avm-magaza-projeleri",
+    index: "12",
+    title: "AVM Mağaza Projeleri",
+    pageTitle: "AVM Mağaza Projeleri",
+    seoTitle: "AVM Mağaza Projeleri: MEP Proje ve Koordinasyon – MBO",
+    description:
+      "AVM'de mağaza açılışı için elektrik, mekanik, yangın ve zayıf akım projeleri; dekorasyon şartnamesine uygun onay, uygulama ve test koordinasyonu.",
+    summary:
+      "AVM'de mağaza açılışı için elektrik, mekanik, yangın ve zayıf akım projeleri; dekorasyon şartnamesine uygun onay, uygulama ve test koordinasyonu.",
+    lead:
+      "AVM'de mağaza açmak, mağazanın tasarımı kadar AVM'nin kurallarına uyum demektir. Elektrik, mekanik, yangın algılama ve zayıf akım projelerinizi dekorasyon şartnamesine göre hazırlıyor, AVM onay sürecini yürütüyor, uygulamayı ve entegrasyon testlerini açılışa kadar koordine ediyoruz.",
+    blocks: [
+      { t: "h2", x: "Kimler için" },
+      { t: "ul", x: [
+        "AVM'de yeni mağaza açan ya da mağazasını yenileyen markalar",
+        "Kiracı mimarları ve dekorasyon firmaları",
+        "MEP konularında destek isteyen AVM yönetimleri",
+      ] },
+      { t: "h2", x: "Kapsam" },
+      { t: "ul", x: [
+        "Dekorasyon şartnamesinin teknik incelemesi; bağlantı gücü ve soğutma kontrolü",
+        "Elektrik ve aydınlatma projeleri; aydınlatma senaryoları",
+        "Mekanik projeler: iklimlendirme, taze hava ve egzoz bağlantıları",
+        "Yangın algılama ve sprinkler bağlantıları; AVM yangın paneline entegrasyonun koordinasyonu",
+        "Zayıf akım: data, CCTV, acil anons hoparlörleri, müzik susturma",
+        "AVM onay süreci, çalışma izinleri ve şantiye koordinasyonu",
+        "Uygulama, testler ve kabul dosyası (as-built, raporlar, belgeler)",
+        "Açılış sonrası periyodik bakım",
+      ] },
+      { t: "p", x: "**Süreç:** Ön görüşme ve şartname incelemesi → teslim alma tespiti → MEP projeleri ve AVM onayı → uygulama ve koordinasyon → entegrasyon ve testler → kabul ve açılış." },
+      { t: "h2", x: "Neden MBO" },
+      { t: "ul", x: [
+        "Kurucumuz Mehmet Bilal Oktay; Metropol İstanbul'da teknik ofis ve saha koordinasyonunda, Emaar Square'de uygulama ve devreye almada teknik sorumlulukla, Zorlu Center'da keşif, metraj, dizayn ve saha yönlendirmesinde görev aldı",
+        "AVM yönetiminin beklediği belge ve test düzenini baştan kuruyoruz",
+        "Yangın, anons ve BMS entegrasyonunu takvimin başına alıyoruz",
+        "Mimari ekip ve dekorasyon uygulayıcısıyla tek koordinasyon noktası oluyoruz",
+      ] },
+    ],
+    faq: [
+      { q: "Dekorasyon uygulamasını da yapıyor musunuz?", a: "Mimari tasarım ve dekorasyon uygulaması kiracının mimarı ve uygulayıcısındadır; biz MEP proje, uygulama ve AVM koordinasyonunu yürütürüz. Resmi başvuruya girecek projeler yetkili müellif mühendislerce imzalanır." },
+      { q: "AVM yangın paneline bağlantıyı kim yapar?", a: "Birçok AVM'de panel programlamasını AVM'nin yetkili firması yapar; bu işin takvimini, hazırlığını ve testini biz koordine ederiz." },
+      { q: "Mağaza açılışı ne kadar sürer?", a: "Alana, onay sürelerine ve AVM programına göre değişir; örnek bir takvim [[/dokuman-merkezi/avm-magaza-koordinasyonu/|Rehber 38]]'de yer alır." },
+    ],
+    quote: "AVM Mağaza Projeleri",
+    quoteHeading: "Mağaza projeniz için bilgi ve teklif",
+    related: [
+      { label: "Dekorasyon Şartnamesi Nedir? AVM Kiracı Kriterleri", href: "/dokuman-merkezi/dekorasyon-sartnamesi/" },
+      { label: "AVM'de Mağaza Projesi: Teslimden Açılışa Koordinasyon", href: "/dokuman-merkezi/avm-magaza-koordinasyonu/" },
+      { label: "Yangın Algılama Senaryosu: Alarmdan Tahliyeye Adımlar", href: "/dokuman-merkezi/yangin-algilama-senaryosu/" },
+      { label: "Yangın Matrisi Nedir? Sebep-Sonuç Tablosu Nasıl Hazırlanır?", href: "/dokuman-merkezi/yangin-matrisi/" },
+      { label: "Seslendirme ve Acil Anons: Müzik, Mikrofon ve Amfi Seçimi", href: "/dokuman-merkezi/seslendirme-ve-acil-anons/" },
+      { label: "Aydınlatma Senaryoları: AVM, Mağaza, Ofis ve Villa", href: "/dokuman-merkezi/aydinlatma-senaryolari/" },
+      { label: "Aydınlatma Şartnamesi ve Yapım Tarifi Nasıl Yazılır?", href: "/dokuman-merkezi/aydinlatma-sartnamesi/" },
+      { label: "Endüstriyel Mutfak Projeleri", href: "/hizmetler/endustriyel-mutfak-projeleri/" },
+    ],
+    service: true,
+  },
+
+  {
+    slug: "endustriyel-mutfak-projeleri",
+    index: "13",
+    title: "Endüstriyel Mutfak Projeleri",
+    pageTitle: "Endüstriyel Mutfak Projeleri",
+    seoTitle: "Endüstriyel Mutfak Projeleri – MBO Yapı Sistem",
+    description:
+      "Endüstriyel mutfak elektrik ve mekanik projesi: davlumbaz ve egzoz, ekoloji ünitesi, söndürme ve gaz güvenliği, itfaiye süreci, bakım.",
+    summary:
+      "Endüstriyel mutfak elektrik ve mekanik projesi: davlumbaz ve egzoz, ekoloji ünitesi, söndürme ve gaz güvenliği, itfaiye süreci, bakım.",
+    lead:
+      "Restoran, otel ve yemekhane mutfaklarında elektrik ve mekanik projeyi, davlumbaz-egzoz sistemini, söndürme ve gaz güvenliğini tek elden koordine ediyoruz. Hedef: ilk denetimde eksiksiz, işletmede dumansız ve bakımı planlı bir mutfak.",
+    blocks: [
+      { t: "h2", x: "Kapsam" },
+      { t: "ul", x: [
+        "Elektrik: cihaz güç listesi ve eşzamanlılık, mutfak panosu, cihaz bağlantıları, aydınlatma",
+        "Mekanik: davlumbaz tipi ve debisi, taze hava dengesi, temizlenebilir kanal, gaz tesisatı koordinasyonu, yağ ayırıcı",
+        "Entegrasyon: ekoloji ünitesi ve söndürme sistemi için gaz ve elektrik kesme, yangın alarm bağlantısı, fark basınç izleme",
+        "Belgeler: itfaiye ve bina şartnamesi kontrol listesi, test tutanakları, as-built",
+        "İşletme: filtre, ekoloji ünitesi, kanal kontrolü ve söndürme servisi için bakım takvimi",
+      ] },
+      { t: "p", x: "**Kapsam dışı:** Davlumbaz, ekoloji ünitesi ve söndürme sistemi uzman imalatçı ve yetkili firmalarca üretilir ve kurulur; projelendirme, entegrasyon ve kabul testlerini biz yönetiriz. Mutfak ekipman tasarımı mutfak tasarımcısındadır. Resmi başvuruya girecek projeler yetkili müellif mühendislerce imzalanır." },
+      { t: "h2", x: "Süreç" },
+      { t: "ol", x: [
+        "Keşif: bina ve AVM şartnamesi, itfaiye gereklilikleri",
+        "Proje girdileri: ekipman planı ve cihaz listesi",
+        "Elektrik ve mekanik proje, disiplinler arası koordinasyon",
+        "Uygulama kontrolü ve kapatma öncesi kontroller",
+        "Testler: debi ve basınç farkı, söndürme fonksiyon testi, gaz kabulü",
+        "Teslim: as-built ve bakım takvimi",
+      ] },
+      { t: "p", x: "**Deneyim:** Kurucumuz Mehmet Bilal Oktay; Metropol İstanbul'da teknik ofis ve saha koordinasyonunda, Emaar Square'de uygulama ve devreye almada teknik sorumlulukla, Zorlu Center'da keşif, metraj, dizayn ve saha yönlendirmesinde görev aldı." },
+    ],
+    faq: [
+      { q: "Ekoloji ünitesi zorunlu mu?", a: "Koku Oluşturan Emisyonların Kontrolü Hakkında Yönetmelik işletmeye kokuyu önleme ve şikâyette ek tedbir alma yükümlülüğü verir; AVM ve bina şartnameleri çoğunlukla ekoloji ünitesi ister. Ayrıntı: [[/dokuman-merkezi/ekoloji-unitesi/|Rehber 46]]." },
+      { q: "Kanal ne sıklıkla temizlenir?", a: "NFPA 96, katı yakıtta aylık, yoğun pişirmede 3 ayda bir, orta yoğunlukta 6 ayda bir, düşük yoğunlukta yılda bir kontrol ister. Ayrıntı: [[/dokuman-merkezi/davlumbaz-kanal-temizligi/|Rehber 47]]." },
+      { q: "İtfaiye raporu kimden istenir?", a: "Otuz kişiden fazla çalışanı olan işyerleri ve konaklama yerleri rapor alır; AVM gibi çok işyerli binalarda raporu bina yönetimi alır. Ayrıntı: [[/dokuman-merkezi/mutfak-itfaiye-sureci/|Rehber 50]]." },
+    ],
+    quote: "Endüstriyel Mutfak",
+    related: [
+      { label: "Endüstriyel Mutfak Projesi: Mimari, Elektrik ve Mekanik Kontrol Listesi", href: "/dokuman-merkezi/endustriyel-mutfak-projesi/" },
+      { label: "Davlumbaz Çeşitleri: Seçim ve Egzoz Debisi Hesabı", href: "/dokuman-merkezi/davlumbaz-cesitleri/" },
+      { label: "Ekoloji Ünitesi Nedir? Filtre Çeşitleri, Yasal Çerçeve ve Bakım", href: "/dokuman-merkezi/ekoloji-unitesi/" },
+      { label: "Davlumbaz ve Kanal Temizliği: Ne Sıklıkla, Nasıl Yapılır?", href: "/dokuman-merkezi/davlumbaz-kanal-temizligi/" },
+      { label: "Davlumbaz Söndürme Sistemi Nedir? Islak Kimyasal, Gaz ve Elektrik Kesme", href: "/dokuman-merkezi/davlumbaz-sondurme-sistemi/" },
+      { label: "Yağ Ayırıcı (Yağ Tutucu) Nedir? Boyut Hesabı ve Bakım", href: "/dokuman-merkezi/yag-ayirici-secimi/" },
+      { label: "Endüstriyel Mutfakta İtfaiye Süreci: Ruhsat Öncesi Kontrol Listesi", href: "/dokuman-merkezi/mutfak-itfaiye-sureci/" },
+      { label: "AVM'de Mağaza Projesi: Teslimden Açılışa Koordinasyon", href: "/dokuman-merkezi/avm-magaza-koordinasyonu/" },
+      { label: "AVM Mağaza Projeleri", href: "/hizmetler/avm-magaza-projeleri/" },
+      { label: "MEP Koordinasyon ve Teknik Ofis", href: "/hizmetler/mep-koordinasyon/" },
+    ],
+    service: true,
+  },
+
+  {
+    slug: "as-built-projeleri",
+    index: "14",
+    title: "As-Built ve Mevcut Durum Projeleri",
+    pageTitle: "As-Built ve Mevcut Durum Projeleri",
+    seoTitle: "As-Built ve Mevcut Durum Projeleri – MBO Yapı Sistem",
+    description:
+      "Eski binalarda elektrik, mekanik ve zayıf akım as-built: yerinde tespit, mevcut durum projesi, tek hat şeması, ölçüm ve uygunsuzluk raporu.",
+    summary:
+      "Eski binalarda elektrik, mekanik ve zayıf akım as-built: yerinde tespit, mevcut durum projesi, tek hat şeması, ölçüm ve uygunsuzluk raporu.",
+    lead:
+      "Projesi olmayan ya da projesi güncel olmayan binalarda elektrik, mekanik ve zayıf akım tesisatını yerinde tespit ediyor, ölçüyor ve güncel projeye dönüştürüyoruz. Tadilat, periyodik kontrol, itfaiye denetimi, satın alma ve bakım devri için güvenilir bir başlangıç noktası.",
+    blocks: [
+      { t: "h2", x: "Kimler için" },
+      { t: "ul", x: [
+        "Tadilat ya da kullanım değişikliği planlayan bina sahipleri ve işletmeler",
+        "Periyodik kontrol ve itfaiye denetimine hazırlanan işyerleri",
+        "Bina satın alan ya da kiralayan şirketler (teknik inceleme)",
+        "Bakımı devralan tesis yönetimleri ve işletme ekipleri",
+      ] },
+      { t: "h2", x: "Kapsam" },
+      { t: "ul", x: [
+        "Elektrik: pano envanteri, devre takibi, tek hat şeması, pano devre listeleri, ölçümler ve koruma uyum kontrolü",
+        "Mekanik: ısıtma-soğutma, havalandırma, sıhhi ve yangın tesisatı rölövesi; debi ve sıcaklık ölçümüyle kapasite kontrolü",
+        "Zayıf akım: yangın algılama, anons, CCTV, data ve kartlı geçişte saha, plan ve yazılım eşleştirmesi",
+        "Rapor: ekipman envanteri, öncelik sıralı uygunsuzluk listesi, yenileme ve bakım önerisi",
+      ] },
+      { t: "p", x: "**Kapsam dışı:** Mimari rölöve ortak mimarla koordine edilir; statik değerlendirme bu hizmetin kapsamında değildir. Yasal periyodik kontrol raporu Bakanlığa kayıtlı yetkili kişilerce düzenlenir. Resmi başvuruya girecek projeler yetkili müellif mühendislerce imzalanır." },
+      { t: "h2", x: "Süreç" },
+      { t: "ol", x: [
+        "Belge toplama ve keşif",
+        "Erişim ve enerji kesme planı",
+        "Yerinde tespit ve ölçüm",
+        "Çizim ve şemalar",
+        "Değerlendirme ve rapor",
+        "Teslim ve güncelleme planı",
+      ] },
+      { t: "p", x: "**Teslim:** DWG ve PDF çizimler, tek hat ve prensip şemaları, ekipman ve cihaz listeleri, ölçüm raporları, uygunsuzluk listesi." },
+      { t: "p", x: "**Deneyim:** Kurucumuz Mehmet Bilal Oktay; Metropol İstanbul'da teknik ofis ve saha koordinasyonunda, Emaar Square'de uygulama ve devreye almada teknik sorumlulukla, Zorlu Center'da keşif, metraj, dizayn ve saha yönlendirmesinde görev aldı." },
+    ],
+    faq: [
+      { q: "Binanın hiç projesi yoksa as-built çıkarılabilir mi?", a: "Evet; tesisat yerinde tespit edilerek mevcut durum projesi çizilir. Mimari altlık yoksa rölöve ortak mimarla yapılır." },
+      { q: "As-built ile rölöve farkı nedir?", a: "As-built, yapılan işin son durum projesidir; rölöve, bugünkü durumun yerinde ölçülerek çizilmesidir. Eski binalarda ikisi aynı hedefe gider: güncel ve doğru proje. Ayrıntı: [[/dokuman-merkezi/as-built-nedir/|Rehber 51]]." },
+      { q: "Ölçüm de yapılıyor mu?", a: "As-built kapsamında tespit amaçlı ölçümler yapılır: topraklama, izolasyon, döngü empedansı, kaçak akım, termal kamera, debi ve sıcaklık. Ayrıntı: [[/dokuman-merkezi/elektrik-as-built/|Rehber 52]] ve [[/dokuman-merkezi/mekanik-as-built/|53]]." },
+    ],
+    quote: "As-Built ve Rölöve",
+    related: [
+      { label: "As-Built Nedir? Eski Binada Mevcut Durum Projesi Ne Zaman Gerekir?", href: "/dokuman-merkezi/as-built-nedir/" },
+      { label: "Elektrik As-Built: Pano, Tek Hat Şeması ve Ölçümler", href: "/dokuman-merkezi/elektrik-as-built/" },
+      { label: "Mekanik As-Built: Tesisat Rölövesi ve Kapasite Kontrolü", href: "/dokuman-merkezi/mekanik-as-built/" },
+      { label: "Zayıf Akım As-Built: Yangın Algılama, Anons, CCTV ve Data", href: "/dokuman-merkezi/zayif-akim-as-built/" },
+      { label: "Proje Sırası: Mimari, Elektrik ve Mekanik Hangi Sırayla?", href: "/dokuman-merkezi/proje-sirasi/" },
+      { label: "Endüstriyel Mutfakta İtfaiye Süreci: Ruhsat Öncesi Kontrol Listesi", href: "/dokuman-merkezi/mutfak-itfaiye-sureci/" },
+      { label: "MEP Koordinasyon ve Teknik Ofis", href: "/hizmetler/mep-koordinasyon/" },
+    ],
+    service: true,
+  },
 ];
 
 // Her hizmet sayfasının altında tekrarlanan kapanış — mevcut sitedeki metin.

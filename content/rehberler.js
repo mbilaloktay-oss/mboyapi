@@ -2122,6 +2122,7 @@ export const guides = [
       { t: "note", x: "Not: Bu belge bilgilendirme amaçlıdır; tablodaki ve örnekteki değerler varsayımdır. Gerçek şartname projenin ihtiyacına ve ilgili idarenin kurallarına göre hazırlanır." },
     ],
     related: [
+      { label: "AVM Mağaza Projeleri", href: "/hizmetler/avm-magaza-projeleri/" },
       { label: "Aydınlatma Hesabı: Lüks, Kelvin, CRI ve Armatür Sayısı", href: "/dokuman-merkezi/aydinlatma-hesabi-luks-kelvin/" },
       { label: "Armatür Çeşitleri ve Kullanım Alanları", href: "/dokuman-merkezi/armatur-cesitleri/" },
       { label: "DALI Nedir? DALI-2, Adresleme ve Hat Hesabı", href: "/dokuman-merkezi/dali-nedir/" },
@@ -2192,6 +2193,7 @@ export const guides = [
       { t: "note", x: "Not: Bu belge ön boyutlandırma ve bilgilendirme amaçlıdır; örnek değerler varsayımdır. Gerçek senaryolar mağazanın işletmesi ve AVM kurallarıyla birlikte belirlenir." },
     ],
     related: [
+      { label: "AVM Mağaza Projeleri", href: "/hizmetler/avm-magaza-projeleri/" },
       { label: "Yangın Algılama Senaryosu: Alarmdan Tahliyeye Adımlar", href: "/dokuman-merkezi/yangin-algilama-senaryosu/" },
       { label: "Aydınlatma Hesabı: Lüks, Kelvin, CRI ve Armatür Sayısı", href: "/dokuman-merkezi/aydinlatma-hesabi-luks-kelvin/" },
       { label: "Armatür Çeşitleri ve Kullanım Alanları", href: "/dokuman-merkezi/armatur-cesitleri/" },
@@ -2268,6 +2270,7 @@ export const guides = [
       { t: "note", x: "Not: Bu belge bilgilendirme amaçlıdır; örnek değerler varsayımdır. Yangın algılama tasarımı Binaların Yangından Korunması Hakkında Yönetmelik ve projede esas alınan standarda göre yapılır; nihai senaryo yangın danışmanı ve ilgili idarenin onayıyla kesinleşir." },
     ],
     related: [
+      { label: "AVM Mağaza Projeleri", href: "/hizmetler/avm-magaza-projeleri/" },
       { label: "Yangın Matrisi Nedir? Sebep-Sonuç Tablosu Nasıl Hazırlanır?", href: "/dokuman-merkezi/yangin-matrisi/" },
       { label: "Seslendirme ve Acil Anons: Müzik, Mikrofon ve Amfi Seçimi", href: "/dokuman-merkezi/seslendirme-ve-acil-anons/" },
       { label: "Aydınlatma Senaryoları: AVM, Mağaza, Ofis ve Villa", href: "/dokuman-merkezi/aydinlatma-senaryolari/" },
@@ -2338,6 +2341,7 @@ export const guides = [
       { t: "note", x: "Not: Bu belge bilgilendirme amaçlıdır; örnek değerler varsayımdır. Nihai matris yangın danışmanının stratejisi ve ilgili idarenin onayıyla kesinleşir." },
     ],
     related: [
+      { label: "AVM Mağaza Projeleri", href: "/hizmetler/avm-magaza-projeleri/" },
       { label: "Yangın Algılama Senaryosu: Alarmdan Tahliyeye Adımlar", href: "/dokuman-merkezi/yangin-algilama-senaryosu/" },
       { label: "Seslendirme ve Acil Anons: Müzik, Mikrofon ve Amfi Seçimi", href: "/dokuman-merkezi/seslendirme-ve-acil-anons/" },
     ],
@@ -2411,6 +2415,7 @@ export const guides = [
       { t: "note", x: "Not: Bu belge ön boyutlandırma ve bilgilendirme amaçlıdır; örnek değerler varsayımdır. Dayanak: acil anons kontrol ekipmanı EN 54-16, hoparlörler EN 54-24 ürün standartları." },
     ],
     related: [
+      { label: "AVM Mağaza Projeleri", href: "/hizmetler/avm-magaza-projeleri/" },
       { label: "Otomasyon ve Kontrol Çözümleri", href: "/sistemler/otomasyon-ve-kontrol/" },
       { label: "Yangın Algılama Senaryosu: Alarmdan Tahliyeye Adımlar", href: "/dokuman-merkezi/yangin-algilama-senaryosu/" },
       { label: "Yangın Matrisi Nedir? Sebep-Sonuç Tablosu Nasıl Hazırlanır?", href: "/dokuman-merkezi/yangin-matrisi/" },
@@ -2486,6 +2491,8 @@ export const guides = [
       { t: "note", x: "Not: Bu belge bilgilendirme amaçlıdır; örnek değerler varsayımdır. Her binanın şartnamesi farklıdır; geçerli olan ilgili binanın güncel şartnamesi ve kira sözleşmesidir." },
     ],
     related: [
+      { label: "AVM Mağaza Projeleri", href: "/hizmetler/avm-magaza-projeleri/" },
+      { label: "MEP Koordinasyon ve Teknik Ofis", href: "/hizmetler/mep-koordinasyon/" },
       { label: "Periyodik Bakım Sözleşmesi: Kapsam ve Kontrol Listesi", href: "/dokuman-merkezi/periyodik-bakim-sozlesmesi/" },
       { label: "AVM'de Mağaza Projesi: Teslimden Açılışa Koordinasyon", href: "/dokuman-merkezi/avm-magaza-koordinasyonu/" },
     ],
@@ -2548,6 +2555,8 @@ export const guides = [
       { t: "note", x: "Not: Bu belge bilgilendirme amaçlıdır; süreler örnektir. Her AVM'nin şartnamesi ve onay süreleri farklıdır." },
     ],
     related: [
+      { label: "AVM Mağaza Projeleri", href: "/hizmetler/avm-magaza-projeleri/" },
+      { label: "MEP Koordinasyon ve Teknik Ofis", href: "/hizmetler/mep-koordinasyon/" },
       { label: "Periyodik Bakım Sözleşmesi: Kapsam ve Kontrol Listesi", href: "/dokuman-merkezi/periyodik-bakim-sozlesmesi/" },
       { label: "Endüstriyel Mutfak Projesi: Mimari, Elektrik ve Mekanik Kontrol Listesi", href: "/dokuman-merkezi/endustriyel-mutfak-projesi/" },
       { label: "Dekorasyon Şartnamesi Nedir? AVM Kiracı Kriterleri", href: "/dokuman-merkezi/dekorasyon-sartnamesi/" },
@@ -2635,6 +2644,7 @@ export const guides = [
       { t: "note", x: "Not: Bu belge ön boyutlandırma ve bilgilendirme amaçlıdır; örnek değerler varsayımdır. Kanal ölçüsü değişikliği mekanik proje hesabıyla doğrulanır." },
     ],
     related: [
+      { label: "MEP Koordinasyon ve Teknik Ofis", href: "/hizmetler/mep-koordinasyon/" },
       { label: "Elektrik-Mimari Koordinasyon: Priz, Armatür ve Pano Yeri", href: "/dokuman-merkezi/elektrik-mimari-koordinasyon/" },
       { label: "Tavan Aplikasyonu Nedir? Asma Tavanda Koordinasyon", href: "/dokuman-merkezi/tavan-aplikasyonu/" },
       { label: "Proje Sırası: Mimari, Elektrik ve Mekanik Hangi Sırayla?", href: "/dokuman-merkezi/proje-sirasi/" },
@@ -2707,6 +2717,7 @@ export const guides = [
       { t: "note", x: "Not: Bu belge ön boyutlandırma ve bilgilendirme amaçlıdır; örnek değerler varsayımdır. Montaj yükseklikleri proje ve ilgili mevzuata göre belirlenir." },
     ],
     related: [
+      { label: "MEP Koordinasyon ve Teknik Ofis", href: "/hizmetler/mep-koordinasyon/" },
       { label: "Elektrik-Mekanik Koordinasyon Nedir? Ne Yapılmalı?", href: "/dokuman-merkezi/elektrik-mekanik-koordinasyon/" },
       { label: "Tavan Aplikasyonu Nedir? Asma Tavanda Koordinasyon", href: "/dokuman-merkezi/tavan-aplikasyonu/" },
       { label: "Proje Sırası: Mimari, Elektrik ve Mekanik Hangi Sırayla?", href: "/dokuman-merkezi/proje-sirasi/" },
@@ -2785,6 +2796,7 @@ export const guides = [
       { t: "note", x: "Not: Bu belge bilgilendirme amaçlıdır; örnek değerler varsayımdır. Sprinkler ve dedektör mesafeleri projede esas alınan yangın standardına göre belirlenir." },
     ],
     related: [
+      { label: "MEP Koordinasyon ve Teknik Ofis", href: "/hizmetler/mep-koordinasyon/" },
       { label: "Elektrik-Mekanik Koordinasyon Nedir? Ne Yapılmalı?", href: "/dokuman-merkezi/elektrik-mekanik-koordinasyon/" },
       { label: "Elektrik-Mimari Koordinasyon: Priz, Armatür ve Pano Yeri", href: "/dokuman-merkezi/elektrik-mimari-koordinasyon/" },
       { label: "Proje Sırası: Mimari, Elektrik ve Mekanik Hangi Sırayla?", href: "/dokuman-merkezi/proje-sirasi/" },
@@ -2852,6 +2864,7 @@ export const guides = [
       { t: "note", x: "Not: Bu belge bilgilendirme amaçlıdır; süreler örnektir. Dayanak: aşama adları ve ölçekler Mimarlık ve Mühendislik Hizmetleri Şartnamesi tanımlarıdır; özel projelerde sözleşmeye göre uyarlanır." },
     ],
     related: [
+      { label: "MEP Koordinasyon ve Teknik Ofis", href: "/hizmetler/mep-koordinasyon/" },
       { label: "Ruhsat Öncesi Elektrik ve Mekanik İhtiyaç Listesi", href: "/dokuman-merkezi/ruhsat-oncesi-ihtiyac-listesi/" },
       { label: "Ruhsat Projeleri: Hazırlık ve Koordinasyon", href: "/hizmetler/ruhsat-projeleri/" },
       { label: "Elektrik-Mekanik Koordinasyon Nedir? Ne Yapılmalı?", href: "/dokuman-merkezi/elektrik-mekanik-koordinasyon/" },
@@ -2924,6 +2937,7 @@ export const guides = [
       { t: "note", x: "Not: Bu belge bilgilendirme amaçlıdır; süreler örnektir. İş sırası yapının türüne ve sözleşme düzenine göre uyarlanır." },
     ],
     related: [
+      { label: "MEP Koordinasyon ve Teknik Ofis", href: "/hizmetler/mep-koordinasyon/" },
       { label: "Devreye Alma Süreci: Aşamalar ve Teslim Dokümanları", href: "/dokuman-merkezi/devreye-alma-sureci/" },
       { label: "Elektrik-Mekanik Koordinasyon Nedir? Ne Yapılmalı?", href: "/dokuman-merkezi/elektrik-mekanik-koordinasyon/" },
       { label: "Elektrik-Mimari Koordinasyon: Priz, Armatür ve Pano Yeri", href: "/dokuman-merkezi/elektrik-mimari-koordinasyon/" },
@@ -3018,6 +3032,7 @@ export const guides = [
       { t: "note", x: "Not: Bu belge ön boyutlandırma ve bilgilendirme amaçlıdır; örnek değerler varsayımdır. Nihai seçim proje hesabı ve üretici verisiyle yapılır. Dayanak: NEC 220.56 (ticari mutfak eşzamanlılığı), EN 12464-1 (mutfak aydınlatması)." },
     ],
     related: [
+      { label: "Endüstriyel Mutfak Projeleri", href: "/hizmetler/endustriyel-mutfak-projeleri/" },
       { label: "Davlumbaz Çeşitleri: Seçim ve Egzoz Debisi Hesabı", href: "/dokuman-merkezi/davlumbaz-cesitleri/" },
       { label: "Ekoloji Ünitesi Nedir? Filtre Çeşitleri, Yasal Çerçeve ve Bakım", href: "/dokuman-merkezi/ekoloji-unitesi/" },
       { label: "Davlumbaz ve Kanal Temizliği: Ne Sıklıkla, Nasıl Yapılır?", href: "/dokuman-merkezi/davlumbaz-kanal-temizligi/" },
@@ -3100,6 +3115,7 @@ export const guides = [
       { t: "note", x: "Not: Bu belge ön boyutlandırma ve bilgilendirme amaçlıdır; örnek değerler varsayımdır. Nihai seçim proje hesabı ve üretici verisiyle yapılır. Dayanak: IMC (listelenmemiş davlumbaz asgari debileri, 152 mm taşma, 1219 mm yükseklik), NFPA 96 (asgari kanal hızı), EN 16282 serisi." },
     ],
     related: [
+      { label: "Endüstriyel Mutfak Projeleri", href: "/hizmetler/endustriyel-mutfak-projeleri/" },
       { label: "Endüstriyel Mutfak Projesi: Mimari, Elektrik ve Mekanik Kontrol Listesi", href: "/dokuman-merkezi/endustriyel-mutfak-projesi/" },
       { label: "Ekoloji Ünitesi Nedir? Filtre Çeşitleri, Yasal Çerçeve ve Bakım", href: "/dokuman-merkezi/ekoloji-unitesi/" },
       { label: "Davlumbaz ve Kanal Temizliği: Ne Sıklıkla, Nasıl Yapılır?", href: "/dokuman-merkezi/davlumbaz-kanal-temizligi/" },
@@ -3194,6 +3210,7 @@ export const guides = [
       { t: "note", x: "Not: Bu belge ön boyutlandırma ve bilgilendirme amaçlıdır; örnek değerler ve bakım aralıkları varsayımdır. Nihai seçim proje hesabı ve üretici verisiyle yapılır. Dayanak: Koku Oluşturan Emisyonların Kontrolü Hakkında Yönetmelik (RG 19.07.2013/28712), EN 16282-6, EN 16282-8." },
     ],
     related: [
+      { label: "Endüstriyel Mutfak Projeleri", href: "/hizmetler/endustriyel-mutfak-projeleri/" },
       { label: "Endüstriyel Mutfak Projesi: Mimari, Elektrik ve Mekanik Kontrol Listesi", href: "/dokuman-merkezi/endustriyel-mutfak-projesi/" },
       { label: "Davlumbaz Çeşitleri: Seçim ve Egzoz Debisi Hesabı", href: "/dokuman-merkezi/davlumbaz-cesitleri/" },
       { label: "Davlumbaz ve Kanal Temizliği: Ne Sıklıkla, Nasıl Yapılır?", href: "/dokuman-merkezi/davlumbaz-kanal-temizligi/" },
@@ -3261,6 +3278,7 @@ export const guides = [
       { t: "note", x: "Not: Bu belge bilgilendirme amaçlıdır; sıklıklar asgari kontrol aralığıdır, bina şartnamesi ve yerel uygulama daha sık temizlik isteyebilir. Dayanak: NFPA 96 (kontrol takvimi, kanal sacı kalınlığı, yanıcı malzemeye mesafe, temizleme açıklıkları)." },
     ],
     related: [
+      { label: "Endüstriyel Mutfak Projeleri", href: "/hizmetler/endustriyel-mutfak-projeleri/" },
       { label: "Endüstriyel Mutfak Projesi: Mimari, Elektrik ve Mekanik Kontrol Listesi", href: "/dokuman-merkezi/endustriyel-mutfak-projesi/" },
       { label: "Davlumbaz Çeşitleri: Seçim ve Egzoz Debisi Hesabı", href: "/dokuman-merkezi/davlumbaz-cesitleri/" },
       { label: "Ekoloji Ünitesi Nedir? Filtre Çeşitleri, Yasal Çerçeve ve Bakım", href: "/dokuman-merkezi/ekoloji-unitesi/" },
@@ -3330,6 +3348,7 @@ export const guides = [
       { t: "note", x: "Not: Bu belge bilgilendirme amaçlıdır; sistem tasarımı üreticinin listeli tasarım kılavuzu ve yetkili firma tarafından yapılır. Dayanak: EN 17446 (ticari mutfaklarda yangın söndürme sistemleri: tasarım, dokümantasyon ve test gereksinimleri), EN 16282-7, UL 300; NFPA 96 (söndürme devreye girince yakıt ve ısı kaynaklarının kesilmesi)." },
     ],
     related: [
+      { label: "Endüstriyel Mutfak Projeleri", href: "/hizmetler/endustriyel-mutfak-projeleri/" },
       { label: "Endüstriyel Mutfak Projesi: Mimari, Elektrik ve Mekanik Kontrol Listesi", href: "/dokuman-merkezi/endustriyel-mutfak-projesi/" },
       { label: "Davlumbaz Çeşitleri: Seçim ve Egzoz Debisi Hesabı", href: "/dokuman-merkezi/davlumbaz-cesitleri/" },
       { label: "Ekoloji Ünitesi Nedir? Filtre Çeşitleri, Yasal Çerçeve ve Bakım", href: "/dokuman-merkezi/ekoloji-unitesi/" },
@@ -3403,6 +3422,7 @@ export const guides = [
       { t: "note", x: "Not: Bu belge ön boyutlandırma ve bilgilendirme amaçlıdır; örnek değerler varsayımdır. Nihai seçim proje hesabı ve üretici verisiyle yapılır. Dayanak: EN 1825-2 (nominal boyut, katsayılar, tortu hacmi)." },
     ],
     related: [
+      { label: "Endüstriyel Mutfak Projeleri", href: "/hizmetler/endustriyel-mutfak-projeleri/" },
       { label: "Endüstriyel Mutfak Projesi: Mimari, Elektrik ve Mekanik Kontrol Listesi", href: "/dokuman-merkezi/endustriyel-mutfak-projesi/" },
       { label: "Davlumbaz Çeşitleri: Seçim ve Egzoz Debisi Hesabı", href: "/dokuman-merkezi/davlumbaz-cesitleri/" },
       { label: "Ekoloji Ünitesi Nedir? Filtre Çeşitleri, Yasal Çerçeve ve Bakım", href: "/dokuman-merkezi/ekoloji-unitesi/" },
@@ -3460,6 +3480,7 @@ export const guides = [
       { t: "note", x: "Not: Bu belge bilgilendirme amaçlıdır; mevzuatın uygulaması belediyeye ve işyeri türüne göre değişir, başvurudan önce yetkili idareyle teyit edilir. Dayanak: Binaların Yangından Korunması Hakkında Yönetmelik; İşyeri Açma ve Çalışma Ruhsatlarına İlişkin Yönetmelik (11.12.2025 değişikliği dahil); gaz dağıtım şirketlerinin teknik şartnameleri (gaz alarm cihazı ve emniyet solenoid vanası)." },
     ],
     related: [
+      { label: "Endüstriyel Mutfak Projeleri", href: "/hizmetler/endustriyel-mutfak-projeleri/" },
       { label: "Ruhsat Öncesi Elektrik ve Mekanik İhtiyaç Listesi", href: "/dokuman-merkezi/ruhsat-oncesi-ihtiyac-listesi/" },
       { label: "Endüstriyel Mutfak Projesi: Mimari, Elektrik ve Mekanik Kontrol Listesi", href: "/dokuman-merkezi/endustriyel-mutfak-projesi/" },
       { label: "Davlumbaz Çeşitleri: Seçim ve Egzoz Debisi Hesabı", href: "/dokuman-merkezi/davlumbaz-cesitleri/" },
@@ -3527,6 +3548,7 @@ export const guides = [
       { t: "note", x: "Not: Bu belge bilgilendirme amaçlıdır; mevzuatın uygulaması idareye ve tesis türüne göre değişir, başvurudan önce yetkili idareyle teyit edilir. Dayanak: Elektrik Tesisleri Proje Yönetmeliği (RG 30.12.2014/29221 mükerrer, madde 2 ve 12); İş Ekipmanlarının Kullanımında Sağlık ve Güvenlik Şartları Yönetmeliği (Ek-III); Planlı Alanlar İmar Yönetmeliği." },
     ],
     related: [
+      { label: "As-Built ve Mevcut Durum Projeleri", href: "/hizmetler/as-built-projeleri/" },
       { label: "Ruhsat Projeleri: Hazırlık ve Koordinasyon", href: "/hizmetler/ruhsat-projeleri/" },
       { label: "Elektrik As-Built: Pano, Tek Hat Şeması ve Ölçümler", href: "/dokuman-merkezi/elektrik-as-built/" },
       { label: "Mekanik As-Built: Tesisat Rölövesi ve Kapasite Kontrolü", href: "/dokuman-merkezi/mekanik-as-built/" },
@@ -3595,6 +3617,7 @@ export const guides = [
       { t: "note", x: "Not: Bu belge ön değerlendirme ve bilgilendirme amaçlıdır; örnek değerler varsayımdır. Nihai değerlendirme ölçüm ve proje hesabıyla yapılır. Dayanak: IEC 60364-4-41 ve 4-43; BS 7671 (411.4.4, 433.1, 514.9); EN 60898-1; İş Ekipmanlarının Kullanımında Sağlık ve Güvenlik Şartları Yönetmeliği (Ek-III)." },
     ],
     related: [
+      { label: "As-Built ve Mevcut Durum Projeleri", href: "/hizmetler/as-built-projeleri/" },
       { label: "Pano Çözümleri", href: "/sistemler/pano-cozumleri/" },
       { label: "As-Built Nedir? Eski Binada Mevcut Durum Projesi Ne Zaman Gerekir?", href: "/dokuman-merkezi/as-built-nedir/" },
       { label: "Mekanik As-Built: Tesisat Rölövesi ve Kapasite Kontrolü", href: "/dokuman-merkezi/mekanik-as-built/" },
@@ -3656,6 +3679,7 @@ export const guides = [
       { t: "note", x: "Not: Bu belge ön değerlendirme ve bilgilendirme amaçlıdır; örnek değerler varsayımdır. Nihai değerlendirme ölçüm, üretici verisi ve proje hesabıyla yapılır." },
     ],
     related: [
+      { label: "As-Built ve Mevcut Durum Projeleri", href: "/hizmetler/as-built-projeleri/" },
       { label: "As-Built Nedir? Eski Binada Mevcut Durum Projesi Ne Zaman Gerekir?", href: "/dokuman-merkezi/as-built-nedir/" },
       { label: "Elektrik As-Built: Pano, Tek Hat Şeması ve Ölçümler", href: "/dokuman-merkezi/elektrik-as-built/" },
       { label: "Zayıf Akım As-Built: Yangın Algılama, Anons, CCTV ve Data", href: "/dokuman-merkezi/zayif-akim-as-built/" },
@@ -3726,6 +3750,7 @@ export const guides = [
       { t: "note", x: "Not: Bu belge ön değerlendirme ve bilgilendirme amaçlıdır; örnek değerler varsayımdır. Dayanak: ANSI/TIA-606 (etiketleme ve kayıt); seslendirme hattı ölçümleri için bkz. [[/dokuman-merkezi/seslendirme-ve-acil-anons/|Rehber 36]]." },
     ],
     related: [
+      { label: "As-Built ve Mevcut Durum Projeleri", href: "/hizmetler/as-built-projeleri/" },
       { label: "As-Built Nedir? Eski Binada Mevcut Durum Projesi Ne Zaman Gerekir?", href: "/dokuman-merkezi/as-built-nedir/" },
       { label: "Elektrik As-Built: Pano, Tek Hat Şeması ve Ölçümler", href: "/dokuman-merkezi/elektrik-as-built/" },
       { label: "Mekanik As-Built: Tesisat Rölövesi ve Kapasite Kontrolü", href: "/dokuman-merkezi/mekanik-as-built/" },

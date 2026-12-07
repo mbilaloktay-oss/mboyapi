@@ -325,7 +325,32 @@ function buildServices() {
       : ""
   }
 
-  ${s.quote ? quoteSection(s.quote, { alt: false }) : ""}
+  ${
+    s.blocks
+      ? `<section class="section section--tight">
+    <div class="wrap prose article">
+      ${s.blocks.map((b) => (b.t === "h2" ? `<h2>${rich(b.x)}</h2>` : guideBlock(b))).join("\n      ")}
+    </div>
+  </section>`
+      : ""
+  }
+
+  ${
+    s.faq
+      ? `<section class="section section--alt section--tight">
+    <div class="wrap">
+      ${sectionHead("Sık sorulanlar", "Merak edilenler")}
+      <div class="faq">
+        ${s.faq
+          .map((f) => `<details class="faq__item"><summary>${esc(f.q)}</summary><p>${rich(f.a)}</p></details>`)
+          .join("\n        ")}
+      </div>
+    </div>
+  </section>`
+      : ""
+  }
+
+  ${s.quote ? quoteSection(s.quote, { alt: false, ...(s.quoteHeading ? { heading: s.quoteHeading } : {}) }) : ""}
 
   ${
     s.related
@@ -344,12 +369,16 @@ function buildServices() {
       : ""
   }
 
-  <section class="section section--tight">
+  ${
+    s.blocks
+      ? ""
+      : `<section class="section section--tight">
     <div class="wrap prose">
       <h2>${esc(serviceClosing.title)}</h2>
       <p class="lead mt-4">${esc(serviceClosing.text)}</p>
     </div>
-  </section>
+  </section>`
+  }
 
   <section class="section section--alt section--tight">
     <div class="wrap">
