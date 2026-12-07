@@ -207,13 +207,21 @@ function buildHome() {
   );
 }
 
+/** WebP kaynağı + JPG yedeği. İlk ekrandaki ana görsel hemen, diğerleri geç yüklenir. */
+function picture(src, attrs, eager = false) {
+  const load = eager ? 'loading="eager" fetchpriority="high"' : 'loading="lazy"';
+  const img = `<img src="${src}" ${attrs} ${load} decoding="async">`;
+  if (!/^\/gorseller\/.+\.jpg$/.test(src)) return img;
+  return `<picture><source type="image/webp" srcset="${src.replace(/\.jpg$/, ".webp")}">${img}</picture>`;
+}
+
 /** Teknik rapor şekli gibi çerçeveli fotoğraf plakası. */
-function plate(p, { w = 1200, h = 675, no = null } = {}) {
+function plate(p, { w = 1200, h = 675, no = null, eager = false } = {}) {
   const img = projectImages[p.slug];
   if (!img) return "";
   return `<figure class="plate">
           <span class="plate__frame">
-            <img src="${imgUrl(img, w, h)}" alt="${esc(img.alt)}" width="${w}" height="${h}" decoding="async">
+            ${picture(imgUrl(img, w, h), `alt="${esc(img.alt)}" width="${w}" height="${h}"`, eager)}
           </span>
           <figcaption>
             ${no ? `<span class="plate__no">${esc(no)}</span>` : ""}
@@ -578,7 +586,7 @@ function buildSystems() {
   <section class="section section--tight">
     <div class="wrap">
       <figure class="sysphoto">
-        <img src="/gorseller/sistemler/${s.photo || s.slug}.jpg" alt="${esc(systemPhotos[s.slug] || s.title)}" width="1688" height="1125" decoding="async">
+        ${picture(`/gorseller/sistemler/${s.photo || s.slug}.jpg`, `alt="${esc(systemPhotos[s.slug] || s.title)}" width="1688" height="1125"`, true)}
         <figcaption>Temsili görsel</figcaption>
       </figure>
     </div>
@@ -857,7 +865,7 @@ function buildProjects() {
     projectImages[p.slug]
       ? `<section class="section section--tight">
     <div class="wrap">
-      ${plate(p, { w: 1400, h: 700, no: `Şekil ${p.index}` })}
+      ${plate(p, { w: 1400, h: 700, no: `Şekil ${p.index}`, eager: true })}
     </div>
   </section>`
       : ""
@@ -1088,7 +1096,7 @@ function buildRequest() {
     .map((s) => {
       const img = serviceImages[s.slug];
       const shot = img
-        ? `<span class="scard__shot"><img src="${img.local}" alt="${esc(img.alt)}" width="720" height="480" decoding="async"></span>`
+        ? `<span class="scard__shot">${picture(img.local, `alt="${esc(img.alt)}" width="720" height="480"`)}</span>`
         : `<span class="scard__shot scard__shot--plain"><span>${esc(s.index)}</span></span>`;
       return `<a class="scard" href="/hizmetler/${s.slug}/">
             ${shot}

@@ -57,6 +57,7 @@ body {
 }
 
 img, svg, video { max-width: 100%; height: auto; display: block; }
+picture { display: contents; }
 
 a { color: inherit; }
 
