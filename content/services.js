@@ -536,28 +536,76 @@ export const services = [
     slug: "teknik-danismanlik-denetim",
     index: "06",
     title: "Teknik Danışmanlık & Denetim",
-    pageTitle: "İşveren Vekilliği, Teknik Müşavirlik ve Denetim",
+    pageTitle: "Teknik Danışmanlık: Kalite Kontrol, Hakediş ve Kesin Hesap",
+    seoTitle: "Teknik Danışmanlık, Hakediş ve Kesin Hesap | MBO Yapı Sistem",
+    description:
+      "Elektrik ve mekanik tesisatta ihale dosyası, saha kalite kontrolü (QA/QC), hakediş ve kesin hesap desteği; rol ve sınırlar baştan yazılı. MBO Yapı Sistem.",
     summary:
-      "Sahadaki imalatların denetlenmesi, kesin hesapların yönetilmesi ve kalite kontrol süreçlerinde işveren adına teknik kontrol, kesin hesap ve hakediş dokümantasyonu desteği sunuyoruz.",
+      "Elektrik ve mekanik tesisatta ihale dosyası, saha kalite kontrolü (QA/QC), hakediş ve kesin hesap desteği; rol ve sınırlar baştan yazılı.",
     lead:
-      "Yatırımınızın her kuruşunun karşılığını aldığınızdan ve projenin kalite standartlarından sapmadığından emin olmak için, işveren tarafında teknik kontrol, kesin hesap ve hakediş dokümantasyonu desteğiniz oluyoruz. MBO Yapı Sistem, ekibimizin şeflik ve yönetim tecrübesiyle sahadaki imalatları sizin adınıza denetler, finansal ve teknik riskleri minimize eder.",
-    points: [
-      {
-        term: "Saha ve Yüklenici Denetimi",
-        text:
-          "Yüklenici firmaların imalatlarının ulusal/uluslararası şartnamelere ve uygulama (Shop-Drawing) projelerine uygunluğunun düzenli kontrolü.",
-      },
-      {
-        term: "Kesin Hesap ve Hakediş Yönetimi",
-        text:
-          "Sahada yapılan işin metrajlarının hassas ölçümü, hakediş dosyalarının incelenmesi ve yatırımcı bütçesinin şeffaflıkla korunması.",
-      },
-      {
-        term: "Keşif ve İhale Dosyası Hazırlığı",
-        text:
-          "Yeni projeler için en uygun teknik cihaz seçimlerinin yapılması (Engineering selection), marka/model onayları ve ihale dokümanlarının oluşturulması.",
-      },
+      "Bir projede kalite, hakediş ve kesin hesap aynı sorunun parçalarıdır: yapılan iş projeye ve şartnameye uygun mu, doğru ölçüldü mü, belgesiyle teslim edildi mi? Elektrik ve mekanik tesisatta ihale dosyası, saha kalite kontrolü (QA/QC), hakediş ve metraj kontrolü, kesin hesap ve teknik dokümantasyon desteği veriyoruz. Rolümüzü ve sorumluluk sınırımızı işe başlamadan yazılı olarak netleştiririz.",
+    blocks: [
+      { t: "h2", x: "Kimler için" },
+      { t: "ul", x: [
+        "Yatırımcılar ve tesis sahipleri: ihale dosyasını hazırlatmak ya da uygulamanın projeye ve şartnameye uygunluğunu kayıtlı kontrollerle izlemek isteyenler.",
+        "Ana yükleniciler: hakediş ve kesin hesap dosyasını dayanaklarıyla hazırlamak ya da kontrol ettirmek isteyenler.",
+      ] },
+      { t: "h2", x: "Hizmet modülleri" },
+      { t: "table", head: ["Modül", "Ne yapılır", "Teslim"], rows: [
+        ["İhale dosyası desteği", "Metraj ve keşif özetinin çıkarılması, teknik şartnamenin hazırlanması ya da kontrolü", "Metraj listesi, keşif özeti, teknik şartname"],
+        ["Saha kalite kontrolü (QA/QC)", "Malzeme onaylarının kontrolü, uygulamanın proje ve şartnameye uygunluğu, ölçüm ve test kayıtlarının izlenmesi, uygunsuzluk takibi", "Kontrol formları, fotoğraflı saha raporu, uygunsuzluk listesi"],
+        ["Hakediş ve metraj kontrolü", "Metrajın projeye ve sahaya göre kontrolü, ataşman düzeni, kalemlerin sözleşme pozlarıyla eşleştirilmesi", "Kontrollü metraj, ataşman listesi, kontrol notu"],
+        ["Kesin hesap ve dokümantasyon", "Kesin hesap dosyasının hazırlanması ya da kontrolü, as-built ile metraj uyumu, eksik doküman takibi", "Kesin hesap dosyası, doküman listesi, açık madde listesi"],
+      ] },
+      { t: "h2", x: "Nasıl çalışırız" },
+      { t: "ol", x: [
+        "**Kapsam ve rol:** hangi tarafta, hangi sistemlerde ve hangi dönemde çalışacağımız yazılır. Teslim: kapsam ve rol tanımı.",
+        "**Doküman incelemesi:** proje, şartname, sözleşme ekleri, onaylı malzeme listeleri ve önceki hakedişler incelenir. Teslim: eksik doküman listesi.",
+        "**Saha ve dosya kontrolü:** saha ziyaret planına göre, metraj ve dosyalar masa başında kontrol edilir. Teslim: kontrol formları ve fotoğraflı saha raporu.",
+        "**Rapor ve toplantı:** bulgular önceliklendirilir; ilgili taraflarla toplantıda sorumlu ve kapanış tarihi belirlenir. Teslim: toplantı tutanağı ve açık madde listesi.",
+        "**Kapanış:** açık maddeler kapatılır, kesin hesap ya da teslim dosyası tamamlanır. Teslim: kapanış raporu.",
+      ] },
+      { t: "h2", x: "Kontrol raporunda neler var" },
+      { t: "ul", x: [
+        "Kontrol edilen alan ve sistem",
+        "Bulgu, fotoğraf ve dayanağı (proje, şartname ya da onaylı malzeme)",
+        "Önem derecesi, sorumlu taraf ve kapanış tarihi",
+        "Önceki raporlardaki açık maddelerin durumu",
+      ] },
+      { t: "h2", x: "Sorumluluk sınırı" },
+      { t: "ul", x: [
+        "Yapı denetim kuruluşu değiliz; yasal yapı denetimi ve sorumluluğu bu hizmetin dışındadır.",
+        "Proje imzası ve müelliflik bu hizmetin parçası değildir; ruhsat projelerini yetkili müellif mühendisler imzalar.",
+        "Raporlarımız mühendislik kontrol kayıtlarıdır; akredite kuruluş raporu gereken işlerde bunu teklifte ayrıca belirtiriz.",
+        "Onay ve ödeme kararı sözleşme taraflarına aittir; biz bulguyu ve dayanağını sunarız.",
+      ] },
+      { t: "h2", x: "Rol ve ücretlendirme" },
+      { t: "p", x: "Rolümüzü teklifte açıkça yazarız; aynı işte hem uygulama yüklenicisi hem kontrol tarafı olmayız. Ücretlendirme kapsama ve süreye göre iş paketi bazında ya da aylık olarak teklifte netleşir." },
+      { t: "h2", x: "Deneyim" },
+      { t: "ul", x: [
+        "MBO projesi: İFM VakıfBank, elektrik kesin hesap çalışmaları (yüklenici adına): kesin hesap ve dokümantasyon yönetimi.",
+        "MBO projesi: İFM Ziraat Bankası, başkanlık katları elektrik ve mekanik projeleri: uygulama projeleri ve teknik dokümantasyon.",
+        "Mühendislik kadromuzun MBO öncesi görevi: Metropol İstanbul, teknik ofis ve saha koordinasyonu.",
+      ] },
     ],
+    faq: [
+      { q: "Yapı denetim hizmeti veriyor musunuz?", a: "Hayır. Yapı denetim kuruluşu değiliz; yasal yapı denetimi bu hizmetin dışındadır. Uygulamanın proje ve şartnameye uygunluğunu kontrol eder, bulguları kayıt altına alırız." },
+      { q: "Yalnız kesin hesap için de çalışıyor musunuz?", a: "Evet. Kesin hesap dosyasının hazırlanması ya da kontrolü tek başına bir iş paketi olabilir." },
+      { q: "Raporlarınız resmi geçerli mi?", a: "Raporlarımız mühendislik kontrol kayıtlarıdır. Akredite kuruluş raporu gereken işlerde bunu teklifte ayrıca belirtir, ilgili kuruluşla koordinasyonu yürütürüz." },
+      { q: "Teklif için hangi bilgiler gerekir?", a: "Proje ve sistem listesi, işin bugünkü durumu, sözleşme ve şartname, önceki hakedişler ve beklediğiniz rol (ihale dosyası, kalite kontrol, hakediş ya da kesin hesap)." },
+    ],
+    related: [
+      { label: "Test, Devreye Alma ve QA/QC", href: "/hizmetler/test-devreye-alma/" },
+      { label: "MEP Koordinasyon ve Teknik Ofis", href: "/hizmetler/mep-koordinasyon/" },
+      { label: "As-Built ve Mevcut Durum Projeleri", href: "/hizmetler/as-built-projeleri/" },
+    ],
+    call: {
+      text: "Projenizde ihale dosyası, kalite kontrol, hakediş ya da kesin hesap desteğine ihtiyacınız varsa bilgi ve teklif için bizimle iletişime geçebilirsiniz.",
+      actions: [
+        { label: "Keşif İste", href: "/kesif-iste/" },
+        { label: "WhatsApp", href: "https://wa.me/905424747479" },
+      ],
+    },
   },
 
   {
