@@ -236,33 +236,109 @@ export const services = [
     slug: "bms-zayif-akim-yangin-guvenligi",
     index: "03",
     title: "BMS, Zayıf Akım ve Yangın Güvenliği",
-    pageTitle: "Bina Otomasyonu (BMS) ve Entegre Güvenlik Sistemleri",
+    pageTitle: "BMS, Zayıf Akım ve Yangın Güvenliği",
+    seoTitle: "BMS, Zayıf Akım ve Yangın Güvenliği | MBO Yapı Sistem",
+    description:
+      "Bina otomasyonu, zayıf akım ve yangın güvenliği sistemlerinde kurulum, entegrasyon ve test: nokta listesi, senaryo testi, kayıtlı teslim. MBO Yapı Sistem.",
     summary:
-      "Elektrik ve mekanik disiplinleri tek bir dijital akılda birleştiriyor; yangın algılama, gazlı söndürme ve IP güvenlik sistemlerini uygulama projeleriyle birlikte anahtar teslim sunuyoruz.",
+      "Bina otomasyonu, zayıf akım ve yangın güvenliği sistemlerinde kurulum, entegrasyon ve test: nokta listesi, senaryo testi, kayıtlı teslim.",
     lead:
-      "Modern yapılar sadece elektromekanik bileşenlerden değil, bu bileşenleri tek bir merkezden yöneten “dijital bir akıldan” oluşur. MBO Yapı Sistem olarak, karmaşık tesislerin mekanik ve elektrik disiplinlerini Bina Yönetim Sistemleri (BMS) çatısı altında entegre ediyor; can ve mal güvenliğini en üst düzeye çıkaran zayıf akım çözümlerini, sahadaki uygulama projeleriyle (Shop-Drawing) birleştirerek anahtar teslim sunuyoruz.",
-    points: [
-      {
-        term: "Çoklu Protokol Entegrasyonu",
-        text:
-          "Tesisinizdeki farklı disiplinlere ait cihazların tek bir merkezden izlenmesi ve yönetilmesi için; BACnet (IP/MSTP), Modbus (RTU/TCP), Profibus, LonWorks, M-Bus, DALI, KNX ve SNMP haberleşme protokollerini kapsayan, donanım bağımsız sistem entegrasyonu sunuyoruz.",
-      },
-      {
-        term: "Enerji İzleme ve BMS Yazılımı",
-        text:
-          "M-Bus ve Modbus tabanlı sayaçların entegre edilerek enerji analizlerinin yapılması; ısıtma-soğutma (HVAC) ve güç sistemlerinin senaryo tabanlı yönetimi. Devreye alma (Commissioning) aşamasında tüm haberleşme katmanlarının uçtan uca test edilmesi.",
-      },
-      {
-        term: "Yangın Algılama ve Söndürme",
-        text:
-          "Sistem/Server odaları için kalıntısız, üretici onaylı gazlı söndürme sistemleri (FK-5-1-12 ve inert gaz gibi), hassas adresli yangın algılama altyapıları ve acil durum senaryolarının (asansör kuyulama, duman tahliye vb.) saha entegrasyonu.",
-      },
-      {
-        term: "IP CCTV ve Zayıf Akım Sistemleri",
-        text:
-          "Tesis genelinde uçtan uca IP tabanlı güvenlik kamera sistemleri, biyometrik/kartlı geçiş kontrol altyapıları ile tesisin dijital omurgasını oluşturan fiber optik ve bakır (Cat6/Cat7) yapısal kablolama çözümleri.",
-      },
+      "Bina otomasyonu, zayıf akım ve yangın güvenliği sistemleri çoğu zaman ayrı yüklenicilerden gelir ama binada tek bir senaryoyla çalışmak zorundadır: yangın alarmı geldiğinde santraller durur, damperler kapanır, anons başlar, kaçış yolundaki kartlı geçiş kapıları açılır. Bu sistemlerin kurulumunu, birbirleriyle ve elektrik-mekanik tesisatla entegrasyonunu yönetiyor; her noktayı ve her senaryoyu test edip kayıtlarıyla teslim ediyoruz. Programlamayı proje bazlı entegratör yapar; testleri biz planlar ve kayda alırız.",
+    blocks: [
+      { t: "h2", x: "Ne zaman çağrılırız?" },
+      { t: "ul", x: [
+        "Yeni bir binada BMS, yangın ve zayıf akım işlerini tek bir koordinasyon ve test planına bağlamak istiyorsanız",
+        "BMS ekranında noktalar var ama sahadaki cihazla doğrulanmamışsa ve alarmlara güvenilmiyorsa",
+        "Yangın senaryosunda hangi sistemin ne yapacağı (yangın matrisi) yazılı değilse ya da hiç denenmediyse",
+        "Data, CCTV ya da kartlı geçiş altyapısı kurulacak, mevcut altyapı test edilip belgelenecekse",
+      ] },
+      { t: "h2", x: "Kapsam" },
+      { t: "table", head: ["Sistem", "Kapsam"], rows: [
+        ["BMS ve otomasyon", "DDC (SBS) panoları, saha cihazları (sensör, vana ve damper motoru), kontrolör ağı; nokta listesi, nokta testleri, alarm ve trend kontrolü; KNX ve DALI altyapısı"],
+        ["Yangın algılama ve acil anons", "Dedektör, buton, siren ve modüllerin kurulumu; yangın matrisine göre çıkış bağlantıları; acil anons ve seslendirme"],
+        ["Gazlı söndürme ve sprinkler", "Pano odası ve teknik hacimlerde gazlı söndürme (FK-5-1-12 ve inert gaz gibi), sprinkler tesisatı; projelendirme ve kurulum sürecinin yönetimi"],
+        ["Yapısal kablolama ve fiber", "Cat6 ve Cat6A kablolama, fiber omurga, rack kabinler; kablo sertifikasyon testi ve raporu"],
+        ["CCTV ve güvenlik", "Kamera, kayıt ve izleme altyapısı; kartlı geçiş ve turnike altyapısı"],
+      ] },
+      { t: "h2", x: "BMS mimarisi: dört katman, dört test" },
+      { t: "table", head: ["Katman", "Ne içerir", "Nasıl test edilir"], rows: [
+        ["Saha cihazları", "Sensörler, vana ve damper motorları, durum kontakları", "Nokta testi: sahadaki değer ekrandaki değerle karşılaştırılır"],
+        ["Kontrolör ve DDC (SBS) panosu", "Giriş-çıkış modülleri, kontrol programı", "Fonksiyon testi: kontrol senaryosu adım adım denenir"],
+        ["Ağ ve haberleşme", "Kontrolör ağı; BACnet ya da Modbus gibi protokollerle üçüncü taraf bağlantılar", "Haberleşme testi: her cihazın verisi ve alarmı doğru adreste"],
+        ["Arayüz", "Grafik ekranlar, alarm listesi, trendler", "Alarm ve trend testi: öncelik, mesaj ve kayıt doğru"],
+      ] },
+      { t: "h2", x: "Üçüncü taraf sistemlerle arayüz" },
+      { t: "p", x: "Tipik ayrım aşağıdadır; kesin sınır şartname ve sözleşmeyle netleşir." },
+      { t: "table", head: ["Sistem", "Tipik bağlantı", "Sağlayan", "Test"], rows: [
+        ["Yangın algılama paneli", "Kontak ya da haberleşme ağ geçidi", "Yangın sistemi yüklenicisi", "Yangın senaryosu entegre testi"],
+        ["Jeneratör ve ATS", "Durum ve arıza kontakları, haberleşme", "Jeneratör tedarikçisi", "Şebeke kesintisi senaryosu"],
+        ["Enerji analizörleri", "Haberleşme (Modbus gibi)", "Elektrik yüklenicisi", "Ölçülen değerlerin karşılaştırılması"],
+        ["Asansörler", "Durum ve arıza kontakları; yangında kat davranışı", "Asansör firması", "Yangın senaryosunda asansör davranışı"],
+        ["Paket mekanik cihazlar (chiller, VRF)", "Haberleşme ağ geçidi", "Cihaz tedarikçisi", "Nokta ve alarm testi"],
+        ["Aydınlatma kontrolü (KNX, DALI)", "Ağ geçidi", "Entegratör", "Senaryo ve zaman programı testi"],
+      ] },
+      { t: "h2", x: "Yangın güvenliğinde rol ayrımı" },
+      { t: "p", x: "Yangın algılama ve söndürme sistemlerinde projelendirme ve kurulum sürecini yönetiyoruz; uygulama işin büyüklüğüne göre kendi ekibimizle ya da alt yüklenicilerle yapılır. Projelendirme ve uygulamada ilgili standartlar ve üretici gereklilikleri esas alınır. Yangın matrisi (sebep-sonuç tablosu) proje başında yazılır ve bütün taraflarla entegre testte denenir. Pano odalarında termal kamerayla pano kontrolü ve gazlı söndürme birlikte ele alınır: Pano Çözümleri." },
+      { t: "h2", x: "Nasıl çalışıyoruz" },
+      { t: "ol", x: [
+        "**Keşif ve doküman incelemesi:** projeler, şartname, cihaz ve nokta listeleri incelenir; eksikler ve arayüzler çıkarılır. Teslim: ön değerlendirme notu ve eksik doküman listesi.",
+        "**Plan:** nokta listesi, yangın matrisi, arayüz listesi ve test planı yazılır. Teslim: onaya sunulan nokta listesi, yangın matrisi ve test planı.",
+        "**Kurulum:** cihazlar ve kablolama onaylı çizimlere göre kurulur, kablolar etiketlenir. Teslim: saha kontrol formları ve etiket listesi.",
+        "**Testler:** kablo sertifikasyon testleri, nokta testleri, alarm ve trend kontrolleri yapılır. Teslim: sertifikasyon raporu ve nokta test kayıtları.",
+        "**Entegre senaryo testleri:** yangın, şebeke kesintisi ve jeneratöre geçiş senaryoları ilgili taraflarla denenir. Teslim: senaryo test raporu ve açık madde listesi.",
+        "**İşletmeye teslim:** işletme ekibi eğitilir, yazılım yedekleri entegratörden alınır. Teslim: teslim dosyası ve eğitim kaydı.",
+      ] },
+      { t: "h2", x: "Teslim dosyası" },
+      { t: "ul", x: [
+        "Nokta listesi ve nokta test kayıtları",
+        "Yangın matrisi ve senaryo test raporu",
+        "Kablo sertifikasyon raporu, etiket ve port listeleri",
+        "Sistem şemaları ve as-built çizimlere işlenecek saha değişiklikleri",
+        "Entegratörden alınan yazılım yedekleri ve parametre listeleri",
+        "Açık madde listesi, kullanım notları ve eğitim kaydı",
+      ] },
+      { t: "h2", x: "Sizden beklediklerimiz" },
+      { t: "ul", x: [
+        "Güncel projeler, şartname ve cihaz listeleri",
+        "Mekanik ve elektrik tarafının kontrol senaryoları",
+        "Üçüncü taraf sistemlerin haberleşme bilgileri ve sorumluları",
+        "Test günleri için erişim, kesinti izinleri ve tarafların sahada bulunması",
+      ] },
+      { t: "h2", x: "Kapsam dışı" },
+      { t: "ul", x: [
+        "Proje imzası ve müelliflik",
+        "Gaz dolumu ve üreticinin gerektirdiği servis işlemleri (üretici onaylı firmalarca yapılır)",
+        "Yazılım lisansları ve üretici yazılım geliştirmesi",
+        "Yasal periyodik kontroller ve belgeleri",
+      ] },
+      { t: "h2", x: "Deneyim" },
+      { t: "p", x: "Medine Havalimanı HBMS ve mekanik otomasyon projesinde şantiye şefi olarak görev almış mühendislik kadromuz, nokta testlerini ve entegre senaryoları bu deneyimle planlar: bir sensör ekranda göründüğü için değil, sahadaki cihazla doğrulandığı için teslim edilir." },
     ],
+    faq: [
+      { q: "BMS programlamasını siz mi yapıyorsunuz?", a: "Hayır. Programlama proje bazlı entegratörle yapılır; nokta listesini, test senaryolarını ve kabul kayıtlarını biz planlar ve yönetiriz." },
+      { q: "Gazlı söndürmede hangi gaz kullanılır?", a: "Gaz türü mahallin kullanımına, insanlı ya da insansız olmasına ve hacmine göre seçilir; FK-5-1-12 ve inert gaz gibi seçenekler değerlendirilir. Projelendirme ve uygulamada ilgili standartlar ve üretici gereklilikleri esas alınır." },
+      { q: "Mevcut BMS çalışıyor ama güvenilmiyor; ne yaparsınız?", a: "Önce nokta listesi sahadaki cihazlarla karşılaştırılır, çalışmayan noktalar ve yanlış alarmlar listelenir; düzeltme planı bu listeye göre yapılır." },
+      { q: "Teklif için hangi bilgiler gerekir?", a: "Projeler ve şartname, sistem ve cihaz listesi, kurulumun bugünkü durumu, sahadaki diğer yükleniciler ve hedef kabul tarihi." },
+    ],
+    related: [
+      { label: "Pano Çözümleri", href: "/sistemler/pano-cozumleri/" },
+      { label: "Test, Devreye Alma ve QA/QC", href: "/hizmetler/test-devreye-alma/" },
+      { label: "Mekanik Tesisat ve HVAC", href: "/hizmetler/mekanik-hvac-sistemleri/" },
+      { label: "Elektrik Taahhüt ve Güç Sistemleri", href: "/hizmetler/elektrik-taahhut-guc-sistemleri/" },
+      { label: "DDC (SBS) Panoları: Devreye Alma Kontrol Listesi", href: "/dokuman-merkezi/ddc-panosu-devreye-alma/" },
+      { label: "Yangın Algılama Senaryosu: Alarmdan Tahliyeye Adımlar", href: "/dokuman-merkezi/yangin-algilama-senaryosu/" },
+      { label: "Yangın Matrisi Nedir? Sebep-Sonuç Tablosu Nasıl Hazırlanır?", href: "/dokuman-merkezi/yangin-matrisi/" },
+      { label: "Yapısal Kablolama: Cat6, Cat6A ve Data Altyapısı", href: "/dokuman-merkezi/yapisal-kablolama-data-altyapisi/" },
+      { label: "Fiber Optik Nedir? Single-mode, Multimode ve Kayıp Hesabı", href: "/dokuman-merkezi/fiber-optik-altyapi/" },
+    ],
+    call: {
+      text: "Bina otomasyonu, yangın ya da zayıf akım işiniz varsa bilgi ve teklif için bizimle iletişime geçebilirsiniz.",
+      actions: [
+        { label: "Teklif iste", href: "mailto:info@mboyapi.com?subject=%5BTEKLIF-WEB%5D%20Zay%C4%B1f%20Ak%C4%B1m" },
+        { label: "WhatsApp", href: "https://wa.me/905424747479" },
+        { label: "Keşif İste", href: "/kesif-iste/" },
+      ],
+    },
   },
 
   {
