@@ -438,28 +438,98 @@ export const services = [
     slug: "test-devreye-alma",
     index: "05",
     title: "Test & Devreye Alma",
-    pageTitle: "Test, Devreye Alma ve İşletmeye Geçiş Yönetimi",
+    pageTitle: "Test, Devreye Alma ve QA/QC",
+    seoTitle: "Test, Devreye Alma ve QA/QC | MBO Yapı Sistem",
+    description:
+      "Elektrik, mekanik ve otomasyon sistemlerinde QA/QC, test ve devreye alma: test planı, kabul kayıtları ve işletme ekibine kontrollü teslim. MBO Yapı Sistem.",
     summary:
-      "Kurulan sistemlerin senaryo testlerini yapıyor, otomasyon haberleşmelerini doğrulayarak tesisin kontrollü işletmeye geçişini sağlıyoruz.",
+      "Elektrik, mekanik ve otomasyon sistemlerinde QA/QC, test ve devreye alma: test planı, kabul kayıtları ve işletme ekibine kontrollü teslim.",
     lead:
-      "Bir projenin en kritik ve sancılı evresi, kağıt üzerindeki tasarımların sahada can bulduğu o ilk anlardır. MBO Yapı Sistem olarak, Zorlu ve Emaar gibi dev tesislerin işletmeye alınma süreçlerindeki tecrübemizle; elektromekanik ve otomasyon sistemlerinin uluslararası standartlara (ASHRAE, IEC) göre fonksiyonel testlerini yapıyor, tesisinizin planlı testler ve kayıtlı kabulle “işletmeye geçişini” (Commissioning) sağlıyoruz.",
-    points: [
-      {
-        term: "Fonksiyonel Senaryo Testleri",
-        text:
-          "Yangın, elektrik kesintisi ve acil durum senaryolarında tüm sistemlerin (BMS, HVAC, Jeneratör) entegre şekilde çalışmasının doğrulanması.",
-      },
-      {
-        term: "Saha Optimizasyonu",
-        text:
-          "Tasarım değerleri ile saha gerçekleri arasındaki sapmaların tespit edilip, cihazların en yüksek enerji verimliliğiyle çalışacak şekilde kalibre edilmesi.",
-      },
-      {
-        term: "As-Built ve Dokümantasyon",
-        text:
-          "Sahadaki nihai durumun eksiksiz as-built projelere dönüştürülmesi ve tesis işletme ekiplerine gerekli teknik eğitimlerin verilerek el kitaplarının teslimi.",
-      },
+      "Bir sistemin kurulmuş olması, çalışır hâlde teslim edildiği anlamına gelmez. Malzeme onayından kabul tutanağına kadar her adımı bir kontrol planına bağlıyor; elektrik, mekanik ve otomasyon sistemlerini sahada test edip kayıtlarıyla birlikte işletme ekibine teslim ediyoruz.",
+    blocks: [
+      { t: "h2", x: "Ne zaman çağrılırız?" },
+      { t: "ul", x: [
+        "Kurulum bitmek üzere ama yazılı bir devreye alma planı yoksa",
+        "Ana yüklenici olarak test ve kabul dokümantasyonunu bir mühendislik ekibine devretmek istiyorsanız",
+        "Mevcut bir tesiste sistemler birlikte çalışmıyor, senaryolar belirsiz ya da kayıtlar eksikse",
+        "İşveren kabulünden önce açık maddeleri dışarıdan bir mühendis gözüyle listelemek istiyorsanız",
+      ] },
+      { t: "h2", x: "Kapsam" },
+      { t: "ul", x: [
+        "**QA/QC:** malzeme onay dosyaları, kontrol ve test planı (ITP), saha kontrol formları, uygunsuzluk ve düzeltme kayıtları",
+        "**Ön testler:** izolasyon, süreklilik ve döngü empedansı ölçümleri, kablo sertifikasyon testleri, pano bağlantı ve etiket kontrolleri",
+        "**Ekipman devreye alma:** pano, sürücü, jeneratör ve ATS, pompa ve klima santrali gibi ekipmanların ayar ve fonksiyon testleri; üretici gereklilikleriyle uyum kontrolü",
+        "**Otomasyon ve BMS:** nokta listesine göre nokta testleri, alarm ve trend kontrolleri. Programlamayı proje bazlı entegratör yapar; testleri biz planlar ve kayda alırız",
+        "**Entegre sistem testleri:** elektrik kesintisi, jeneratöre geçiş ve yangın senaryolarında sistemlerin birlikte çalışmasının ilgili taraflarla doğrulanması",
+        "**Test, ayar ve balanslama (TAB):** hava ve su debilerinin proje değerlerine göre ayarlanması ve raporlanması",
+        "**İşletmeye geçiş:** eğitim, teslim dosyası ve açık maddelerin kapanış takibi",
+      ] },
+      { t: "h2", x: "Test seviyeleri" },
+      { t: "table", head: ["Seviye", "Ne doğrulanır", "Kayıt"], rows: [
+        ["Fabrika kabul testi (FAT)", "Panonun imalatçı atölyesinde, sevkiyattan önce kablaj ve fonksiyon kontrolü", "FAT tutanağı"],
+        ["Saha ön testleri", "Kurulumun doğruluğu: bağlantı, ölçüm, etiket", "Ölçüm formları"],
+        ["Ekipman devreye alma", "Her ekipmanın ayarları ve tek başına çalışması", "Devreye alma formu, parametre listesi"],
+        ["Fonksiyon testleri", "Sistemin kontrol senaryolarına göre çalışması", "Fonksiyon test formu"],
+        ["Entegre sistem testi", "Sistemlerin birlikte, senaryo altında çalışması", "Senaryo test raporu"],
+        ["Kabul", "Açık maddelerin kapanması ve işletmeye teslim", "Kabul tutanağı"],
+      ] },
+      { t: "h2", x: "Nasıl çalışıyoruz" },
+      { t: "ol", x: [
+        "**Keşif ve doküman incelemesi:** projeler, şartname, ekipman listesi ve mevcut kayıtlar incelenir. Teslim: ön değerlendirme notu ve eksik doküman listesi.",
+        "**Plan:** test seviyeleri, sıra, sorumlular ve kabul kriterleri yazılı hâle gelir. Teslim: devreye alma planı ve ITP.",
+        "**QA/QC ve ön testler:** malzeme onayları, saha kontrolleri ve ölçümler yapılır. Teslim: kontrol formları, ölçüm kayıtları, uygunsuzluk listesi.",
+        "**Ekipman ve fonksiyon testleri:** ekipmanlar ayarlanır, senaryolar tek tek denenir. Teslim: test formları ve parametre listeleri.",
+        "**Entegre testler ve kabul:** sistemler birlikte test edilir, açık maddeler kapatılır. Teslim: senaryo test raporu, açık madde listesi, kabul tutanağı.",
+        "**İşletmeye teslim:** işletme ekibi eğitilir, dosya teslim edilir. Teslim: teslim dosyası ve eğitim kaydı.",
+      ] },
+      { t: "h2", x: "Teslim dosyası" },
+      { t: "ul", x: [
+        "Devreye alma planı ve ITP",
+        "Ölçüm ve test formları, FAT tutanakları",
+        "Ekipman parametre listeleri ve ayar değerleri",
+        "Nokta listesi, nokta test kayıtları ve entegratörden alınan yazılım yedekleri",
+        "Açık madde listesi ve kapanış kayıtları",
+        "As-built çizimlere işlenecek saha değişiklikleri listesi",
+        "İşletme ve bakım için kısa kullanım notları, eğitim kaydı",
+      ] },
+      { t: "h2", x: "Sizden beklediklerimiz" },
+      { t: "ul", x: [
+        "Güncel projeler, şartname, ekipman listesi ve üretici dokümanları",
+        "Test günleri için enerji, su, erişim ve kesinti izinleri",
+        "Tedarikçi ve entegratörün test günlerinde sahada bulunması",
+        "Kabul kriterlerini onaylayacak yetkilinin belirlenmesi",
+      ] },
+      { t: "h2", x: "Kapsam dışı" },
+      { t: "ul", x: [
+        "Yasal periyodik kontroller ve bu kontrollerin belgeleri",
+        "Akredite kuruluş raporu gerektiren testler",
+        "Proje imzası ve müelliflik",
+        "Üretici servis işlemleri ve yazılım lisansları",
+      ] },
+      { t: "h2", x: "Ölçüm ve test olanaklarımız" },
+      { t: "p", x: "Termal kamera, enerji analizörü, izolasyon ve döngü empedansı test cihazı ve kablo sertifikasyon test cihazıyla ölçümleri kendi cihazlarımızla yapıyoruz. Panolar yük altındayken termal kamerayla taranır; ısınan bağlantı ve elemanlar arıza ya da yangına dönüşmeden tespit edilir, bulgular fotoğraflı raporla önceliklendirilir." },
+      { t: "h2", x: "Deneyim" },
+      { t: "p", x: "Mühendislik kadromuz Emaar Square'de uygulama ve devreye almada teknik sorumluluk üstlendi; Medine Havalimanı HBMS ve mekanik otomasyon projesinde şantiye şefi olarak görev aldı. Bu görevlerden çıkan temel ders: devreye alma planı kurulum bittikten sonra değil, proje başında hazırlanmalıdır." },
     ],
+    faq: [
+      { q: "Devreye almayı kurulumu yapan yüklenici yapamaz mı?", a: "Yapabilir; önemli olan testlerin plana, kabul kriterine ve kayda bağlanmasıdır. Kurulumu başka bir firma yaptıysa planlamayı, test yönetimini ve kayıt düzenini üstlenebiliriz." },
+      { q: "Akredite test raporu veriyor musunuz?", a: "Raporlarımız mühendislik test ve kabul kayıtlarıdır. Akredite kuruluş raporu gereken işlerde bunu teklifte ayrıca belirtir, ilgili kuruluşla koordinasyonu yürütürüz." },
+      { q: "Otomasyon programlamasını siz mi yapıyorsunuz?", a: "Programlama proje bazlı entegratörle yapılır; test senaryolarını, nokta testlerini ve kabul kayıtlarını biz planlar ve yönetiriz." },
+      { q: "Teklif için hangi bilgiler gerekir?", a: "Projeler ve şartname, sistem listesi, kurulumun bugünkü durumu, hedef kabul tarihi ve sahadaki diğer taraflar." },
+    ],
+    related: [
+      { label: "Periyodik Bakım ve Teknik İşletme", href: "/hizmetler/periyodik-bakim-tesis-isletmesi/" },
+      { label: "As-Built ve Mevcut Durum Projeleri", href: "/hizmetler/as-built-projeleri/" },
+      { label: "Pano Çözümleri", href: "/sistemler/pano-cozumleri/" },
+      { label: "Devreye alma (commissioning) süreci rehberi", href: "/dokuman-merkezi/devreye-alma-sureci/" },
+    ],
+    call: {
+      text: "Devreye alma aşamasına yaklaşan bir projeniz varsa bilgi ve teklif için bizimle iletişime geçebilirsiniz.",
+      actions: [
+        { label: "Keşif İste", href: "/kesif-iste/" },
+        { label: "WhatsApp", href: "https://wa.me/905424747479" },
+      ],
+    },
   },
 
   {
