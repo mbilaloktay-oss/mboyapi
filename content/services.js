@@ -717,28 +717,82 @@ export const services = [
     slug: "endustriyel-ekipman-yedek-parca",
     index: "08",
     title: "Endüstriyel Ekipman & Yedek Parça",
-    pageTitle: "Kritik Ekipman Tedariki ve Yedek Parça Yönetimi",
+    pageTitle: "Endüstriyel Ekipman ve Yedek Parça",
+    seoTitle: "Endüstriyel Ekipman ve Yedek Parça | MBO Yapı Sistem",
+    description:
+      "PLC, sürücü, operatör paneli ve saha ekipmanında ürün ve yedek parça tedariki: doğru kod, uyum kontrolü, yurt içi ve yurt dışı seçenekler. MBO Yapı Sistem.",
     summary:
-      "Tesislerin kesintisiz çalışması için kritik önem taşıyan otomasyon, mekanik ve elektrik şalt malzemelerinin doğru seçimini yapıyor ve tedarik sürecini yönetiyoruz.",
+      "PLC, sürücü, operatör paneli ve saha ekipmanında ürün ve yedek parça tedariki: doğru kod, uyum kontrolü, yurt içi ve yurt dışı seçenekler.",
     lead:
-      "Zamanın maliyet olduğu endüstriyel tesislerde ve ticari işletmelerde, kritik bileşenlerin arızalanması büyük operasyonel kayıplara yol açar. Tesisinizin kalbi olan elektromekanik ve otomasyon ekipmanlarının doğru analizini yapıyor, yurt içi ve yurt dışı tedarik seçeneklerimizle en doğru donanımı teslim sürelerini baştan netleştirerek sahaya ulaştırıyoruz.",
-    points: [
-      {
-        term: "Mühendislik Destekli Seçim",
-        text:
-          "Sadece parça satışı değil; bozulan veya ömrünü tamamlayan sistemin yerine, güncel teknolojiye ve kapasiteye en uygun ürünün (Retrofit) mühendislik hesaplarıyla seçilmesi.",
-      },
-      {
-        term: "Otomasyon ve Şalt Malzemeleri",
-        text:
-          "Kesiciler, frekans konvertörleri (sürücüler), BMS kontrolörleri ve sensör/valf gruplarında dünya markalarının (Siemens, Schneider, ABB vb.) tedariki.",
-      },
-      {
-        term: "Hızlı Tedarik ve Lojistik",
-        text:
-          "Üretim hattının durmaması için kritik yedek parçaların planlanması ve sahaya zamanında teslim operasyonunun yönetilmesi.",
-      },
+      "Tekil ürün ve yedek parça tedariki için. Otomasyon sisteminin seçimi, kurulumu ve devreye alması için: [[/sistemler/otomasyon-ve-kontrol/|Otomasyon ve Kontrol Çözümleri]].",
+    blocks: [
+      { t: "p", x: "Arızalı bir sürücünün ya da durmuş bir PLC modülünün yerine doğru ürünü bulmak yalnız kodu eşleştirmek değildir; sürüm, yazılım ve bağlantı uyumu da doğrulanmalıdır. Ürün kodunu, sürümünü ve sistemdeki görevini kontrol ediyor, yurt içi ve yurt dışı tedarik seçeneklerimizle temin ediyor, teslim sürelerini baştan netleştirerek planlıyoruz. Üretici ya da bayi değiliz. Şartnameye ve ihtiyaca göre Siemens, ABB, Schneider, Omron, Mitsubishi, Fanuc, Honeywell ve Bosch gibi üreticilerin ürünlerini temin edip uyguluyoruz." },
+      { t: "h2", x: "Ne zaman çağrılırız?" },
+      { t: "ul", x: [
+        "Arızalı bir PLC modülü, sürücü ya da operatör panelinin yerine aynı ya da uyumlu ürün gerekiyorsa",
+        "Üretimi durmuş bir ürün için muadil ya da yeni nesil seçenek arıyorsanız",
+        "Bir proje ya da revizyon için ürün listesinin tamamını tek muhataptan almak istiyorsanız",
+        "Kritik ekipman için yedek parça listesi ve stok planı hazırlamak istiyorsanız",
+      ] },
+      { t: "h2", x: "Ürün grupları" },
+      { t: "table", head: ["Grup", "Örnekler"], rows: [
+        ["PLC ve giriş-çıkış modülleri", "İşlemci, giriş-çıkış ve haberleşme modülleri, güç kaynakları"],
+        ["Operatör panelleri", "Dokunmatik operatör panelleri ve aksesuarları"],
+        ["Sürücüler ve motor kontrol", "Frekans konvertörleri, yumuşak yolvericiler, servo sürücüler"],
+        ["Şalt ve koruma", "Kesiciler, kontaktörler, motor koruma şalterleri, röleler"],
+        ["Sensör ve saha ekipmanı", "Endüktif ve fotoelektrik sensörler, basınç ve sıcaklık transmitterleri"],
+        ["Ölçüm ve izleme", "Enerji analizörleri, akım trafoları, ölçü cihazları"],
+        ["Robot ve CNC", "Robot ve CNC tezgâhı yedek parçaları"],
+      ] },
+      { t: "h2", x: "Hızlı teklif için hazırlayın" },
+      { t: "p", x: "Ürünün marka, model ve sipariş kodu (etiket fotoğrafı yeterli), adet, istenen teslim tarihi, muadilin kabul edilip edilmeyeceği ve montaj ya da devreye alma ihtiyacı. Yazılımlı ürünlerde (PLC, operatör paneli, sürücü) mevcut yazılım sürümü ve program yedeğinin olup olmadığı da sorulur." },
+      { t: "h2", x: "Muadil ve eskiyen ürünler" },
+      { t: "p", x: "Aynı ürün bulunamıyorsa ya da üretimi durmuşsa muadil ürün, uyum doğrulanırsa kullanılabilir: bağlantı ve montaj ölçüleri, giriş-çıkış tipi, haberleşme, yazılım ve sürüm uyumu kontrol edilir. Program dönüşümü gerekiyorsa iş ürün tedarikinden çıkar; sistemin yeni nesle geçişi Otomasyon ve Kontrol Çözümleri kapsamında planlanır ve programlamayı proje bazlı entegratör yapar." },
+      { t: "h2", x: "Yedek parça planı: arıza olmadan önce" },
+      { t: "ol", x: [
+        "Duruşa yol açacak kritik bileşenler listelenir: PLC, modüller, sürücüler, güç kaynakları.",
+        "Etiket bilgileri tek listede toplanır: marka, model, sipariş kodu ve sürüm.",
+        "Program yedeklerinin güncelliği kontrol edilir.",
+        "Üretimi durmuş ürünler işaretlenir; muadil ya da geçiş seçeneği önceden belirlenir.",
+        "Tedarik seçenekleri ve stokta tutulacak parçalar birlikte kararlaştırılır.",
+      ] },
+      { t: "p", x: "Yedek parça planını ayrı bir iş olarak hazırlıyoruz; istenirse periyodik bakım sözleşmesine eklenir ve bakımla birlikte güncel tutulur: Periyodik Bakım ve Teknik İşletme." },
+      { t: "h2", x: "Nasıl çalışıyoruz" },
+      { t: "ol", x: [
+        "**Talep:** ürün kodu, etiket fotoğrafı ve adet alınır. Teslim: talep kaydı ve eksik bilgi listesi.",
+        "**Uyum kontrolü:** kod, sürüm ve sistemdeki görev doğrulanır; gerekirse muadil seçenek çıkarılır. Teslim: uyum notu.",
+        "**Teklif:** tedarik seçenekleri ve teslim tarihi birlikte yazılır. Teslim: yazılı teklif.",
+        "**Tedarik ve teslim:** ürün, üretici belgeleri ve uygunluk dokümanlarıyla birlikte teslim edilir. Teslim: sevk belgesi ve ürün dokümanları.",
+        "**Montaj ve devreye alma (isteğe bağlı):** ürün sahada takılır ve fonksiyon testi yapılır. Teslim: test kaydı.",
+      ] },
+      { t: "h2", x: "Kapsam dışı" },
+      { t: "ul", x: [
+        "İmalat ve üretim",
+        "Programlama ve program dönüşümü (proje bazlı entegratörle, Otomasyon ve Kontrol Çözümleri kapsamında)",
+        "Üretici servis ve onarım işlemleri",
+      ] },
     ],
+    faq: [
+      { q: "Bayi misiniz?", a: "Hayır. Üretici ya da bayi değiliz; şartnameye ve ihtiyaca göre üreticilerin ürünlerini yurt içi ve yurt dışı tedarik seçenekleriyle temin edip uyguluyoruz." },
+      { q: "Muadil ürün kullanabilir miyiz?", a: "Uyum doğrulanırsa kullanılabilir. Bağlantı, montaj ölçüsü, haberleşme ve yazılım uyumu kontrol edilmeden muadil önermiyoruz." },
+      { q: "Ürün ne zaman gelir?", a: "Teslim tarihi ürüne ve tedarik seçeneğine göre değişir; teklifte yazılı olarak netleşir." },
+      { q: "Yalnız ürün mü, montajla birlikte mi?", a: "İkisi de mümkün. Ürünü teslim edebilir ya da sahada takıp fonksiyon testiyle devreye alabiliriz." },
+    ],
+    related: [
+      { label: "Otomasyon ve Kontrol Çözümleri", href: "/sistemler/otomasyon-ve-kontrol/" },
+      { label: "Pano Çözümleri", href: "/sistemler/pano-cozumleri/" },
+      { label: "Periyodik Bakım ve Teknik İşletme", href: "/hizmetler/periyodik-bakim-tesis-isletmesi/" },
+      { label: "PLC ve Otomasyon Malzemesi: Doğru Teklif İçin Gerekli Bilgiler", href: "/dokuman-merkezi/plc-otomasyon-malzemesi-teklif/" },
+    ],
+    call: {
+      text: "Ürün kodu ya da etiket fotoğrafıyla bilgi ve teklif için bizimle iletişime geçebilirsiniz.",
+      actions: [
+        { label: "Keşif İste", href: "/kesif-iste/" },
+        { label: "WhatsApp", href: "https://wa.me/905424747479" },
+      ],
+      note: "Ürün listesini e-postayla da gönderebilirsiniz: info@mboyapi.com.",
+      noteHref: "mailto:info@mboyapi.com",
+    },
   },
 
   {
