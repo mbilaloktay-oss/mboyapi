@@ -12,9 +12,9 @@ export const projects = [
     kind: "AVM & Karma Kullanım",
     role: "Teknik ofis ve saha koordinasyonu",
     summary:
-      "Metropol İstanbul’da AVM, rezidans ve ofis bloklarının elektrik, mekanik ve zayıf akım sistemlerinde görev aldık. Teknik ofis ve saha koordinasyonu ile projelerin sahaya doğru aktarılmasını, devreye alma süreçlerinin tamamlanmasını sağladık.",
+      "Metropol İstanbul’da AVM, rezidans ve ofis bloklarının elektrik, mekanik ve zayıf akım sistemlerinde teknik ofis ve saha koordinasyonunda görev almış mühendislik kadromuzun deneyimi.",
     body: [
-      "Metropol İstanbul; AVM, ofis ve rezidans bloklarından oluşan, İstanbul’un en büyük karma kullanımlı projelerinden biridir. Projenin inşaat aşamasından işletmeye geçişine kadar elektrik, mekanik ve zayıf akım sistemlerinin kurulumu ve devreye alınmasında aktif rol üstlendik.",
+      "Metropol İstanbul; AVM, ofis ve rezidans bloklarından oluşan, İstanbul’un en büyük karma kullanımlı projelerinden biridir. Mühendislik kadromuz bu projede teknik ofis ve saha koordinasyonunda görev aldı.",
       "AVM’nin ana elektrik altyapısı, yangın algılama, CCTV, kartlı geçiş, acil anons ve otopark havalandırma sistemleri ile mekanik tesisatların otomasyon altyapıları koordine edilip devreye alınmıştır. Kurucu teknik müdürlük tecrübemiz sayesinde, bugün de işletme süreçlerinde güvenilir bir teknik referans olarak destek vermeye devam ediyoruz.",
     ],
     scope: [
@@ -44,8 +44,7 @@ export const projects = [
     summary:
       "Zorlu Center AVM altyapısında elektrik ve mekanik sistemlerin keşif, metraj ve dizayn çalışmalarında görev almış mühendislik kadromuz, altyapı tesisatlarının projeye uygun uygulanması için şantiye ekiplerini yönlendirdi.",
     body: [
-      "Zorlu Center; AVM, rezidans, ofis ve kültür-sanat alanlarını bir arada barındıran, İstanbul’un en karmaşık projelerinden biridir. Projede elektrik, mekanik ve zayıf akım sistemlerinin tasarım revizyonları, uygulama detaylarının çözülmesi ve sahadaki disiplinler arası koordinasyon süreçlerinde görev aldık.",
-      "Yüklenici ekiplerin imalatlarının kontrolü, şantiye ofisinde teknik dokümanların yönetimi ve sistemlerin devreye alma süreçlerinde aktif rol üstlenerek projenin güvenli ve sürdürülebilir şekilde işletmeye geçmesine katkı sunduk.",
+      "Zorlu Center; AVM, rezidans, ofis ve kültür-sanat alanlarını bir arada barındıran, İstanbul’un en karmaşık projelerinden biridir. Projede elektrik, mekanik ve zayıf akım sistemlerinin keşif, metraj ve dizayn çalışmalarında görev almış mühendislik kadromuz, altyapı tesisatlarının projeye uygun uygulanması için şantiye ekiplerini yönlendirdi.",
     ],
     scope: [
       "Elektrik ve mekanik uygulama projelerinin revizyonu",
@@ -72,10 +71,10 @@ export const projects = [
     kind: "AVM & Karma Kullanım",
     role: "Uygulama ve devreye almada teknik sorumluluk",
     summary:
-      "Emaar Square projesinde AVM ve otel bloklarının elektrik ve zayıf akım altyapılarında görev aldık. Yangın algılama, acil anons, CCTV ve kartlı geçiş sistemlerinin entegrasyonunda mimari ve mekanik disiplinlerle koordineli şekilde çalıştık.",
+      "Mühendislik kadromuz projede AVM ve otel bloklarının elektrik ve zayıf akım altyapılarının uygulama ve devreye alma süreçlerinde teknik sorumluluk üstlendi. Mühendislik kadromuz, yangın algılama, acil anons, CCTV ve kartlı geçiş sistemlerinin birbiriyle entegre çalışması için mimari ve mekanik disiplinlerle koordineli çalıştı.",
     body: [
-      "Emaar Square; alışveriş merkezi, otel ve ofis bloklarını bir arada barındıran, İstanbul’un önemli karma kullanımlı yatırımlarından biridir. Projede AVM ve otel bloklarının elektrik ve zayıf akım altyapılarının uygulama ve devreye alma süreçlerinde teknik sorumluluk üstlenerek görev aldık.",
-      "Yangın algılama, acil anons, CCTV ve kartlı geçiş sistemlerinin birbiriyle entegre çalışabilmesi için mimari ve mekanik disiplinlerle koordineli şekilde çalıştık. Saha uygulamalarının proje detaylarına uygunluğunu takip ederek, tesisin güvenli şekilde işletmeye alınmasına katkı sunduk.",
+      "Emaar Square; alışveriş merkezi, otel ve ofis bloklarını bir arada barındıran, İstanbul’un önemli karma kullanımlı yatırımlarından biridir. Mühendislik kadromuz projede AVM ve otel bloklarının elektrik ve zayıf akım altyapılarının uygulama ve devreye alma süreçlerinde teknik sorumluluk üstlendi.",
+      "Mühendislik kadromuz, yangın algılama, acil anons, CCTV ve kartlı geçiş sistemlerinin birbiriyle entegre çalışması için mimari ve mekanik disiplinlerle koordineli çalıştı.",
     ],
     scope: [
       "AVM ve otel bloklarının elektrik altyapısında teknik sorumluluk",
@@ -103,10 +102,9 @@ export const projects = [
     kind: "Havalimanı",
     role: "Şantiye şefi",
     summary:
-      "Medine Havalimanı terminal binasında HBMS ve mekanik otomasyon sistemlerinin uygulama ve devreye alma çalışmalarında şantiye şefi olarak görev aldık. Klima santralleri, fancoiller, pompalar ve özel iklimlendirme cihazlarının sahadaki montaj, test ve devreye alma süreçlerini yönettik.",
+      "Medine Havalimanı terminal binasında HBMS ve mekanik otomasyon sistemlerinin uygulama ve devreye alma çalışmalarında şantiye şefi olarak görev almış mühendislik kadromuz; klima santralleri, fancoiller, pompalar ve özel iklimlendirme cihazlarının sahadaki montaj, test ve devreye alma süreçlerini yönetti.",
     body: [
-      "Medine Havalimanı terminal binasında HBMS ve mekanik otomasyon sistemlerinin uygulama ve devreye alma çalışmalarında şantiye şefi olarak görev aldık.",
-      "Klima santralleri, fancoiller, pompalar ve özel iklimlendirme cihazlarının sahadaki montaj, test ve devreye alma süreçlerini yönettik.",
+      "Medine Havalimanı terminal binasında HBMS ve mekanik otomasyon sistemlerinin uygulama ve devreye alma çalışmalarında şantiye şefi olarak görev almış mühendislik kadromuz; klima santralleri, fancoiller, pompalar ve özel iklimlendirme cihazlarının sahadaki montaj, test ve devreye alma süreçlerini yönetti.",
     ],
     scope: [],
     systems: [],
