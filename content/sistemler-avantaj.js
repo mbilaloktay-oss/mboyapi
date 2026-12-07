@@ -102,16 +102,16 @@ export const systemExtras = {
 
   "villa-guvenlik": {
     overview: [
-      "Villa güvenliği, yalnızca kamera takmak değil; çevreyi izleme, araç girişini kontrol etme ve gerektiğinde size haber verme işinin birlikte kurulmasıdır. IP kameralar, plaka tanıma ve geçiş kontrol aynı çatı altında planlandığında sistem daha tutarlı çalışır.",
-      "Kayıtlara ve canlı görüntüye telefondan erişebilir, hareket algılandığında bildirim alabilirsiniz. Kamera, plaka tanıma ve geçiş kontrolü kişisel veri işler; bu sistemler işletmenin KVKK yükümlülükleri dikkate alınarak planlanır.",
+      "Villa güvenliğinde amaç girişleri ve çevreyi izlemek, araç ve kişi girişini kontrol etmek, bir olay olduğunda kayda ve bildirime hızla ulaşmaktır. Kamera, plaka tanıma ve geçiş kontrolü birlikte planlandığında sistem tek bir uygulamadan izlenir ve yönetilir.",
+      "Sistemin üreticisi değiliz; uygun ürünü seçip temin ediyor, ihtiyaca göre kurup devreye alıyoruz. Kayıt, erişim ve saklama düzenini kurarken KVKK gerekliliklerini tasarım aşamasında ele alıyoruz.",
     ],
     benefits: [
-      { term: "Huzur ve görünürlük", text: "Çevre ve girişlerin kamera ile izlenmesi, evde olmasanız bile mülkünüzü takip etmenizi sağlar." },
-      { term: "Uzaktan erişim", text: "Canlı görüntü ve geçmiş kayıtlara mobil cihazdan ulaşma; bildirimlerle olaydan hemen haberdar olma." },
-      { term: "Araç girişi kolaylığı", text: "Plaka tanıma ile tanımlı araçlara kolay geçiş; yetkisiz araçların fark edilmesine katkı." },
-      { term: "Akıllı analiz yanlış alarmları azaltabilir", text: "Akıllı görüntü analizi özellikleri, insan ve araç gibi nesneleri ayırt ederek gereksiz uyarıları azaltabilir." },
-      { term: "Geriye dönük inceleme", text: "Olay sonrası kayıtlara bakarak neyin ne zaman olduğunu inceleme imkânı (saklama düzeni hukuki gereklere göre kurulur)." },
-      { term: "Bütünsel yönetim", text: "Güvenlik, aydınlatma ve kapı sistemleri aynı senaryoda çalışabilir; örneğin alarm anında dış aydınlatmanın açılması." },
+      { term: "Terzi hassasiyetiyle kurulum", text: "Kamera açıları, giriş noktaları ve yetkiler konutun kullanımına göre belirlenir." },
+      { term: "Uzaktan izleme", text: "Canlı görüntü, geçmiş kayıt ve bildirimler telefondan izlenir." },
+      { term: "Plakayla giriş", text: "Tanımlı araçlar için kapı ya da bariyer kendiliğinden açılır." },
+      { term: "Yetki yönetimi", text: "Kart, şifre ya da uygulama yetkisi kişi bazında verilir ve kapatılır." },
+      { term: "Ortak senaryolar", text: "Alarm anında dış aydınlatma gibi senaryolar tanımlanabilir." },
+      { term: "Tek muhatap", text: "Keşiften devreye almaya ve bakıma tek muhatap." },
     ],
   },
 };
