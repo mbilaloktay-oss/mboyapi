@@ -657,7 +657,7 @@ function buildSystems() {
     d.trends
       ? `<section class="section section--alt section--tight">
     <div class="wrap">
-      ${sectionHead("Güncel gelişmeler", "Yapay zekâ ve güncel eğilimler", detailNotes.trendsNote)}
+      ${sectionHead("Güncel gelişmeler", "Teknolojideki güncel eğilimler", detailNotes.trendsNote)}
       ${specList(d.trends)}
     </div>
   </section>`

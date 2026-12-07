@@ -4,3 +4,6 @@ preview/
 artifact/
 node_modules/
 .DS_Store
+
+# İç görev dosyaları (depo herkese açık).
+MBOWEB_GOREV_*.txt

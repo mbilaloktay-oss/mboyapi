@@ -61,11 +61,11 @@ export const maintenance = {
   ],
 };
 
-// KVKK taahhüdü: kişisel veri işleyen paketlerde (kamera, plaka, kullanıcı kaydı) ve hub sayfasında gösterilir.
+// KVKK kutusu: kişisel veri işleyen paketlerde (kamera, plaka, kullanıcı kaydı) ve hub sayfasında gösterilir.
 // Not: "ürün KVKK uyumludur" gibi bir uygunluk iddiası değildir.
 // Kapsamın ayrıntısı müşterinin hukuk danışmanıyla netleştirilir.
 export const kvkkAssurance = {
-  title: "Kişisel verilerin korunması taahhüdümüz",
+  title: "Kişisel verilerin korunması",
   text:
     "Kişisel veri işleyen sistemler, işletmenin KVKK yükümlülükleri dikkate alınarak planlanır. Tasarımı ve devreye almayı, kişisel verilerin korunmasını esas alarak yaparız; kapsamın ayrıntısını sizin hukuk danışmanınızla birlikte netleştiririz.",
   points: [
