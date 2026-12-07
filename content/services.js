@@ -345,28 +345,93 @@ export const services = [
     slug: "proje-tasarimi-muhendislik",
     index: "04",
     title: "Proje Tasarımı & Mühendislik",
-    pageTitle: "Elektromekanik Proje Tasarımı ve Mühendislik Hizmetleri",
+    pageTitle: "Proje Tasarımı ve Mühendislik",
+    seoTitle: "Proje Tasarımı ve Mühendislik | MBO Yapı Sistem",
+    description:
+      "Elektrik ve mekanik tesisatta ön proje, uygulama projesi, shop drawing, koordinasyon ve as-built: her aşamada ne teslim edileceği baştan belli. MBO Yapı Sistem.",
     summary:
-      "AVM, plaza, otel, rezidans ve endüstriyel tesisler için elektrik, mekanik ve otomasyon projelerini projede esas alınan standart ve şartnamelere göre tasarlıyoruz. Keşif, metraj ve maliyet analizleriyle yatırımın en doğru şekilde planlanmasını sağlıyoruz.",
+      "Elektrik ve mekanik tesisatta ön proje, uygulama projesi, shop drawing, koordinasyon ve as-built: her aşamada ne teslim edileceği baştan belli.",
     lead:
-      "Bir projenin sahadaki başarısı, masada yapılan mühendisliğin kalitesiyle ölçülür. MBO Yapı Sistem olarak, AVM, plaza, otel ve endüstriyel tesisler için projede esas alınan standart ve şartnamelere göre uygulanabilir ve optimize edilmiş elektromekanik projeler tasarlıyoruz.",
-    points: [
-      {
-        term: "Uygulanabilir Tasarım",
-        text:
-          "Sadece masa başında kağıt üzerinde “çizim” yapmıyoruz. Sahada uygulanması zor veya maliyetli olan teorik hataları önceden fark ediyor, tamamen şantiye ve bakım dostu projeler üretiyoruz.",
-      },
-      {
-        term: "Devreye Alma (Commissioning) Disiplini",
-        text:
-          "Ekibimizin proje yöneticiliği tecrübesiyle; sistemlerin sadece kurulmasını değil, birbiriyle entegre çalışmasını planlı testler ve kayıtlı kabulle (işletmeye geçiş krizlerini öngörerek) taahhüt ediyoruz.",
-      },
-      {
-        term: "Proaktif Kriz Yönetimi",
-        text:
-          "Mimari ve mekanik/elektrik disiplinler arasındaki olası çakışmaları (clash) tasarım aşamasındayken çözüyoruz. Bu sayede sahada yaşanabilecek zaman ve bütçe kaybı riskini azaltıyoruz.",
-      },
+      "Ruhsat projeleri, MEP koordinasyon ve as-built için ayrı sayfalarımız var: [[/hizmetler/ruhsat-projeleri/|Ruhsat Projeleri]], [[/hizmetler/mep-koordinasyon/|MEP Koordinasyon ve Teknik Ofis]], [[/hizmetler/as-built-projeleri/|As-Built ve Mevcut Durum Projeleri]].",
+    blocks: [
+      { t: "p", x: "Bu sayfa elektrik ve mekanik tesisattaki proje işlerini bir arada gösterir: hangi aşamada hangi projeye ihtiyaç olduğunu, kimin hazırladığını, kimin imzaladığını ve size ne teslim edildiğini. Projeyi sahada uygulanacak gibi hazırlıyoruz; uygulamayı ve devreye almayı da yürüten bir ekip olarak, masada çözülmeyen her kararın sahada zaman ve bütçe kaybına dönüştüğünü biliyoruz." },
+      { t: "h2", x: "Ne zaman çağrılırız?" },
+      { t: "ul", x: [
+        "Mimari proje hazır ve elektrik ve mekanik projelerin mimariyle eş zamanlı hazırlanması gerekiyorsa",
+        "Ruhsat projesi var ama sahada uygulanacak ayrıntıda bir uygulama projesi yoksa",
+        "Yüklenici olarak işverene shop drawing ve malzeme onay dosyası sunmanız gerekiyorsa",
+        "Mevcut bir binada tadilattan önce tesisatın gerçek durumu bilinmiyorsa",
+      ] },
+      { t: "h2", x: "Proje türleri ve teslim çıktıları" },
+      { t: "table", head: ["Proje işi", "Ne zaman", "Teslim edilen", "Ayrıntı"], rows: [
+        ["Keşif ve metraj", "Fizibilite, ihale ya da teklif öncesi", "Keşif notu, metraj ve miktar cetveli", "Bu sayfa"],
+        ["Ön proje ve sistem seçimi", "Mimari konsept netleşirken", "Sistem seçim notu, yük ve kapasite özeti, pano, şaft ve teknik hacim yerleri", "Bu sayfa"],
+        ["Ruhsat projesi hazırlık ve koordinasyonu", "Ruhsat başvurusundan önce", "Elektrik, mekanik ve statik ruhsat projeleri; imzayı yetkili müellif mühendisler atar", "[[/hizmetler/ruhsat-projeleri/|Ruhsat Projeleri]]"],
+        ["Uygulama projesi", "İhale ya da yapım öncesi", "Sahada uygulanacak ayrıntıda planlar, kesitler, tek hat şemaları ve ekipman listeleri", "Bu sayfa"],
+        ["Shop drawing ve malzeme onayı", "Yapım sırasında, imalattan önce", "Montaj detayları, onaya sunulan çizimler, malzeme onay dosyaları", "[[/hizmetler/mep-koordinasyon/|MEP Koordinasyon ve Teknik Ofis]]"],
+        ["Koordinasyon ve çakışma kontrolü", "Uygulama projesiyle birlikte", "Kombine plan ve kritik kesitler (2B), çakışma ve karar listesi", "[[/hizmetler/mep-koordinasyon/|MEP Koordinasyon ve Teknik Ofis]]"],
+        ["As-built ve mevcut durum projesi", "Teslimde ya da tadilattan önce", "Elektrik, mekanik ve zayıf akım as-built çizimleri, pano tek hat şemaları, durum raporu", "[[/hizmetler/as-built-projeleri/|As-Built ve Mevcut Durum Projeleri]]"],
+      ] },
+      { t: "h2", x: "İmza ve sorumluluk" },
+      { t: "p", x: "Ruhsat ve resmi başvuruya giren projeleri ilgili meslek odasına kayıtlı yetkili müellif mühendisler imzalar; hazırlık ve koordinasyonu biz yürütürüz. Statik projeler yetkili statik mühendisle koordineli ilerler. Uygulama projesi, shop drawing ve as-built çizimlerinde hazırlık, kontrol ve teslim bizdedir." },
+      { t: "h2", x: "Koordinasyon yöntemi" },
+      { t: "p", x: "Elektrik, mekanik ve mimari projeleri kombine planlar ve kritik kesitlerle (2B) üst üste getirerek kontrol ederiz: tavan boşluğu, şaftlar, teknik hacimler ve geçişler. Her çakışma karar listesine işlenir, kararın sahibi ve tarihi yazılır; proje revizyonları bu listeyle izlenir." },
+      { t: "h2", x: "Nasıl çalışıyoruz" },
+      { t: "ol", x: [
+        "**Keşif ve ihtiyaç listesi:** mimari proje, işveren ihtiyaçları ve saha incelenir. Teslim: ihtiyaç listesi ve eksik bilgi listesi.",
+        "**Ön proje:** sistemler seçilir, yükler ve kapasiteler hesaplanır; pano, şaft ve teknik hacim yerleri mimariyle netleşir. Teslim: sistem seçim notu ve yerleşim kararları.",
+        "**Proje:** ruhsat ya da uygulama projesi hazırlanır, disiplinler kombine planla kontrol edilir. Teslim: proje seti ve çakışma ve karar listesi.",
+        "**Onay ve revizyon:** işveren, müşavir ve müellif yorumları işlenir, revizyonlar sürüm numarasıyla dağıtılır. Teslim: onaylı proje seti ve revizyon listesi.",
+        "**Saha desteği ve as-built:** uygulamada çıkan değişiklikler kaydedilir, teslimde as-built çizimlere işlenir. Teslim: saha değişiklik listesi ve as-built çizimler.",
+      ] },
+      { t: "h2", x: "Sizden beklediklerimiz" },
+      { t: "ul", x: [
+        "Güncel mimari proje (plan, kesit, görünüş) ve varsa statik proje",
+        "İşveren ihtiyaçları: kullanım, kritik yükler, istenen sistemler ve şartname",
+        "Mevcut binalarda eski projeler, abonelik ve bağlantı bilgileri",
+        "Projeyi onaylayacak kişi ve hedef tarihler",
+      ] },
+      { t: "h2", x: "Kapsam dışı" },
+      { t: "ul", x: [
+        "Proje imzası ve müelliflik",
+        "Mimari proje ve mimari rölöve (ortak mimarda)",
+        "Statik hesap ve imzası (yetkili statik mühendiste; koordinasyonu biz yürütürüz)",
+        "3B model ve BIM modellemesi",
+      ] },
+      { t: "h2", x: "Deneyim" },
+      { t: "ul", x: [
+        "Zorlu Center karma kullanım projesinde keşif, metraj, dizayn ve saha yönlendirmesinde; Metropol İstanbul projesinde teknik ofis ve saha koordinasyonunda görev almış mühendislik kadromuz, projeyi sahadaki uygulama sırasıyla birlikte düşünür.",
+        "MBO projeleri: İFM Ziraat Bankası başkanlık katları elektrik ve mekanik projeleri (uygulama projeleri ve teknik dokümantasyon); İFM VakıfBank elektrik kesin hesap çalışmaları, yüklenici adına (kesin hesap ve dokümantasyon yönetimi).",
+      ] },
     ],
+    faq: [
+      { q: "Projeleri siz mi imzalıyorsunuz?", a: "Hayır. Ruhsat ve resmi başvuruya giren projeleri yetkili müellif mühendisler imzalar; hazırlık ve koordinasyonu biz yürütürüz." },
+      { q: "BIM ya da 3B model kullanıyor musunuz?", a: "Çakışma kontrolünü kombine plan ve kritik kesitlerle (2B) yapıyoruz; 3B model sunmuyoruz." },
+      { q: "Yalnız proje mi, uygulamayla birlikte mi çalışıyorsunuz?", a: "İkisi de mümkün. Yalnız proje hizmeti verebiliriz; uygulamayı da üstlendiğimizde proje, uygulama ve devreye alma tek muhatapta kalır." },
+      { q: "Teklif için hangi bilgiler gerekir?", a: "Mimari proje, yapının türü ve kullanımı, istenen proje türleri, hedef tarih ve varsa şartname." },
+    ],
+    related: [
+      { label: "Ruhsat Projeleri", href: "/hizmetler/ruhsat-projeleri/" },
+      { label: "MEP Koordinasyon ve Teknik Ofis", href: "/hizmetler/mep-koordinasyon/" },
+      { label: "As-Built ve Mevcut Durum Projeleri", href: "/hizmetler/as-built-projeleri/" },
+      { label: "Elektrik Taahhüt ve Güç Sistemleri", href: "/hizmetler/elektrik-taahhut-guc-sistemleri/" },
+      { label: "Mekanik Tesisat ve HVAC", href: "/hizmetler/mekanik-hvac-sistemleri/" },
+      { label: "Ruhsat Öncesi Elektrik ve Mekanik İhtiyaç Listesi", href: "/dokuman-merkezi/ruhsat-oncesi-ihtiyac-listesi/" },
+      { label: "Proje Sırası: Mimari, Elektrik ve Mekanik Hangi Sırayla?", href: "/dokuman-merkezi/proje-sirasi/" },
+      { label: "Elektrik-Mekanik Koordinasyon Nedir? Ne Yapılmalı?", href: "/dokuman-merkezi/elektrik-mekanik-koordinasyon/" },
+      { label: "As-Built Nedir? Eski Binada Mevcut Durum Projesi Ne Zaman Gerekir?", href: "/dokuman-merkezi/as-built-nedir/" },
+      { label: "shop drawing ve uygulama projesi rehberi", href: "/dokuman-merkezi/shop-drawing-uygulama-projesi-nedir/" },
+    ],
+    call: {
+      text: "Projeniz hangi aşamada olursa olsun bilgi ve teklif için bizimle iletişime geçebilirsiniz.",
+      actions: [
+        { label: "Teklif iste: Ruhsat", href: "mailto:info@mboyapi.com?subject=%5BTEKLIF-WEB%5D%20Ruhsat" },
+        { label: "Teklif iste: MEP Koordinasyon / Teknik Ofis", href: "mailto:info@mboyapi.com?subject=%5BTEKLIF-WEB%5D%20MEP%20Koordinasyon%20%2F%20Teknik%20Ofis" },
+        { label: "Teklif iste: As-Built", href: "mailto:info@mboyapi.com?subject=%5BTEKLIF-WEB%5D%20As-Built" },
+        { label: "WhatsApp", href: "https://wa.me/905424747479" },
+        { label: "Keşif İste", href: "/kesif-iste/" },
+      ],
+    },
   },
 
   {
