@@ -1305,7 +1305,7 @@ function buildDocuments() {
     page({
       title: "Doküman Merkezi: Şablonlar, Formlar ve Rehberler – MBO",
       description:
-        "Proje şablonları, devreye alma formları, kontrol listeleri ve seçim rehberleri: pano, otomasyon, enerji, mekanik, zayıf akım ve data.",
+        "Proje şablonları, kontrol listeleri ve seçim rehberleri: pano, otomasyon, aydınlatma, enerji, mekanik, zayıf akım, koordinasyon, mutfak, as-built.",
       path: "/dokuman-merkezi/",
       body,
       crumbs: [["Doküman Merkezi"]],

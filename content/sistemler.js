@@ -186,6 +186,8 @@ export const systems = [
       { label: "Otomasyon Sistemi Yedekleme ve Dokümantasyon Rehberi", href: "/dokuman-merkezi/otomasyon-yedekleme-rehberi/" },
       { label: "Motorlu Vana Seçimi: Kvs ve Vana Otoritesi", href: "/dokuman-merkezi/motorlu-vana-secimi/" },
       { label: "Bina Otomasyonu Sensörleri: Çeşitler ve Seçim", href: "/dokuman-merkezi/bina-otomasyonu-sensorleri/" },
+      { label: "DALI Nedir? DALI-2, Adresleme ve Hat Hesabı", href: "/dokuman-merkezi/dali-nedir/" },
+      { label: "KNX Nedir? Akıllı Bina ve Villa Otomasyonu", href: "/dokuman-merkezi/knx-nedir/" },
     ],
   },
   {
