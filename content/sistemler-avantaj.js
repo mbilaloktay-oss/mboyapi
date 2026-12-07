@@ -87,16 +87,16 @@ export const systemExtras = {
 
   "peyzaj-otomasyonu": {
     overview: [
-      "Peyzaj otomasyonu, bahçenin sulama, aydınlatma ve pompa gibi unsurlarını bir kontrol sisteminde toplar. Sulama zamana, toprak nemine ve yağışa göre kendiliğinden yapılır; aydınlatma gün batımına ve senaryolara göre çalışır.",
-      "Villa, site ve açık alanlarda amaç aynıdır: bahçe daha az emekle daha düzenli bakılsın, su ve enerji gereksiz yere harcanmasın. Telefon ya da panelden uzaktan erişimle, evde olmadığınızda da bahçeniz kontrol altında kalır.",
+      "Peyzaj otomasyonu, bahçenin sulamasını ve dış mekân aydınlatmasını elle yönetme ihtiyacını azaltır. Sensörler ve senaryolar sayesinde sulama ihtiyaca göre çalışır, aydınlatma kullanım saatine göre açılıp kapanır, arıza ya da olağan dışı bir durumda uyarı gelir.",
+      "Sistemin üreticisi değiliz; uygun ürünü seçip temin ediyor, ihtiyaca göre kurup devreye alıyoruz. Villa, site ve açık alanlarda sistemi alanın ihtiyacına göre kuruyor, isteğe bağlı periyodik bakım sözleşmesiyle çalışmasını sürdürüyoruz.",
     ],
     benefits: [
-      { term: "Emek ve zaman kazancı", text: "Sulama ve aydınlatmayı elle yönetme ihtiyacını ortadan kaldırır; özellikle yoğun tempolu kullanıcılar için kolaylık sağlar." },
-      { term: "Su kullanımında verimlilik", text: "Yağmur ve nem sensörleri gereksiz sulamayı engelleyebilir; sağlanacak tasarruf alanın koşullarına bağlıdır." },
-      { term: "Bitki sağlığına katkı", text: "Düzenli ve ihtiyaca uygun sulama, bitkilerin sağlıklı gelişmesine yardımcı olur." },
-      { term: "Uzaktan kontrol", text: "Yazlık veya uzun süre kullanılmayan mülklerde bile bahçeyi telefondan izleme ve ayarlama imkânı." },
-      { term: "Atmosfer ve güvenlik", text: "Bahçe aydınlatma senaryoları hem ortam konforunu artırır hem de dış alanın aydınlık kalmasına katkı sağlar." },
-      { term: "Bütünleşik yaşam", text: "Havuz, pompa ve dış aydınlatma aynı uygulamadan yönetilebilir; ev otomasyonuyla birleştirilebilir." },
+      { term: "Terzi hassasiyetiyle kurulum", text: "Bölgeler, senaryolar ve ürünler bahçenin ihtiyacına göre belirlenir." },
+      { term: "İhtiyaca göre sulama", text: "Toprak nemi ve yağmur bilgisiyle gereksiz sulama azalır." },
+      { term: "Tek kontrol", text: "Sulama, aydınlatma ve pompalar aynı sistemden yönetilir." },
+      { term: "Uzaktan izleme", text: "Uzun süre boş kalan mülklerde bahçe uzaktan takip edilir." },
+      { term: "Arıza uyarısı", text: "Olağan dışı durumda bildirim gelir, sorun büyümeden müdahale edilir." },
+      { term: "Tek muhatap", text: "Keşiften devreye almaya ve bakıma tek muhatap." },
     ],
   },
 
