@@ -120,16 +120,16 @@ export const projects = [
     kind: "Finans Merkezi",
     role: "Kesin hesap ve dokümantasyon yönetimi",
     summary:
-      "İstanbul Finans Merkezi’ndeki VakıfBank projesinde, ortalama 5 kişilik bir ekiple tüm elektrik as-built çizimlerinin tamamlanması, hakedişlerin birleştirilmesi ve kesin hesap dosyalarının hazırlanması süreçlerini yönettik.",
+      "İstanbul Finans Merkezi’ndeki VakıfBank projesinde yüklenici adına tüm elektrik as-built çizimlerinin tamamlanması, hakedişlerin birleştirilmesi ve kesin hesap dosyalarının hazırlanması süreçlerini yönettik.",
     body: [
-      "İstanbul Finans Merkezi’ndeki VakıfBank Genel Müdürlük projesinde elektrik işlerinin kesin hesap ve teknik dokümantasyon süreçlerinin yönetiminde, ortalama beş kişilik bir teknik ekibin başında sorumlu olarak görev aldık.",
+      "İstanbul Finans Merkezi’ndeki VakıfBank Genel Müdürlük projesinde elektrik işlerinin kesin hesap ve teknik dokümantasyon süreçlerinin yönetiminde yüklenici adına sorumlu olarak görev aldık.",
       "Tüm elektrik as-built çizimlerinin tamamlanması, hakedişlerin birleştirilmesi ve kesin hesap dosyalarının hazırlanması çalışmalarını tek elden yönettik. İşveren ve yüklenici tarafı için eksiksiz, kontrol edilebilir ve arşivlenebilir bir dokümantasyon yapısı kurularak projenin teknik ve mali kapanışına katkı sunduk.",
     ],
     scope: [
       "Elektrik as-built çizimlerinin tamamlanmasının yönetimi",
       "Hakediş dosyalarının birleştirilmesi ve kontrolü",
       "Kesin hesap dosyalarının hazırlanma sürecinin yürütülmesi",
-      "Ortalama 5 kişilik teknik ekibin yönetimi",
+      "Teknik ekibin yönetimi",
       "İşveren ve yüklenici arasında dokümantasyon koordinasyonu",
     ],
     systems: [
@@ -209,17 +209,17 @@ export const projects = [
     description: "Big Chefs ve The House Cafe dahil restoran ve kafe projelerinde mutfak, bar, salon ve teras alanlarının güç, aydınlatma, havalandırma ve zayıf akım sistemleri.",
     index: "08",
     name: "Restoran & Kafe Projeleri",
-    subtitle: "Elektrik, Mekanik ve İnce İşler",
+    subtitle: "Elektrik ve Mekanik",
     kind: "Perakende & Yeme-İçme",
-    role: "Elektrik, mekanik ve ince işlerde teknik sorumluluk",
+    role: "Elektrik ve mekanik işlerde teknik sorumluluk",
     summary:
-      "Big Chef, The House ve benzeri restoran–kahve konseptlerinde elektrik, mekanik ve ince işler süreçlerini yürütüyoruz. Mutfak, bar, salon ve teras alanlarında güç, aydınlatma, havalandırma ve zayıf akım sistemlerini marka standardına uygun kuruyoruz.",
+      "Big Chefs ve The House Cafe gibi restoran ve kahve konseptlerinde elektrik ve mekanik işlerini yürütüyoruz. Mutfak, bar, salon ve teras alanlarında güç, aydınlatma, havalandırma ve zayıf akım sistemlerini marka standardına uygun kuruyoruz.",
     body: [
-      "Restoran ve kahve zincirleri; kısa açılış süresi ve marka standardına tam uyum gerektiren, hızlı karar alınması gereken projelerdir. Big Chef, The House ve benzeri konseptlerde elektrik, mekanik ve ince işler süreçlerinin yürütülmesinde teknik sorumluluk üstlendik.",
+      "Restoran ve kahve zincirleri; kısa açılış süresi ve marka standardına tam uyum gerektiren, hızlı karar alınması gereken projelerdir. Big Chefs ve The House Cafe gibi konseptlerde elektrik ve mekanik işlerinin yürütülmesinde teknik sorumluluk üstlendik.",
       "Mutfak, bar, salon ve teras alanlarında güç, aydınlatma, havalandırma ve zayıf akım sistemlerinin birlikte planlanmasını ve sahada uygulanmasını koordine ettik. Marka standartlarına ve mimari konsepte uygun çözümlerle, işletmenin ilk günden çalışmasını sağlayacak bir altyapı kurulmasına katkı sunduk.",
     ],
     scope: [
-      "Elektrik, mekanik ve ince işlerin tek elden koordinasyonu",
+      "Elektrik ve mekanik işlerinin tek elden koordinasyonu",
       "Mutfak ve bar alanlarının teknik altyapı planlaması",
       "Salon ve teras alanlarında aydınlatma ve konfor çözümleri",
       "Marka standardı ve mimari konseptle uyumun takibi",
@@ -230,7 +230,7 @@ export const projects = [
       "Mimari aydınlatma ve konfor otomasyonu",
       "Havalandırma ve iklimlendirme altyapısı",
       "Zayıf akım, data ve güvenlik sistemleri",
-      "İnce işler ve mahal teslim uygulamaları",
+      "Mahal teslim uygulamaları",
     ],
   },
 

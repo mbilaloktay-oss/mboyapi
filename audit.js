@@ -78,7 +78,7 @@ const INVENTORY = [
   { old: "/kopyası-metropol-i̇stanbul-4", yeni: "/projeler/address-hotel-istanbul/", ad: "Address Hotel İstanbul",
     probe: "23 kattan oluşan" },
   { old: "/restorancafemutfak", yeni: "/projeler/restoran-kafe-projeleri/", ad: "Restoran & Kafe Projeleri",
-    probe: "Big Chef, The House" },
+    probe: "Big Chefs ve The House Cafe" },
   { old: "(kart) Mağaza ve Perakende", yeni: "/projeler/magaza-perakende-alanlari/", ad: "Mağaza ve Perakende Alanları",
     probe: "VRV/VRF iç ünite bağlantıları" },
   { old: "(kart) Ofis & Yönetim", yeni: "/projeler/ofis-yonetim-katlari/", ad: "Ofis & Yönetim Katları",
