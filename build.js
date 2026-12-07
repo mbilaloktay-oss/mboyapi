@@ -240,8 +240,8 @@ function buildServices() {
   <section class="pagehead">
     <div class="wrap">
       <span class="label">Uzmanlık alanlarımız</span>
-      <h1>Hizmetlerimiz</h1>
-      <p class="lead">AVM, otel, rezidans ve endüstriyel tesisler için elektrik, mekanik, otomasyon (BMS), güneş enerjisi ve elektrikli araç şarj sistemlerinde uçtan uca mühendislik ve taahhüt hizmeti sunuyoruz.</p>
+      <h1>Projeden bakıma elektrik, mekanik ve otomasyon hizmetleri</h1>
+      <p class="lead">${rich("AVM, otel, ofis, rezidans ve endüstriyel tesislerde elektrik, mekanik ve otomasyon işlerini projeden işletmeye kadar beş grupta yürütüyoruz: proje ve koordinasyon; taahhüt ve uygulama; test, kontrol ve bakım; mağaza, kafe ve mutfak projeleri; ürün ve tedarik. Hazır sistem paketleri için [[/sistemler/|Sistem Çözümleri]] sayfasına bakın.")}</p>
     </div>
   </section>
 
@@ -281,9 +281,9 @@ function buildServices() {
   emit(
     "/hizmetler/",
     page({
-      title: `Hizmetlerimiz | Elektrik, Mekanik, BMS ve Otomasyon | ${site.name}`,
+      title: "Hizmetler: Proje, Uygulama, Devreye Alma ve Bakım | MBO",
       description:
-        "Elektrik taahhüt, mekanik tesisat ve HVAC, BMS ve zayıf akım, proje tasarımı, devreye alma, teknik danışmanlık, fit-out, ekipman tedariki ve periyodik bakım hizmetleri.",
+        "Elektrik, mekanik ve otomasyon hizmetleri beş grupta: proje ve koordinasyon, taahhüt ve uygulama, test ve bakım, mağaza ve mutfak projeleri, tedarik.",
       path: "/hizmetler/",
       body,
       crumbs: [["Hizmetler"]],
