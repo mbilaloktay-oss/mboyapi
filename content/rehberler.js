@@ -794,6 +794,7 @@ export const guides = [
         "Yazılım yedeklerini ve parametre listelerini almadan kabul etmek",
       ] },
       { t: "p", x: "**Bizimle süreç:** Planlama, QA/QC ve ön testler, ekipman ve fonksiyon testleri, entegre testler, kabul ve teslim dosyası. Ölçümleri kendi cihazlarımızla yapıyoruz: termal kamera, enerji analizörü, izolasyon ve döngü empedansı test cihazı, kablo sertifikasyon test cihazı. Programlamayı proje bazlı entegratör yapar; testleri biz planlar ve kayda alırız. Teklif için: [[/kesif-iste/|Keşif İste]] formu." },
+      { t: "p", x: "**Deneyim:** Kurucumuz Mehmet Bilal Oktay; Emaar Square'de uygulama ve devreye almada teknik sorumlulukla görev aldı." },
       { t: "note", x: "Not: Bu belge bilgilendirme amaçlıdır; örnek değerler ve sorumluluklar varsayımdır. Nihai plan sözleşme, şartname ve üretici verisiyle yapılır. Dayanak: ASHRAE Guideline 0 (devreye alma süreci), IEC 62381 (FAT, SAT ve SIT) ve IEC 62337 (devreye alma aşamaları) ilkeleri; kontrol noktası türleri yaygın QA/QC uygulamasıdır." },
     ],
     related: [
