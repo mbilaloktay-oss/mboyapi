@@ -544,6 +544,60 @@ export const services = [
     ],
     service: true,
   },
+
+  {
+    slug: "pcb-smt-dizgi",
+    index: "15",
+    title: "PCB/SMT Dizgi Koordinasyonu",
+    pageTitle: "PCB/SMT Dizgi Koordinasyonu",
+    seoTitle: "PCB/SMT Dizgi Koordinasyonu | MBO Yapı Sistem",
+    description:
+      "SMT dizgi, prototip ve seri üretim taleplerinde koordinasyon: talebi alır, Gerber ve BOM'u toplar, üretici firmadan teklif alır, teslimi takip ederiz.",
+    summary:
+      "SMT dizgi, prototip ve seri üretim taleplerinde koordinasyon: talebi alır, Gerber ve BOM'u toplar, üretici firmadan teklif alır, teslimi takip ederiz.",
+    lead:
+      "Elektronik kart ihtiyaçlarında SMT dizgi, prototip ve seri üretim taleplerinin koordinasyonunu yürütüyoruz. Talebi alır, Gerber ve BOM'u toplar, üretici firmadan teklif alır ve teslimi takip ederiz. Üretim, üretici firmanın SMT hattında yapılır.",
+    blocks: [
+      { t: "h2", x: "Kapsam" },
+      { t: "ul", x: [
+        "SMT dizgi (PCB montajı): yüzey montaj bileşenlerinin karta dizilmesi",
+        "Prototip üretim: az adetli deneme kartları",
+        "OEM ve seri üretim: tasarımınıza göre adetli üretim",
+        "Komponent tedariki: malzeme listesindeki (BOM) bileşenlerin temini",
+      ] },
+      { t: "h2", x: "Süreç" },
+      { t: "ol", x: [
+        "Talep: Ürün, adet ve ihtiyaç tarihi bilgisi alınır.",
+        "Dosyalar: Gerber ve BOM dosyaları toplanır; eksikler birlikte tamamlanır.",
+        "Teklif: Üretici firmadan teklif alınır ve size iletilir.",
+        "Üretim: Üretim, üretici firmanın SMT hattında yapılır.",
+        "Takip ve teslim: Üretim ve teslim süreci takip edilir, size düzenli bilgi verilir.",
+      ] },
+      { t: "h2", x: "Teklif için gereken bilgiler" },
+      { t: "ul", x: [
+        "Gerber dosyaları",
+        "Malzeme listesi (BOM)",
+        "Adet: prototip mi, seri üretim mi",
+        "Komponent tedarikinin kapsama girip girmediği",
+        "İhtiyaç tarihi",
+      ] },
+    ],
+    faq: [
+      { q: "Kartları siz mi üretiyorsunuz?", a: "Hayır. Üretici değiliz; PCB/SMT dizgi koordinasyonu yapıyoruz. Talebi alır, Gerber ve BOM'u toplar, üretici firmadan teklif alır ve teslimi takip ederiz." },
+      { q: "Prototip ve az adetli iş alıyor musunuz?", a: "Evet, prototip üretim kapsamdadır; adet ve takvim teklif aşamasında netleşir." },
+      { q: "Komponentleri kim temin ediyor?", a: "Malzeme listesindeki (BOM) bileşenlerin tedariki kapsamdadır; tedarik düzeni teklifte netleşir." },
+      { q: "Teklif için hangi dosyalar gerekir?", a: "Gerber dosyaları ve malzeme listesi (BOM) başlangıç için yeterlidir; adet ve ihtiyaç tarihi teklifi netleştirir." },
+    ],
+    call: {
+      text: "Elektronik kart ihtiyacınız için bilgi ve teklif almak isterseniz bizimle iletişime geçebilirsiniz.",
+      actions: [
+        { label: "Teklif iste", href: "mailto:info@mboyapi.com?subject=%5BTEKLIF-WEB%5D%20PCB%2FSMT" },
+        { label: "WhatsApp", href: "https://wa.me/905424747479" },
+        { label: "Telefon", href: "tel:+905424747479" },
+      ],
+    },
+    service: true,
+  },
 ];
 
 // Her hizmet sayfasının altında tekrarlanan kapanış — mevcut sitedeki metin.

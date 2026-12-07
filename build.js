@@ -279,7 +279,7 @@ function buildServices() {
 
   <section class="section">
     <div class="wrap prose">
-      <p class="lead">${esc(s.lead)}</p>
+      <p class="lead">${rich(s.lead)}</p>
     </div>
   </section>
 
@@ -363,7 +363,24 @@ function buildServices() {
             (l) => `<a class="index__row" href="${l.href}"><span class="index__name">${esc(l.label)}</span><span class="index__arrow">→</span></a>`
           )
           .join("\n        ")}
-      </div>
+      </div>${s.relatedNote ? `
+      <p class="notice mt-6">${rich(s.relatedNote)}</p>` : ""}
+    </div>
+  </section>`
+      : ""
+  }
+
+  ${
+    s.call
+      ? `<section class="cta">
+    <div class="wrap">
+      <p>${esc(s.call.text)}</p>
+      <div class="cta__actions">
+        ${s.call.actions
+          .map((a, i) => `<a class="btn ${i ? "btn--outline-light" : "btn--light"}" href="${esc(a.href)}">${esc(a.label)}</a>`)
+          .join("\n        ")}
+      </div>${s.call.note ? `
+      <p>${esc(s.call.note).replace(site.contact.email, `<a href="${esc(s.call.noteHref)}">${site.contact.email}</a>`)}</p>` : ""}
     </div>
   </section>`
       : ""
@@ -406,6 +423,7 @@ function buildServices() {
         path: `/hizmetler/${s.slug}/`,
         body: sbody,
         crumbs: [["Hizmetler", "/hizmetler/"], [s.title]],
+        hideCta: Boolean(s.call),
         schema: s.service ? [serviceSchema(s.title, s.description || s.summary, `/hizmetler/${s.slug}/`)] : [],
       })
     );
