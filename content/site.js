@@ -6,7 +6,7 @@ export const site = {
   domain: "https://mboyapi.com",
   tagline: "Elektromekanik Taahhüt ve Mühendislik",
   description:
-    "MBO Yapı Sistem; AVM, otel, rezidans ve endüstriyel tesisler için elektrik, mekanik, otomasyon (BMS), güneş enerjisi ve elektrikli araç şarj sistemlerinde uluslararası standartlarda mühendislik ve taahhüt hizmeti sunar.",
+    "Elektrik, mekanik, zayıf akım ve otomasyon sistemlerinde proje, uygulama, test, devreye alma ve bakım. İstanbul merkezli, Türkiye genelinde. MBO Yapı Sistem.",
   founder: {
     name: "Mehmet Bilal Oktay",
     title: "Elektrik ve Elektronik Mühendisi",
