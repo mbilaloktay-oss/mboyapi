@@ -799,28 +799,92 @@ export const services = [
     slug: "periyodik-bakim-tesis-isletmesi",
     index: "09",
     title: "Periyodik Bakım & Tesis İşletmesi",
-    pageTitle: "Tesis Yönetimi ve Önleyici Periyodik Bakım",
+    pageTitle: "Periyodik Bakım ve Teknik İşletme",
+    seoTitle: "Periyodik Bakım ve Teknik İşletme | MBO Yapı Sistem",
+    description:
+      "Pano, jeneratör, otomasyon ve mekanik sistemler için periyodik bakım ve teknik işletme: planlı ziyaret, termal kontrol ve yazılı rapor. MBO Yapı Sistem.",
     summary:
-      "Sistemlerde performansın ölçümle izlenmesi ve korunması için proaktif önleyici bakım, iyileştirme (Capex) çalışmaları yapıyor ve profesyonel teknik işletme hizmeti sunuyoruz.",
+      "Pano, jeneratör, otomasyon ve mekanik sistemler için periyodik bakım ve teknik işletme: planlı ziyaret, termal kontrol ve yazılı rapor.",
     lead:
-      "Kurulan sistemlerin yatırım ömrünü uzatmak ve performansın ölçümle izlenmesi ve korunmasını sağlamak, en az doğru projelendirme kadar önemlidir. MBO Yapı Sistem, binalarınızın “nefes almaya” devam etmesi için arıza bekleyen değil, arızayı önleyen proaktif bir bakım ve işletme altyapısı sunar.",
-    points: [
-      {
-        term: "Kestirimci ve Önleyici Bakım",
-        text:
-          "Chiller, AHU, UPS, Jeneratör ve pano sistemlerinin termal ölçümlerinin yapılması, aşınan parçaların arıza vermeden tespiti.",
-      },
-      {
-        term: "Sistem Optimizasyonu (Retro-Commissioning)",
-        text:
-          "Mevcut binalarda zamanla azalan enerji verimliliğini artırmak için otomasyon senaryolarının güncellenmesi ve iyileştirme yatırımları (Capex) çıkarılması.",
-      },
-      {
-        term: "Teknik İşletme",
-        text:
-          "Tesisinizin elektromekanik yönetiminin profesyonel ekiplerimiz tarafından, iş sağlığı ve güvenliği standartlarına uygun olarak yürütülmesi.",
-      },
+      "Bir sistemin performansı devreye alındığı gün en yüksek seviyesindedir; sonrası bakımın düzenine bağlıdır. Periyodik bakım sözleşmesiyle panoları, yedek güç sistemlerini, otomasyonu ve mekanik ekipmanı planlı ziyaretlerle kontrol ediyor, bulguları yazılı raporla önceliklendiriyoruz.",
+    blocks: [
+      { t: "h2", x: "Kimler için" },
+      { t: "ul", x: [
+        "AVM, otel, plaza ve site yönetimleri",
+        "Fabrika ve depo gibi sanayi tesisleri",
+        "Kendi teknik ekibi olup ölçüm ve uzman desteği isteyen işletmeler",
+        "Villa sahipleri ve Yeşil Evler sistemi kullananlar",
+      ] },
+      { t: "h2", x: "Sözleşme kapsamı" },
+      { t: "table", head: ["Sistem", "Kontrol başlıkları"], rows: [
+        ["Elektrik panoları (AG dağıtım, MCC, kompanzasyon)", "Termal kamera taraması, bağlantı ve sıkılık kontrolü, koruma elemanları, kompanzasyon kademeleri, enerji analizörü verisi"],
+        ["Jeneratör ve ATS", "Test çalıştırma, transfer senaryosu, akü ve yakıt kontrolleri, alarm kayıtları"],
+        ["Güneş + akü ve EV şarj", "İnverter ve akü durum kayıtları, bağlantı ve koruma kontrolleri, şarj noktası fonksiyon kontrolü"],
+        ["Otomasyon ve BMS", "Alarm ve trend kayıtları, sensör kontrolleri, yazılım yedeklerinin güncelliği"],
+        ["Mekanik sistemler", "Klima santrali, fan ve pompalarda filtre, kayış, rulman ve motor akımı kontrolleri; vana ve damper fonksiyonu"],
+        ["Zayıf akım (yangın algılama, CCTV, kartlı geçiş)", "Fonksiyon kontrolleri ve arıza kayıtları; yasal kontroller ayrıdır"],
+      ] },
+      { t: "p", x: "Ziyaret sıklığı; sistemlerin kritikliğine, üretici önerilerine ve tesisin çalışma düzenine göre keşifte birlikte belirlenir." },
+      { t: "h2", x: "Sözleşme seçenekleri" },
+      { t: "ul", x: [
+        "**Kontrol sözleşmesi:** planlı ziyaret, ölçüm ve rapor. Arıza onarımı ayrıca tekliflendirilir.",
+        "**Bakım sözleşmesi:** planlı ziyaretlere ek olarak sarf malzemesi değişimi ve küçük ayarlar; yedek parça ayrıca onaylanır.",
+        "**Teknik işletme:** tesisin teknik işletmesinin planlanması ve yürütülmesi; ihtiyaca göre sahada teknik personel, iş emri ve kayıt düzeni.",
+      ] },
+      { t: "h2", x: "Her ziyaretten sonra" },
+      { t: "ul", x: [
+        "Ziyaret raporu: yapılan kontroller, ölçüm sonuçları, fotoğraflı bulgular",
+        "Bulguların önceliklendirilmesi: acil, planlı, iyileştirme",
+        "Termal kamera bulgularında önceki ziyaretle karşılaştırma",
+        "Yıllık özet: ekipman geçmişi, tekrarlayan arızalar, yenileme ve iyileştirme önerileri",
+      ] },
+      { t: "h2", x: "Yasal periyodik kontrollerle ilişki" },
+      { t: "p", x: "Elektrik tesisatı, topraklama, paratoner, kaldırma ekipmanı ve basınçlı kaplar gibi yasal periyodik kontroller, mevzuatın belirlediği yetkili kişi ve kuruluşlarca yapılır ve belgelenir. Bakım sözleşmesi bu kontrollerin yerine geçmez; kontrol takvimini izler, raporlardaki uygunsuzlukların giderilmesini planlar ve uygularız." },
+      { t: "h2", x: "Enerji izleme ve iyileştirme" },
+      { t: "p", x: "Enerji analizörü verisiyle tüketim profili, reaktif enerji ve tepe yükler izlenir. Bulgulara göre otomasyon senaryosu güncellemesi, kompanzasyon ayarı ya da ekipman yenileme gibi öneriler, yatırım ve geri dönüş varsayımlarıyla birlikte ayrı bir raporda sunulur." },
+      { t: "h2", x: "Nasıl başlıyoruz" },
+      { t: "ol", x: [
+        "**Keşif ve envanter.** Teslim: ekipman envanteri ve mevcut durum notu.",
+        "**Kritiklik ve kapsam:** hangi sistem, hangi sıklıkla. Teslim: kapsam ve ziyaret planı.",
+        "**Sözleşme ve kayıt düzeni:** iletişim kanalı, takvim, rapor biçimi. Teslim: sözleşme ve ziyaret takvimi.",
+        "**İlk kapsamlı kontrol:** bütün sistemlerde başlangıç ölçümleri. Teslim: başlangıç raporu ve öncelikli bulgu listesi.",
+        "**Planlı ziyaretler.** Teslim: ziyaret raporları.",
+        "**Yıllık değerlendirme.** Teslim: yıllık özet ve iyileştirme önerileri.",
+      ] },
+      { t: "h2", x: "Sizden beklediklerimiz" },
+      { t: "ul", x: [
+        "Tesise erişim ve gerektiğinde kesinti izni",
+        "Mevcut projeler, as-built ve bakım kayıtları",
+        "Yasal kontrol raporlarının kopyaları",
+        "Yetkili bir irtibat kişisi",
+      ] },
+      { t: "h2", x: "Kapsam dışı" },
+      { t: "ul", x: [
+        "Yasal periyodik kontrol ve belgelendirme",
+        "Sözleşme kapsamı dışındaki arıza onarımları ve yedek parça (onayla, ayrıca)",
+        "Üretici servis işlemleri ve yazılım lisansları",
+      ] },
     ],
+    faq: [
+      { q: "Kendi teknik ekibimiz var; neden sözleşme?", a: "Ekibiniz günlük işletmeyi sürdürür; biz ölçüm gerektiren kontrolleri, termal taramayı ve yıllık değerlendirmeyi planlı olarak ekleriz." },
+      { q: "Kurulumu başka bir firma yaptı; bakımını alır mısınız?", a: "Evet. İlk ziyarette envanter ve başlangıç ölçümleri yapılır; dokümanı eksik sistemlerde önce mevcut durum tespiti önerilir." },
+      { q: "Yasal periyodik kontrol raporu veriyor musunuz?", a: "Hayır; bu raporları yetkili kişi ve kuruluşlar düzenler. Takvimi izler, bulguların giderilmesini üstleniriz." },
+      { q: "Teklif için ne gerekir?", a: "Tesis türü ve konumu, sistem listesi, mevcut bakım düzeni, son bakım tarihi ve beklenen ziyaret sıklığı." },
+    ],
+    related: [
+      { label: "Pano Çözümleri", href: "/sistemler/pano-cozumleri/" },
+      { label: "Enerji Sürekliliği", href: "/sistemler/enerji-surekliligi/" },
+      { label: "Test, Devreye Alma ve QA/QC", href: "/hizmetler/test-devreye-alma/" },
+      { label: "Periyodik bakım sözleşmesi rehberi", href: "/dokuman-merkezi/periyodik-bakim-sozlesmesi/" },
+    ],
+    call: {
+      text: "Tesisiniz için bir bakım planı oluşturmak isterseniz bilgi ve teklif için bizimle iletişime geçebilirsiniz.",
+      actions: [
+        { label: "Teklif iste", href: "mailto:info@mboyapi.com?subject=%5BTEKLIF-WEB%5D%20Periyodik%20Bak%C4%B1m" },
+        { label: "WhatsApp", href: "https://wa.me/905424747479" },
+        { label: "Telefon", href: "tel:+905424747479" },
+      ],
+    },
   },
 
   {
