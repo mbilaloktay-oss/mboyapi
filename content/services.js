@@ -127,33 +127,109 @@ export const services = [
     slug: "mekanik-hvac-sistemleri",
     index: "02",
     title: "Mekanik Tesisat & HVAC",
-    pageTitle: "Mekanik Tesisat ve Endüstriyel HVAC Çözümleri",
+    pageTitle: "Mekanik Tesisat ve HVAC: Uygulama, Test ve Balanslama",
+    seoTitle: "Mekanik Tesisat ve HVAC: Uygulama ve TAB | MBO Yapı Sistem",
+    description:
+      "Isıtma, soğutma, havalandırma ve sıhhi tesisatta uygulama, test, ayar ve balanslama (TAB): ölçülmüş debiler, yazılı arayüzler, kayıtlı teslim. MBO Yapı Sistem.",
     summary:
-      "AVM, otel ve tesislerin iklimlendirme (HVAC) ve mekanik altyapılarını tek bir dijital akılda (BMS) birleştirerek, enerji verimli akıllı sistemler olarak uyguluyoruz.",
+      "Isıtma, soğutma, havalandırma ve sıhhi tesisatta uygulama, test, ayar ve balanslama (TAB): ölçülmüş debiler, yazılı arayüzler, kayıtlı teslim.",
     lead:
-      "Yapıların doğru “nefes alması”, enerji verimliliğinin sağlanması ve konfor şartlarının korunması üst düzey bir mekanik mühendislik gerektirir. MBO Yapı Sistem olarak; AVM, otel ve endüstriyel tesislerde, mevcut dizaynları sahaya tam uyumlu uygulama projelerine (Shop-Drawing) dönüştürüyor ve taahhüt ediyoruz. Zincir restoran ve mağaza (Fit-Out) projelerinde ise sıfırdan kapasite hesaplarını ve mekanik projelendirmeyi bizzat yaparak anahtar teslim çözümler sunuyoruz.",
-    points: [
-      {
-        term: "Uygulama Mühendisliği (Shop-Drawing)",
-        text:
-          "Mimari çakışmaları (clash) önceden tespit ederek, teorik mekanik projelerin şantiye ve bakım dostu imalat projelerine dönüştürülmesi.",
-      },
-      {
-        term: "HVAC (İklimlendirme) Taahhüdü",
-        text:
-          "Tesisin ölçeğine uygun Chiller soğutma grupları, VRF/VRV sistemleri ve merkezi havalandırma santrallerinin (AHU) kurulumu.",
-      },
-      {
-        term: "Sıhhi Tesisat ve Altyapı",
-        text:
-          "Kullanım suyu, atık su ve endüstriyel su şartlandırma sistemlerinin yüksek malzeme kalitesiyle uygulanması.",
-      },
-      {
-        term: "Mekanik Otomasyon Entegrasyonu",
-        text:
-          "Kurulan sistemlerin, bina otomasyonu (BMS) ile tam uyumlu çalışacak şekilde sahadaki test ve devreye alma (commissioning) işlemlerinin yapılması.",
-      },
+      "Isıtma, soğutma, havalandırma ve sıhhi tesisat, bir binada hem en çok yer kaplayan hem de en çok enerji tüketen tesisatlar arasındadır. Mekanik tesisatı projeye ve şartnameye göre taahhüt ediyor, işi test, ayar ve balanslamayla (TAB) ölçülmüş debilerle teslim ediyoruz. Elektrik, otomasyon ve yangın arayüzlerini işin başında yazılı hâle getiriyor; tasarımdan devreye almaya tek muhatap oluyoruz.",
+    blocks: [
+      { t: "h2", x: "Ne zaman çağrılırız?" },
+      { t: "ul", x: [
+        "Mekanik işleri tek muhataba vermek, kapsamı ve arayüzleri baştan yazılı hâle getirmek istiyorsanız",
+        "Projeniz hazır ama sahaya uygun uygulama projesi, shop drawing ve malzeme onayı eksikse",
+        "Tesis çalışıyor ama bazı mahaller ısınmıyor ya da soğumuyor ve debiler hiç ölçülmemişse",
+        "Mevcut tesiste kazan, chiller, pompa ya da klima santrali yenilemesi planlıyorsanız",
+      ] },
+      { t: "h2", x: "Kapsam" },
+      { t: "table", head: ["İş", "Kapsam"], rows: [
+        ["Isıtma ve soğutma", "Kazan, ısı pompası ve chiller daireleri; pompa grupları, genleşme ve basınç sabitleme, eşanjör, kollektör ve denge kabı; fan-coil ve VRF sistemleri; boru tesisatı ve yalıtım"],
+        ["Klima santralleri ve havalandırma", "Klima santralleri, taze hava ve egzoz fanları, kanal tesisatı ve damperler; otopark ve ıslak hacim havalandırması"],
+        ["Sıhhi tesisat", "Soğuk ve sıcak kullanım suyu, sirkülasyon hattı, su deposu ve hidrofor grupları, pis su ve yağmur suyu hatları"],
+        ["Yangın tesisatı arayüzü", "Sprinkler ve yangın dolabı hatlarının diğer tesisatla koordinasyonu; yangın damperleri, duman egzozu ve merdiven basınçlandırma fanlarının yangın senaryosuna bağlanması"],
+        ["Otomatik kontrol bağlantıları", "Sensör, motorlu vana ve damper motorlarının montajı, DDC (SBS) panosuna bağlantısı ve nokta testleri"],
+        ["Test, ayar ve balanslama (TAB)", "Hava ve su debilerinin ölçülmesi, balans vanaları ve damperlerle proje değerlerine ayarlanması, ölçüm raporu"],
+        ["Mutfak egzozu ve ekoloji ünitesi", "Davlumbaz egzozu, taze hava dengesi ve ekoloji ünitesinin entegrasyonu; ayrıntı Endüstriyel Mutfak Projeleri sayfasında"],
+      ] },
+      { t: "p", x: "Ekipmanı şartnameye ve ihtiyaca göre seçip yurt içi ve yurt dışı tedarik seçenekleriyle temin ederiz." },
+      { t: "h2", x: "Arayüzler" },
+      { t: "table", head: ["Arayüz", "Netleşen konular", "Kayıt ve ilgili sayfa"], rows: [
+        ["Elektrik", "Ekipman güç listesi, motor beslemeleri, MCC ve pompa panoları, frekans konvertörleri", "Güç listesi; panolar Pano Çözümleri kapsamında"],
+        ["BMS ve otomasyon", "Nokta listesi, saha cihazları, kontrol senaryoları, alarm sınırları", "Nokta listesi ve test kayıtları; ayrıntı BMS, Zayıf Akım ve Yangın Güvenliği sayfasında"],
+        ["Yangın", "Yangın damperleri, duman egzozu ve basınçlandırma fanları, klima santrallerinin yangın senaryosundaki davranışı", "Yangın senaryosu; entegre test Test, Devreye Alma ve QA/QC sayfasında"],
+        ["Mimari ve statik", "Şaft, duvar ve döşeme geçişleri, askı ve taşıyıcılar, tavan boşluğu, ağır ekipman yükleri", "Geçiş ve askı detayları, kritik kesitler; koordinasyon MEP Koordinasyon ve Teknik Ofis sayfasında"],
+      ] },
+      { t: "p", x: "Programlamayı proje bazlı entegratör yapar; testleri biz planlar ve kayda alırız." },
+      { t: "h2", x: "Test, ayar ve balanslama (TAB)" },
+      { t: "p", x: "TAB, tesisatın proje debileriyle çalıştığını ölçümle gösterir. Hava tarafında santral, kanal ve menfez debileri; su tarafında pompa, devre ve batarya debileri ölçülür, balans vanaları ve damperlerle proje değerlerine ayarlanır. TAB'ı biz planlar ve yönetiriz; ölçüm ve ayarlar işin büyüklüğüne göre kendi ekibimizle ya da alt yükleniciyle yapılır. Sonuç, proje ve ölçülen değerleri, ayar konumlarını ve düzeltici işlemleri gösteren ölçüm raporuyla teslim edilir." },
+      { t: "h2", x: "Ölçüm olanaklarımız" },
+      { t: "p", x: "Termal kamera ve enerji analizörü kendi cihazlarımızdır. Pompa ve fan motorlarının besleme bağlantıları yük altında termal kamerayla taranır; chiller, pompa ve fan gruplarının elektrik tüketimi ölçülerek işletme için başlangıç değeri kayda geçer." },
+      { t: "h2", x: "Nasıl çalışıyoruz" },
+      { t: "ol", x: [
+        "**Keşif ve proje incelemesi:** proje, şartname, ekipman listesi ve saha incelenir; eksikler ve arayüzler çıkarılır. Teslim: ön değerlendirme notu ve eksik doküman listesi.",
+        "**Uygulama projesi ve malzeme onayı:** shop drawing ve kritik kesitler hazırlanır, ekipman seçimi hesapla kontrol edilir. Teslim: onaya sunulan çizimler ve malzeme onay dosyası.",
+        "**Tedarik ve montaj:** ekipman temin edilir, montaj onaylı çizimlere göre ilerler. Teslim: saha kontrol formları ve ilerleme raporu.",
+        "**Basınç testleri ve kapatma öncesi kontrol:** borular basınç testinden geçer; kanal sızdırmazlığı, yalıtım ve askılar kontrol edilir. Teslim: test tutanakları ve fotoğraflı kontrol formları.",
+        "**Devreye alma ve TAB:** ekipmanlar çalıştırılır, debiler ölçülüp ayarlanır, kontrol senaryoları BMS ile denenir. Teslim: devreye alma formları ve TAB ölçüm raporu.",
+        "**Entegre test ve teslim:** yangın ve enerji kesintisi senaryolarında sistemlerin birlikte çalışması ilgili taraflarla doğrulanır; işletme ekibi eğitilir. Teslim: senaryo test kaydı, teslim dosyası ve eğitim kaydı.",
+      ] },
+      { t: "h2", x: "Teslim dosyası" },
+      { t: "ul", x: [
+        "Onaylı uygulama projesi ve shop drawing'ler; as-built'e işlenecek saha değişiklikleri listesi",
+        "Malzeme onay dosyası ve ekipman teknik föyleri",
+        "Basınç ve sızdırmazlık test tutanakları",
+        "TAB ölçüm raporu",
+        "Devreye alma formları ve ekipman parametre listeleri",
+        "Nokta listesi ve nokta test kayıtları",
+        "Ekipman listesi, bakım için kullanım notları ve eğitim kaydı",
+      ] },
+      { t: "h2", x: "Sizden beklediklerimiz" },
+      { t: "ul", x: [
+        "Onaylı mimari, statik ve mekanik projeler, şartname ve ekipman listesi",
+        "Elektrik projesi ve pano yerleşimi",
+        "Sahaya erişim, malzeme depolama alanı ve çalışma izinleri",
+        "Test günlerinde su ve enerji ile diğer yüklenicilerin sahada bulunması",
+      ] },
+      { t: "h2", x: "Kapsam dışı" },
+      { t: "ul", x: [
+        "Proje imzası ve müelliflik; ruhsat projelerinin hazırlık ve koordinasyonu Ruhsat Projeleri sayfasında",
+        "Doğalgaz iç tesisatı ve gaz projesinin onay süreci (dağıtım şirketinin yetkilendirdiği firmalarca; cihaz bağlantısını ve gaz kesme entegrasyonunu koordine ederiz)",
+        "Ekipman üretimi, üretici servis işlemleri ve yazılım lisansları",
+        "Kazan ve basınçlı kap gibi ekipmanın yasal periyodik kontrolleri",
+      ] },
+      { t: "h2", x: "Deneyim" },
+      { t: "ul", x: [
+        "Medine Havalimanı HBMS ve mekanik otomasyon projesinde şantiye şefi olarak görev almış mühendislik kadromuz, mekanik sistemlerin otomasyonla birlikte devreye alınmasını bu deneyimle planlar. Sahadan çıkan ders: otomasyon senaryoları, mekanik devreler dolu, havası alınmış ve balans ayarı yapılmış olmadan teste alınmamalıdır.",
+        "MBO projesi: İFM Ziraat Bankası, başkanlık katları elektrik ve mekanik projeleri: uygulama projeleri ve teknik dokümantasyon.",
+      ] },
     ],
+    faq: [
+      { q: "Uygulamayı kendi ekibiniz mi yapıyor?", a: "Küçük işleri kendi ekibimizle, büyük işleri alt yüklenicilerle yaparız; uygulamayı, kaliteyi ve testleri biz yönetiriz. Hangi işin kimde olduğu teklifte yazılıdır." },
+      { q: "TAB raporunu kim hazırlıyor?", a: "Ölçüm raporunu biz düzenler ve teslim ederiz. Raporlarımız mühendislik ölçüm ve ayar kayıtlarıdır; şartname akredite kuruluş raporu istiyorsa bunu teklifte ayrıca belirtir, ilgili kuruluşla koordinasyonu yürütürüz." },
+      { q: "Mevcut tesiste revizyon yapıyor musunuz?", a: "Evet. Önce mevcut durum tespit edilir ve debiler ölçülür; projesi güncel olmayan tesislerde işe as-built ile başlanır." },
+      { q: "Teklif için hangi bilgiler gerekir?", a: "Proje ve şartname, ekipman listesi, işin bugünkü aşaması, sahadaki diğer yükleniciler ve hedef tarih." },
+    ],
+    related: [
+      { label: "Proje Tasarımı ve Mühendislik", href: "/hizmetler/proje-tasarimi-muhendislik/" },
+      { label: "BMS, Zayıf Akım ve Yangın Güvenliği", href: "/hizmetler/bms-zayif-akim-yangin-guvenligi/" },
+      { label: "Pano Çözümleri", href: "/sistemler/pano-cozumleri/" },
+      { label: "Test, Devreye Alma ve QA/QC", href: "/hizmetler/test-devreye-alma/" },
+      { label: "Endüstriyel Mutfak Projeleri", href: "/hizmetler/endustriyel-mutfak-projeleri/" },
+      { label: "As-Built ve Mevcut Durum Projeleri", href: "/hizmetler/as-built-projeleri/" },
+      { label: "DDC (SBS) Panoları: Devreye Alma Kontrol Listesi", href: "/dokuman-merkezi/ddc-panosu-devreye-alma/" },
+      { label: "Devreye Alma Süreci: Aşamalar ve Teslim Dokümanları", href: "/dokuman-merkezi/devreye-alma-sureci/" },
+    ],
+    relatedNote:
+      "**Mekanik tesisat rehberleri:** [[/dokuman-merkezi/genlesme-tanki-secimi/|Genleşme Tankı Seçimi ve Hesabı]] · [[/dokuman-merkezi/chiller-secimi/|Chiller Seçimi: Kapasite, Verim ve Su Debisi]] · [[/dokuman-merkezi/sirkulasyon-pompasi-secimi/|Sirkülasyon Pompası Seçimi: Debi ve Basma Yüksekliği]] · [[/dokuman-merkezi/plakali-esanjor-secimi/|Plakalı Eşanjör Seçimi: LMTD ve Basınç Kaybı]] · [[/dokuman-merkezi/motorlu-vana-secimi/|Motorlu Vana Seçimi: Kvs ve Vana Otoritesi]] · [[/dokuman-merkezi/hidrofor-secimi/|Hidrofor Seçimi: Debi, Basınç ve Tank Hesabı]] · [[/dokuman-merkezi/kollektor-ve-denge-kabi/|Kollektör ve Denge Kabı Boyutlandırma]] · [[/dokuman-merkezi/bina-otomasyonu-sensorleri/|Bina Otomasyonu Sensörleri: Çeşitler ve Seçim]]",
+    call: {
+      text: "Mekanik tesisat, TAB ya da revizyon işiniz varsa bilgi ve teklif için bizimle iletişime geçebilirsiniz.",
+      actions: [
+        { label: "Keşif İste", href: "/kesif-iste/" },
+        { label: "WhatsApp", href: "https://wa.me/905424747479" },
+      ],
+    },
   },
 
   {
