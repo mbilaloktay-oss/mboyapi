@@ -1612,7 +1612,7 @@ function build404() {
   const body = `
     <section class="band">
       <div class="wrap">
-        ${sectionHead("404", "Aradığınız sayfa bulunamadı")}
+        ${sectionHead("404", "Aradığınız sayfa bulunamadı", "", "h1")}
         <div class="prose">
           <p>
             Bağlantı eskimiş ya da adres yanlış yazılmış olabilir. Sitemiz
