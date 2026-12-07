@@ -685,6 +685,7 @@ export const services = [
         "Proje imzası ve müelliflik",
       ] },
       { t: "h2", x: "Deneyim" },
+      { t: "p", x: "Mühendislik kadromuz, Medine Havalimanı'nda BTA için 2 döner dükkânı ve 5 kafenin elektrik işleri sorumlusu olarak görev aldı." },
       { t: "p", x: "MBO'nun kendi işleri arasında restoran ve kafe ile mağaza ve perakende fit-out projeleri var; müşteri adlarını izin olmadan paylaşmıyoruz. Bu işlerdeki ilkemiz, yerleşimi ve cihaz listesini proje başında netleştirmektir: sonradan eklenen tek bir cihaz pano gücünü ve hat düzenini değiştirebilir." },
     ],
     faq: [
@@ -981,7 +982,7 @@ export const services = [
       { t: "p", x: "**Süreç:** Proje setinin incelenmesi → koordinasyon planı ve öncelik kuralı → çakışma kontrolü ve toplantılar → onaylı koordineli set → sahada aplikasyon ve kapatma öncesi kontroller → test, devreye alma ve as-built." },
       { t: "h2", x: "Neden MBO" },
       { t: "ul", x: [
-        "Kurucumuz Mehmet Bilal Oktay; Metropol İstanbul'da teknik ofis ve saha koordinasyonunda, Emaar Square'de uygulama ve devreye almada teknik sorumlulukla, Zorlu Center'da keşif, metraj, dizayn ve saha yönlendirmesinde görev aldı",
+        "Kurucumuz Mehmet Bilal Oktay; Metropol İstanbul'da teknik ofis ve saha koordinasyonunda, Emaar Square'de uygulama ve devreye almada teknik sorumlulukla, Zorlu Center'da keşif, metraj, dizayn ve saha yönlendirmesinde görev aldı. Medine Havalimanı'nda HBMS ve mekanik otomasyon işlerinde şantiye şefi olarak, BTA için 2 döner dükkânı ile 5 kafenin elektrik işleri sorumlusu olarak görev aldı",
         "Mühendislik kadromuz Metropol İstanbul AVM ve rezidans kompleksinde teknik ofis ve saha koordinasyonunda, Zorlu Center karma kullanım projesinde keşif, metraj, dizayn ve saha yönlendirmesinde görev aldı",
         "Elektrik, zayıf akım, otomasyon ve mekanik bilgisini aynı masada birleştiriyoruz",
         "Koordinasyonu kağıtta bırakmıyor, sahada kapatma öncesi kontrollerle takip ediyoruz",
@@ -1041,7 +1042,7 @@ export const services = [
       { t: "p", x: "**Süreç:** Ön görüşme ve şartname incelemesi → teslim alma tespiti → MEP projeleri ve AVM onayı → uygulama ve koordinasyon → entegrasyon ve testler → kabul ve açılış." },
       { t: "h2", x: "Neden MBO" },
       { t: "ul", x: [
-        "Kurucumuz Mehmet Bilal Oktay; Metropol İstanbul'da teknik ofis ve saha koordinasyonunda, Emaar Square'de uygulama ve devreye almada teknik sorumlulukla, Zorlu Center'da keşif, metraj, dizayn ve saha yönlendirmesinde görev aldı",
+        "Kurucumuz Mehmet Bilal Oktay; Metropol İstanbul'da teknik ofis ve saha koordinasyonunda, Emaar Square'de uygulama ve devreye almada teknik sorumlulukla, Zorlu Center'da keşif, metraj, dizayn ve saha yönlendirmesinde görev aldı. Medine Havalimanı'nda HBMS ve mekanik otomasyon işlerinde şantiye şefi olarak, BTA için 2 döner dükkânı ile 5 kafenin elektrik işleri sorumlusu olarak görev aldı",
         "AVM yönetiminin beklediği belge ve test düzenini baştan kuruyoruz",
         "Yangın, anons ve BMS entegrasyonunu takvimin başına alıyoruz",
         "Mimari ekip ve dekorasyon uygulayıcısıyla tek koordinasyon noktası oluyoruz",
@@ -1099,7 +1100,7 @@ export const services = [
         "Testler: debi ve basınç farkı, söndürme fonksiyon testi, gaz kabulü",
         "Teslim: as-built ve bakım takvimi",
       ] },
-      { t: "p", x: "**Deneyim:** Kurucumuz Mehmet Bilal Oktay; Metropol İstanbul'da teknik ofis ve saha koordinasyonunda, Emaar Square'de uygulama ve devreye almada teknik sorumlulukla, Zorlu Center'da keşif, metraj, dizayn ve saha yönlendirmesinde görev aldı." },
+      { t: "p", x: "**Deneyim:** Kurucumuz Mehmet Bilal Oktay; Metropol İstanbul'da teknik ofis ve saha koordinasyonunda, Emaar Square'de uygulama ve devreye almada teknik sorumlulukla, Zorlu Center'da keşif, metraj, dizayn ve saha yönlendirmesinde görev aldı. Medine Havalimanı'nda HBMS ve mekanik otomasyon işlerinde şantiye şefi olarak, BTA için 2 döner dükkânı ile 5 kafenin elektrik işleri sorumlusu olarak görev aldı." },
     ],
     faq: [
       { q: "Ekoloji ünitesi zorunlu mu?", a: "Koku Oluşturan Emisyonların Kontrolü Hakkında Yönetmelik işletmeye kokuyu önleme ve şikâyette ek tedbir alma yükümlülüğü verir; AVM ve bina şartnameleri çoğunlukla ekoloji ünitesi ister. Ayrıntı: [[/dokuman-merkezi/ekoloji-unitesi/|Rehber 46]]." },
@@ -1160,7 +1161,7 @@ export const services = [
         "Teslim ve güncelleme planı",
       ] },
       { t: "p", x: "**Teslim:** DWG ve PDF çizimler, tek hat ve prensip şemaları, ekipman ve cihaz listeleri, ölçüm raporları, uygunsuzluk listesi." },
-      { t: "p", x: "**Deneyim:** Kurucumuz Mehmet Bilal Oktay; Metropol İstanbul'da teknik ofis ve saha koordinasyonunda, Emaar Square'de uygulama ve devreye almada teknik sorumlulukla, Zorlu Center'da keşif, metraj, dizayn ve saha yönlendirmesinde görev aldı." },
+      { t: "p", x: "**Deneyim:** Kurucumuz Mehmet Bilal Oktay; Metropol İstanbul'da teknik ofis ve saha koordinasyonunda, Emaar Square'de uygulama ve devreye almada teknik sorumlulukla, Zorlu Center'da keşif, metraj, dizayn ve saha yönlendirmesinde görev aldı. Medine Havalimanı'nda HBMS ve mekanik otomasyon işlerinde şantiye şefi olarak, BTA için 2 döner dükkânı ile 5 kafenin elektrik işleri sorumlusu olarak görev aldı." },
     ],
     faq: [
       { q: "Binanın hiç projesi yoksa as-built çıkarılabilir mi?", a: "Evet; tesisat yerinde tespit edilerek mevcut durum projesi çizilir. Mimari altlık yoksa rölöve ortak mimarla yapılır." },

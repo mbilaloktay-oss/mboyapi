@@ -887,10 +887,10 @@ function buildProjects() {
           <div class="colhead">Yürütülen süreçler</div>
           ${checklist(p.scope)}
         </div>
-        <div>
+        ${p.systems.length ? `<div>
           <div class="colhead">İlgili sistemler</div>
           ${checklist(p.systems)}
-        </div>
+        </div>` : ""}
       </div>
     </div>
   </section>`

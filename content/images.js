@@ -46,6 +46,12 @@ export const projectImages = {
     local: "/gorseller/medine-havalimani.jpg",
     alt: "Medine Havalimanı terminal binası",
   },
+  // Ayrı fotoğraf yok: Medine Havalimanı görseli temsili olarak kullanılır.
+  "medine-havalimani-bta-yiyecek-icecek": {
+    local: "/gorseller/medine-havalimani.jpg",
+    alt: "Medine Havalimanı terminal binası",
+    credit: "Temsili görsel",
+  },
   "ifm-vakifbank": {
     id: "edaea9_a437939883aa473aabc57da3a5f2f03d~mv2.png",
     file: "ifm-vakifbank.png",

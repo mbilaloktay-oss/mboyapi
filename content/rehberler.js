@@ -2986,7 +2986,7 @@ export const guides = [
         "Açılışa bir hafta kala as-built hazırlamaya başlamak",
       ] },
       { t: "h2", x: "Kurucu deneyimi" },
-      { t: "p", x: "Kurucumuz Mehmet Bilal Oktay; Metropol İstanbul'da teknik ofis ve saha koordinasyonunda, Emaar Square'de uygulama ve devreye almada teknik sorumlulukla, Zorlu Center'da keşif, metraj, dizayn ve saha yönlendirmesinde görev aldı. AVM yönetimlerinin beklediği belge, test ve kabul düzenini bu deneyimle baştan kuruyoruz." },
+      { t: "p", x: "Kurucumuz Mehmet Bilal Oktay; Metropol İstanbul'da teknik ofis ve saha koordinasyonunda, Emaar Square'de uygulama ve devreye almada teknik sorumlulukla, Zorlu Center'da keşif, metraj, dizayn ve saha yönlendirmesinde görev aldı. Medine Havalimanı'nda HBMS ve mekanik otomasyon işlerinde şantiye şefi olarak, BTA için 2 döner dükkânı ile 5 kafenin elektrik işleri sorumlusu olarak görev aldı. AVM yönetimlerinin beklediği belge, test ve kabul düzenini bu deneyimle baştan kuruyoruz." },
       { t: "p", x: "**Bizimle süreç:** Teslim alma tespiti, MEP projeleri, AVM onay süreci, uygulama ve koordinasyon, entegrasyon testleri ve kabul dosyası." },
       { t: "note", x: "Not: Bu belge bilgilendirme amaçlıdır; süreler örnektir. Her AVM'nin şartnamesi ve onay süreleri farklıdır." },
     ],
