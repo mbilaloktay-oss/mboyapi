@@ -7,7 +7,7 @@ import { dirname, join } from "node:path";
 import { fileURLToPath } from "node:url";
 
 import { site, waLink } from "./content/site.js";
-import { services, serviceClosing } from "./content/services.js";
+import { services, serviceGroups, serviceClosing } from "./content/services.js";
 import { projects, featuredProjects, teamProjectSlugs } from "./content/projects.js";
 import { home, about, contact } from "./content/pages.js";
 import { articles, templates, templatesIntro, templatesDisclaimer } from "./content/documents.js";
@@ -237,10 +237,20 @@ function buildServices() {
     </div>
   </section>
 
-  <section class="section">
+  ${serviceGroups
+    .map(
+      (g, i) => `<section class="section${i % 2 ? " section--alt" : ""} section--tight">
     <div class="wrap">
+      <div class="sechead">
+        <div class="sechead__num">${String(i + 1).padStart(2, "0")}</div>
+        <div class="sechead__text">
+          <h2 id="${g.id}">${esc(g.title)}</h2>
+          ${g.text ? `<p>${esc(g.text)}</p>` : ""}
+        </div>
+      </div>
       <div class="grid-services">
-        ${services
+        ${g.slugs
+          .map((slug) => services.find((s) => s.slug === slug))
           .map(
             (s) => `<a class="svc" href="/hizmetler/${s.slug}/">
           <span class="svc__num">${esc(s.index)}</span>
@@ -252,7 +262,13 @@ function buildServices() {
           .join("\n        ")}
       </div>
     </div>
-  </section>`;
+  </section>`
+    )
+    .join("\n\n  ")}`;
+
+  const gruplu = serviceGroups.flatMap((g) => g.slugs);
+  if (gruplu.length !== services.length || services.some((s) => !gruplu.includes(s.slug)))
+    throw new Error("hizmet grupları ile hizmet kayıtları uyuşmuyor (content/services.js)");
 
   emit(
     "/hizmetler/",

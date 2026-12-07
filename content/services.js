@@ -943,6 +943,7 @@ export const services = [
     related: [
       { label: "Ruhsat Öncesi Elektrik ve Mekanik İhtiyaç Listesi", href: "/dokuman-merkezi/ruhsat-oncesi-ihtiyac-listesi/" },
       { label: "Enerji Sürekliliği: yedek güç ve EV şarj altyapısı", href: "/sistemler/enerji-surekliligi/" },
+      { label: "Proje Tasarımı ve Mühendislik", href: "/hizmetler/proje-tasarimi-muhendislik/" },
     ],
     service: true,
   },
@@ -1002,6 +1003,7 @@ export const services = [
       { label: "AVM'de Mağaza Projesi: Teslimden Açılışa Koordinasyon", href: "/dokuman-merkezi/avm-magaza-koordinasyonu/" },
       { label: "Dekorasyon Şartnamesi Nedir? AVM Kiracı Kriterleri", href: "/dokuman-merkezi/dekorasyon-sartnamesi/" },
       { label: "Endüstriyel Mutfak Projeleri", href: "/hizmetler/endustriyel-mutfak-projeleri/" },
+      { label: "Proje Tasarımı ve Mühendislik", href: "/hizmetler/proje-tasarimi-muhendislik/" },
     ],
     service: true,
   },
@@ -1061,6 +1063,7 @@ export const services = [
       { label: "Aydınlatma Senaryoları: AVM, Mağaza, Ofis ve Villa", href: "/dokuman-merkezi/aydinlatma-senaryolari/" },
       { label: "Aydınlatma Şartnamesi ve Yapım Tarifi Nasıl Yazılır?", href: "/dokuman-merkezi/aydinlatma-sartnamesi/" },
       { label: "Endüstriyel Mutfak Projeleri", href: "/hizmetler/endustriyel-mutfak-projeleri/" },
+      { label: "Mağaza, Restoran ve Kafe Projeleri", href: "/hizmetler/magaza-kafe-fit-out/" },
     ],
     service: true,
   },
@@ -1173,6 +1176,7 @@ export const services = [
       { label: "Proje Sırası: Mimari, Elektrik ve Mekanik Hangi Sırayla?", href: "/dokuman-merkezi/proje-sirasi/" },
       { label: "Endüstriyel Mutfakta İtfaiye Süreci: Ruhsat Öncesi Kontrol Listesi", href: "/dokuman-merkezi/mutfak-itfaiye-sureci/" },
       { label: "MEP Koordinasyon ve Teknik Ofis", href: "/hizmetler/mep-koordinasyon/" },
+      { label: "Proje Tasarımı ve Mühendislik", href: "/hizmetler/proje-tasarimi-muhendislik/" },
     ],
     service: true,
   },
@@ -1229,6 +1233,39 @@ export const services = [
       ],
     },
     service: true,
+  },
+];
+
+// /hizmetler sayfasındaki 5 grup (EK 9). Grup ve kart sırası buradaki gibidir.
+export const serviceGroups = [
+  {
+    id: "proje-ve-koordinasyon",
+    title: "Proje ve Koordinasyon",
+    text: "Ruhsattan uygulama projesine, koordinasyondan mevcut durum tespitine.",
+    slugs: ["proje-tasarimi-muhendislik", "ruhsat-projeleri", "mep-koordinasyon", "as-built-projeleri"],
+  },
+  {
+    id: "taahhut-ve-uygulama",
+    title: "Taahhüt ve Uygulama",
+    text: "Elektrik, mekanik ve zayıf akım sistemlerinin uygulaması.",
+    slugs: ["elektrik-taahhut-guc-sistemleri", "mekanik-hvac-sistemleri", "bms-zayif-akim-yangin-guvenligi"],
+  },
+  {
+    id: "test-kontrol-ve-bakim",
+    title: "Test, Kontrol ve Bakım",
+    text: "Devreye alma, kontrol ve işletme dönemi.",
+    slugs: ["test-devreye-alma", "teknik-danismanlik-denetim", "periyodik-bakim-tesis-isletmesi"],
+  },
+  {
+    id: "magaza-kafe-ve-mutfak",
+    title: "Mağaza, Kafe ve Mutfak Projeleri",
+    text: "Mağaza, restoran ve mutfak projelerinde elektrik ve mekanik.",
+    slugs: ["magaza-kafe-fit-out", "avm-magaza-projeleri", "endustriyel-mutfak-projeleri"],
+  },
+  {
+    id: "urun-ve-tedarik",
+    title: "Ürün ve Tedarik",
+    slugs: ["endustriyel-ekipman-yedek-parca", "pcb-smt-dizgi"],
   },
 ];
 
