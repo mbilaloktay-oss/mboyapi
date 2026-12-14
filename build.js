@@ -18,6 +18,7 @@ import { kvkk } from "./content/kvkk.js";
 import { systemDetails, detailNotes } from "./content/sistemler-detay.js";
 import { systemExtras, benefitsNote } from "./content/sistemler-avantaj.js";
 import { guides, guideCategories, guidesIntro, guideAuthor, guideDate } from "./content/rehberler.js";
+import { calcShared, calcHub, calculators } from "./content/hesaplamalar.js";
 import { page, sectionHead, specList, checklist, esc, rich, articleBody, organizationSchema } from "./lib/layout.js";
 
 const ROOT = dirname(fileURLToPath(import.meta.url));
@@ -1509,6 +1510,185 @@ function buildGuides() {
   }
 }
 
+/* ------------------------------------------------------------------ hesaplama araçları */
+
+/** Sayı alanı için data-* denetim öznitelikleri (static/hesaplama.js okur). */
+function calcRules(f) {
+  return [
+    f.min != null ? ` data-min="${f.min}"` : "",
+    f.max != null ? ` data-max="${f.max}"` : "",
+    f.xmin != null ? ` data-xmin="${f.xmin}"` : "",
+    f.optional ? " data-optional" : "",
+  ].join("");
+}
+
+function calcNumberField(id, key, label, unit, value, rulesAttr, extra = "") {
+  return `<div class="field">
+            <label for="${id}">${esc(label)}${unit ? ` <span class="calc__unit">${esc(unit)}</span>` : ""}</label>
+            <input id="${id}" type="text" inputmode="decimal" autocomplete="off" value="${esc(value)}" data-key="${key}"${rulesAttr}${extra} aria-describedby="${id}-w">
+            <p class="calc__warn" id="${id}-w" role="alert" hidden></p>
+          </div>`;
+}
+
+function calcFields(c) {
+  return c.fields
+    .map((f) => {
+      if (f.type === "select") {
+        return `<div class="field">
+            <label for="c-${f.key}">${esc(f.label)}</label>
+            <select id="c-${f.key}" data-key="${f.key}">${f.options.map((o) => `<option${o === f.def ? " selected" : ""}>${esc(o)}</option>`).join("")}</select>
+          </div>`;
+      }
+      if (f.type === "rows") {
+        const rows = [];
+        for (let i = 0; i < f.count; i++) {
+          const d = f.defaults[i];
+          const first = i === 0;
+          const adetRules = first ? ` data-min="1" data-max="${f.adetMax}"` : ` data-min="0" data-max="${f.adetMax}" data-optional`;
+          rows.push(`<div class="calc__rowset" data-row="${i + 1}">
+            ${calcNumberField(`c-${f.key}-a${i + 1}`, `a${i + 1}`, `${i + 1}. satır: adet`, "", d ? d.adet : "", adetRules, " data-adet")}
+            <div class="field">
+              <label for="c-${f.key}-t${i + 1}">${i + 1}. satır: PoE türü</label>
+              <select id="c-${f.key}-t${i + 1}" data-key="t${i + 1}" data-tur>${f.types
+                .map((t, k) => `<option value="${t.w == null ? "" : t.w}"${t.w == null ? " data-custom" : ""}${d && d.tur === k ? " selected" : ""}>${esc(t.label)}</option>`)
+                .join("")}</select>
+            </div>
+            <div hidden class="field">
+              <label for="c-${f.key}-w${i + 1}">${i + 1}. satır: özel değer <span class="calc__unit">W</span></label>
+              <input id="c-${f.key}-w${i + 1}" type="text" inputmode="decimal" autocomplete="off" value="" data-key="w${i + 1}" data-ozel data-min="${f.ozelMin}" data-max="${f.ozelMax}" aria-describedby="c-${f.key}-w${i + 1}-w">
+              <p class="calc__warn" id="c-${f.key}-w${i + 1}-w" role="alert" hidden></p>
+            </div>
+          </div>`);
+        }
+        return `<fieldset class="calc__group"><legend>${esc(f.legend)}</legend>
+          ${rows.join("\n          ")}
+        </fieldset>`;
+      }
+      return calcNumberField(`c-${f.key}`, f.key, f.label, f.unit, f.def, calcRules(f));
+    })
+    .join("\n          ");
+}
+
+function calcOutputs(c) {
+  return c.outputs
+    .map(
+      (o) => `<div><dt>${esc(o.label)}</dt><dd data-out="${o.key}"${o.unit ? ` data-unit="${esc(o.unit)}"` : ""}>—</dd></div>`
+    )
+    .join("\n          ");
+}
+
+function buildCalculators() {
+  const email = site.contact.email;
+
+  // Ana sayfa: /hesaplamalar/
+  const hubBody = `
+  <section class="pagehead">
+    <div class="wrap">
+      <span class="label">Hesaplamalar</span>
+      <h1>${esc(calcHub.title)}</h1>
+      <p class="lead">${esc(calcHub.lead)}</p>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="wrap">
+      <div class="docs">
+        ${calcHub.items
+          .map(
+            ([slug, name, text], i) => `<a class="doc" href="/hesaplamalar/${slug}/">
+          <span class="doc__no">${String(i + 1).padStart(2, "0")}</span>
+          <span class="doc__body">
+            <span class="doc__title">${esc(name)}</span>
+            <span class="doc__text">${esc(text.charAt(0).toLocaleUpperCase("tr") + text.slice(1))}</span>
+          </span>
+          <span class="doc__dl">Aç →</span>
+        </a>`
+          )
+          .join("\n        ")}
+      </div>
+    </div>
+  </section>`;
+
+  emit(
+    calcHub.path,
+    page({
+      title: calcHub.seoTitle,
+      description: calcHub.description,
+      path: calcHub.path,
+      body: hubBody,
+      crumbs: [["Hesaplama Araçları"]],
+    })
+  );
+
+  // Araç sayfaları: /hesaplamalar/<slug>/
+  for (const c of calculators) {
+    const path = `/hesaplamalar/${c.slug}/`;
+    const body = `
+  <section class="pagehead">
+    <div class="wrap">
+      <span class="label">Hesaplama Araçları</span>
+      <h1>${esc(c.title)}</h1>
+      <p class="lead">${esc(c.intro)}</p>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="wrap">
+      <div class="calc" data-tool="${c.tool}" data-mail="${esc(email)}" data-subject="${esc(c.subject)}"${c.warnTarget ? ` data-warn="${esc(c.warnTarget)}"` : ""}>
+        <form class="calc__form form" novalidate aria-label="${esc(c.title)}">
+          <h2 class="calc__h">Girdiler</h2>
+          ${calcFields(c)}
+          <div class="form__send"><button class="btn" type="submit">${esc(calcShared.calcButton)}</button></div>
+        </form>
+        <div class="calc__result">
+          <h2 class="calc__h">Çıktılar</h2>
+          <div class="calc__out" aria-live="polite" aria-atomic="true">
+            <dl class="calc__list">
+          ${calcOutputs(c)}
+            </dl>
+            <p class="calc__msg" data-msg hidden></p>
+          </div>
+          <a class="btn" href="mailto:${esc(email)}?subject=${encodeURIComponent(c.subject)}" data-quote>${esc(calcShared.quoteButton)}</a>
+          <p class="calc__quotenote">${esc(calcShared.quoteNote)}</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section section--tight">
+    <div class="wrap prose article">
+      ${guideBlock({ t: "math", x: c.math })}
+      ${c.mathNote ? guideBlock({ t: "p", x: c.mathNote }) : ""}
+      <p><strong>Notlar:</strong></p>
+      ${guideBlock({ t: "ul", x: c.notes })}
+      <p class="notice mt-6">${esc(calcShared.privacy)} ${esc(calcShared.sizing)}</p>
+    </div>
+  </section>
+
+  <section class="section section--tight">
+    <div class="wrap">
+      ${sectionHead("İlgili rehber", "Daha fazla bilgi")}
+      <div class="index index--links">
+        <a class="index__row" href="${c.related.href}"><span class="index__name">${esc(c.related.label)}</span><span class="index__arrow">→</span></a>
+      </div>
+    </div>
+  </section>
+  <script src="/hesaplama.js" defer></script>`;
+
+    emit(
+      path,
+      page({
+        title: c.seoTitle,
+        description: c.description,
+        path,
+        body,
+        hideCta: true,
+        crumbs: [["Hesaplama Araçları", "/hesaplamalar/"], [c.title]],
+      })
+    );
+  }
+}
+
 /* ------------------------------------------------------------------ saha formları */
 
 function formBlock(b) {
@@ -1711,6 +1891,7 @@ function build() {
   buildAbout();
   buildDocuments();
   buildGuides();
+  buildCalculators();
   buildForms();
   buildContact();
   buildRequest();

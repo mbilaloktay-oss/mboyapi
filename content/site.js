@@ -39,6 +39,7 @@ export const nav = [
   { label: "Sistem Çözümleri", href: "/sistemler/" },
   { label: "Projeler", href: "/projeler/" },
   { label: "Doküman Merkezi", href: "/dokuman-merkezi/" },
+  { label: "Hesaplamalar", href: "/hesaplamalar/" },
   { label: "Hakkımızda", href: "/hakkimizda/" },
   { label: "İletişim", href: "/iletisim/" },
 ];

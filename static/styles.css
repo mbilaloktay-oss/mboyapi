@@ -1497,3 +1497,77 @@ main, h2[id] { scroll-margin-top: 88px; }
 .crumbs { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; column-gap: 20px; }
 .crumbs .crumbs__back { font-size: 14.5px; font-weight: 600; color: var(--accent-deep); }
 .crumbs .crumbs__back:hover { color: var(--ink); }
+
+/* ---------- hesaplama araçları (/hesaplamalar/) ---------- */
+.calc { display: grid; grid-template-columns: minmax(0, 1.15fr) minmax(0, 1fr); gap: clamp(28px, 4vw, 56px); align-items: start; }
+.calc__h {
+  margin: 0 0 16px;
+  font-family: var(--mono);
+  font-size: 11px;
+  font-weight: 500;
+  letter-spacing: .14em;
+  text-transform: uppercase;
+  color: var(--ink-3);
+}
+.calc__form { gap: 16px; }
+.calc__form .field select { font-family: var(--sans); font-size: 16px; color: var(--ink); background: var(--paper); border: 1px solid var(--rule); padding: 11px 13px; width: 100%; }
+.calc__unit { font-family: var(--sans); letter-spacing: 0; text-transform: none; color: var(--ink-2); }
+.calc__warn { margin: 0; font-size: 13.5px; line-height: 1.4; color: #A33B3B; }
+.calc__form [aria-invalid="true"] { border-color: #A33B3B; }
+.calc__group { border: 0; margin: 0; padding: 0; display: grid; gap: 16px; min-width: 0; }
+.calc__group legend { padding: 0; margin-bottom: 12px; font-family: var(--mono); font-size: 10.5px; letter-spacing: .13em; text-transform: uppercase; color: var(--ink-3); }
+.calc__rowset { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.5fr); gap: 12px 16px; align-items: start; }
+.calc__rowset > [hidden] { display: none; }
+.calc__result { background: var(--paper-2); border-left: 3px solid var(--accent); padding: 24px 26px; min-width: 0; }
+.calc__list { margin: 0 0 18px; }
+.calc__list > div { display: flex; justify-content: space-between; align-items: baseline; gap: 16px; padding: 11px 0; border-bottom: 1px solid var(--rule); }
+.calc__list dt { color: var(--ink-2); font-size: 15px; }
+.calc__list dd { margin: 0; font-family: var(--mono); font-size: 17px; font-weight: 600; color: var(--ink); text-align: right; overflow-wrap: anywhere; }
+.calc__msg { margin: 0 0 18px; font-weight: 600; line-height: 1.5; }
+.calc__msg--bad { color: #A33B3B; }
+.calc__quotenote { margin: 12px 0 0; font-size: 14px; line-height: 1.55; color: var(--ink-2); }
+@media (max-width: 960px) {
+  .calc { grid-template-columns: 1fr; }
+}
+@media (max-width: 480px) {
+  .calc__rowset { grid-template-columns: 1fr; }
+  .calc__result { padding: 20px 18px; }
+  .calc__list > div { flex-wrap: wrap; }
+}
+
+/* Menüye "Hesaplamalar" eklenince 7 öğe 1000 px altında sığmıyor: 721-1000 px arasında da
+   açılır menü kullanılır (720 px ve altı kuralları yukarıdaki mobil blokta, aynıdır). */
+@media (min-width: 721px) and (max-width: 1000px) {
+  .nav { display: none; }
+  .nav--open {
+    display: flex;
+    position: absolute;
+    top: 100%; left: 0; right: 0;
+    flex-direction: column;
+    align-items: stretch;
+    gap: 0;
+    background: var(--paper);
+    border-bottom: 1px solid var(--rule);
+    padding: 8px var(--gutter) 18px;
+    max-height: calc(100vh - 80px);
+    max-height: calc(100dvh - 80px);
+    overflow-y: auto;
+    overscroll-behavior: contain;
+  }
+  .nav--open a { padding: 12px 0; border-bottom: 1px solid var(--rule-soft); }
+  .nav-toggle {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    background: none;
+    border: 1px solid var(--rule);
+    color: var(--ink);
+    font-family: var(--mono);
+    font-size: 11px;
+    letter-spacing: .12em;
+    text-transform: uppercase;
+    padding: 9px 13px;
+    cursor: pointer;
+  }
+  .masthead__in { position: relative; }
+}
