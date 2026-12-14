@@ -91,7 +91,7 @@ export const services = [
       { t: "ul", x: [
         "MBO projesi: Address Hotel İstanbul, elektrik taahhüt işleri: saha uygulamasında teknik sorumluluk.",
         "MBO projesi: İFM VakıfBank, elektrik kesin hesap çalışmaları (yüklenici adına): kesin hesap ve dokümantasyon yönetimi.",
-        "Önceki görevler: Emaar Square projesinde uygulama ve devreye almada teknik sorumlulukla, Metropol İstanbul projesinde teknik ofis ve saha koordinasyonunda görev almış mühendislik kadromuz, arayüzleri ve test planını uygulama başlamadan yazılı hâle getirir.",
+        "Önceki görevler: Emaar Square AVM'de uygulama ve devreye almada teknik sorumlulukla, Metropol İstanbul projesinde teknik ofis ve saha koordinasyonunda görev almış mühendislik kadromuz, arayüzleri ve test planını uygulama başlamadan yazılı hâle getirir.",
       ] },
     ],
     faq: [
@@ -509,7 +509,7 @@ export const services = [
       { t: "h2", x: "Ölçüm ve test olanaklarımız" },
       { t: "p", x: "Termal kamera, enerji analizörü, izolasyon ve döngü empedansı test cihazı ve kablo sertifikasyon test cihazıyla ölçümleri kendi cihazlarımızla yapıyoruz. Panolar yük altındayken termal kamerayla taranır; ısınan bağlantı ve elemanlar arıza ya da yangına dönüşmeden tespit edilir, bulgular fotoğraflı raporla önceliklendirilir." },
       { t: "h2", x: "Deneyim" },
-      { t: "p", x: "Mühendislik kadromuz Emaar Square'de uygulama ve devreye almada teknik sorumluluk üstlendi; Medine Havalimanı HBMS ve mekanik otomasyon projesinde şantiye şefi olarak görev aldı. Bu görevlerden çıkan temel ders: devreye alma planı kurulum bittikten sonra değil, proje başında hazırlanmalıdır." },
+      { t: "p", x: "Mühendislik kadromuz Emaar Square AVM'de uygulama ve devreye almada teknik sorumluluk üstlendi; Medine Havalimanı HBMS ve mekanik otomasyon projesinde şantiye şefi olarak görev aldı. Bu görevlerden çıkan temel ders: devreye alma planı kurulum bittikten sonra değil, proje başında hazırlanmalıdır." },
     ],
     faq: [
       { q: "Devreye almayı kurulumu yapan yüklenici yapamaz mı?", a: "Yapabilir; önemli olan testlerin plana, kabul kriterine ve kayda bağlanmasıdır. Kurulumu başka bir firma yaptıysa planlamayı, test yönetimini ve kayıt düzenini üstlenebiliriz." },
