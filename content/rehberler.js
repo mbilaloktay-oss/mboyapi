@@ -70,6 +70,7 @@ export const guides = [
         "Q_{k} = Q_{N} · (U / U_{N})^{2} · 1 / (1 − p)",
       ] },
       { t: "p", x: "P kW, Qc kvar'dır. p, reaktörün bağıl empedansıdır; yaygın 0,057, 0,07 ve 0,14 değerleri 50 Hz'de yaklaşık 210, 190 ve 135 Hz ayar frekansı verir (0,14, üçüncü harmonik gerilimi yüksek tesislerde). Kondansatör anma gerilimi (UN), Uc'nin üzerinde seçilir. Qk, reaktörlü kademenin şebekeye verdiği güçtür; etiket gücüyle (QN) aynı değildir." },
+      { t: "p", x: "Gereken kompanzasyon gücünü Hesaplama Araçları bölümündeki [[/hesaplamalar/kompanzasyon-kvar-hesabi/|Kompanzasyon Gücü Hesabı]] aracıyla da hesaplayabilirsiniz." },
       { t: "h2", x: "Harmonik ve reaktör kararı (trafo 2 MVA'ya kadar, basitleştirilmiş kural)" },
       { t: "table", head: ["Gh / Sn", "Çözüm"], rows: [
         ["≤ 0,10", "Standart kondansatör"],
@@ -5828,7 +5829,7 @@ export const guides = [
         ["30 gün, harekete bağlı kayıt (k = 0,5 varsayım)", "41,5 × 0,5", "≈ 20,7 TB"],
         ["Disk düzeni (sürekli kayıt, RAID 5, 8 TB disk)", "41,5 TB + yüzde 10 pay ≈ 45,6 TB; 6 veri diski + 1 eşlik diski", "7 disk"],
       ] },
-      { t: "p", x: "Biçimlendirmeden sonra kullanılabilir alan, diskin etiketindeki değerden düşüktür; bu yüzden hesaba pay bırakılır." },
+      { t: "p", x: "Biçimlendirmeden sonra kullanılabilir alan, diskin etiketindeki değerden düşüktür; bu yüzden hesaba pay bırakılır. Bu hesabı Hesaplama Araçları bölümündeki [[/hesaplamalar/nvr-disk-hesabi/|NVR Disk ve Kayıt Süresi Hesabı]] aracıyla da yapabilirsiniz." },
       { t: "h2", x: "RAID: disk arızasında kayıt" },
       { t: "table", head: ["RAID", "Ne sağlar", "Dikkat"], rows: [
         ["RAID 1", "İki disk birbirinin kopyasıdır; bir disk arızasında kayıt sürer", "Kapasitenin yarısı kullanılır"],
@@ -5896,7 +5897,7 @@ export const guides = [
         ["Toplam PoE yükü", "16", "—", "424,8 W"],
         ["Yüzde 20 büyüme payıyla", "—", "—", "≈ 510 W"],
       ] },
-      { t: "p", x: "Bu örnekte en az 16 PoE portlu, PoE bütçesi en az 510 W olan ve 4 portunda Type 3 destekleyen bir switch gerekir; ya da kameralar iki switch'e bölünür. PoE bütçesi port sayısından ayrı bir değerdir: 24 portlu bir switch bütün portlarına aynı anda en yüksek gücü veremeyebilir." },
+      { t: "p", x: "Bu örnekte en az 16 PoE portlu, PoE bütçesi en az 510 W olan ve 4 portunda Type 3 destekleyen bir switch gerekir; ya da kameralar iki switch'e bölünür. PoE bütçesi port sayısından ayrı bir değerdir: 24 portlu bir switch bütün portlarına aynı anda en yüksek gücü veremeyebilir. Bu hesabı Hesaplama Araçları bölümündeki [[/hesaplamalar/poe-yuk-butce-hesabi/|PoE Yük ve Bütçe Hesaplayıcı]] ile de yapabilirsiniz." },
       { t: "h2", x: "Mesafe: 100 metre sınırı" },
       { t: "p", x: "Bakır ağ kablosunda kanal en çok 100 metredir: 90 metre kalıcı hat ve toplam 10 metre bağlantı kablosu (ANSI/TIA-568). Daha uzaktaki kameralar için fiber hat ve kameranın yakınında bir saha switch'i kullanılır." },
       { t: "p", x: "Hattı 100 metreyi az aşan kameralarda PoE uzatıcı (extender) da kullanılabilir; ama araya yeni bir arıza noktası girer, güç kaybı artar ve uzatıcının kendi tüketimi de PoE yüküne eklenir. Uzun mesafede fiber tercih edilir." },
