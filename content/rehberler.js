@@ -5862,6 +5862,7 @@ export const guides = [
       { label: "BMS, Zayıf Akım ve Yangın Güvenliği", href: "/hizmetler/bms-zayif-akim-yangin-guvenligi/" },
       { label: "Zayıf Akım As-Built: Yangın Algılama, Anons, CCTV ve Data", href: "/dokuman-merkezi/zayif-akim-as-built/" },
       { label: "PoE Switch Seçimi: Kamera Yükü, PoE Bütçesi ve Ağ Yapısı", href: "/dokuman-merkezi/poe-switch-guc-butcesi/" },
+      { label: "Rack ve Saha Kabini: Kamera ve Ağ Altyapısında Kabin Seçimi", href: "/dokuman-merkezi/rack-ve-saha-kabini/" },
     ],
   },
   {
@@ -5938,6 +5939,8 @@ export const guides = [
       { label: "Fiber Optik Nedir? Single-mode, Multimode ve Kayıp Hesabı", href: "/dokuman-merkezi/fiber-optik-altyapi/" },
       { label: "Yapısal Kablolama: Cat6, Cat6A ve Data Altyapısı", href: "/dokuman-merkezi/yapisal-kablolama-data-altyapisi/" },
       { label: "BMS, zayıf akım ve yangın güvenliği hizmeti", href: "/hizmetler/bms-zayif-akim-yangin-guvenligi/" },
+      { label: "Rack ve Saha Kabini: Kamera ve Ağ Altyapısında Kabin Seçimi", href: "/dokuman-merkezi/rack-ve-saha-kabini/" },
+      { label: "Kamera Direği Seçimi: Direk Tipi, Rijitlik, Temel ve Topraklama", href: "/dokuman-merkezi/kamera-diregi-secimi/" },
     ],
   },
   {
@@ -6015,6 +6018,8 @@ export const guides = [
       { label: "Yapısal Kablolama: Cat6, Cat6A ve Data Altyapısı", href: "/dokuman-merkezi/yapisal-kablolama-data-altyapisi/" },
       { label: "Fiber Optik Nedir? Single-mode, Multimode ve Kayıp Hesabı", href: "/dokuman-merkezi/fiber-optik-altyapi/" },
       { label: "BMS, zayıf akım ve yangın güvenliği hizmeti", href: "/hizmetler/bms-zayif-akim-yangin-guvenligi/" },
+      { label: "Kamera Direği Seçimi: Direk Tipi, Rijitlik, Temel ve Topraklama", href: "/dokuman-merkezi/kamera-diregi-secimi/" },
+      { label: "Kamera Montaj Aparatları ve Aksesuarları: Doğru Aparat, Kutu ve Kablo Girişi", href: "/dokuman-merkezi/kamera-montaj-aparatlari/" },
     ],
   },
   {
