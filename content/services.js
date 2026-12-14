@@ -1296,6 +1296,8 @@ export const services = [
       { label: "BS 7671 Nedir? İngiliz Elektrik Yönetmeliği ve IEC 60364", href: "/dokuman-merkezi/bs-7671-iec-60364/" },
       { label: "Yurt Dışı Şantiyede Teknik Ofis: Submittal, RFI, ITP ve Method Statement", href: "/dokuman-merkezi/yurt-disi-teknik-ofis/" },
       { label: "Körfez'de MEP Tasarım Koşulları: Sıcaklık, Toz, Korozyon ve Şebeke", href: "/dokuman-merkezi/korfez-mep-tasarim-kosullari/" },
+      { label: "Yurt Dışında Kiracı Projeleri: Havalimanı ve AVM'de Kafe, Restoran ve Mağaza", href: "/dokuman-merkezi/yurt-disi-kiraci-fit-out-projeleri/" },
+      { label: "Yurt Dışı Projede Test ve Devreye Alma Kayıtları: Ön Devreye Almadan Entegre Teste", href: "/dokuman-merkezi/yurt-disi-test-devreye-alma-kayitlari/" },
       { label: "Test, Devreye Alma ve QA/QC", href: "/hizmetler/test-devreye-alma/" },
       { label: "MEP Koordinasyon ve Teknik Ofis", href: "/hizmetler/mep-koordinasyon/" },
       { label: "BMS, zayıf akım ve yangın güvenliği hizmeti", href: "/hizmetler/bms-zayif-akim-yangin-guvenligi/" },
