@@ -64,20 +64,21 @@ export const projects = [
 
   {
     slug: "emaar-square",
-    description: "Emaar Square alışveriş merkezi ve otel projesinde, uygulama ve devreye alma aşamalarında teknik sorumluluk üstlenmiş mühendislik kadromuzun deneyimi.",
+    description: "Emaar Square alışveriş merkezinde, uygulama ve devreye alma aşamalarında teknik sorumluluk üstlenmiş mühendislik kadromuzun deneyimi.",
     index: "03",
     name: "Emaar Square",
-    subtitle: "Alışveriş Merkezi ve Otel",
+    subtitle: "Alışveriş Merkezi",
     kind: "AVM & Karma Kullanım",
     role: "Uygulama ve devreye almada teknik sorumluluk",
     summary:
-      "Mühendislik kadromuz projede AVM ve otel bloklarının elektrik ve zayıf akım altyapılarının uygulama ve devreye alma süreçlerinde teknik sorumluluk üstlendi. Mühendislik kadromuz, yangın algılama, acil anons, CCTV ve kartlı geçiş sistemlerinin birbiriyle entegre çalışması için mimari ve mekanik disiplinlerle koordineli çalıştı.",
+      "Mühendislik kadromuz projenin AVM bölümünde elektrik ve zayıf akım altyapılarının uygulama ve devreye alma süreçlerinde teknik sorumluluk üstlendi. Mühendislik kadromuz, yangın algılama, acil anons, CCTV ve kartlı geçiş sistemlerinin birbiriyle entegre çalışması için mimari ve mekanik disiplinlerle koordineli çalıştı.",
     body: [
-      "Emaar Square; alışveriş merkezi, otel ve ofis bloklarını bir arada barındıran, İstanbul’un önemli karma kullanımlı yatırımlarından biridir. Mühendislik kadromuz projede AVM ve otel bloklarının elektrik ve zayıf akım altyapılarının uygulama ve devreye alma süreçlerinde teknik sorumluluk üstlendi.",
+      "Emaar Square; alışveriş merkezi, otel ve ofis bloklarını bir arada barındıran, İstanbul’un önemli karma kullanımlı yatırımlarından biridir. Mühendislik kadromuz projenin AVM bölümünde elektrik ve zayıf akım altyapılarının uygulama ve devreye alma süreçlerinde teknik sorumluluk üstlendi.",
       "Mühendislik kadromuz, yangın algılama, acil anons, CCTV ve kartlı geçiş sistemlerinin birbiriyle entegre çalışması için mimari ve mekanik disiplinlerle koordineli çalıştı.",
+      "Aynı kompleksteki Address Hotel İstanbul'da ise otelin elektrik tesisat işlerinin saha uygulamasında teknik sorumluluğu MBO olarak üstlendik.",
     ],
     scope: [
-      "AVM ve otel bloklarının elektrik altyapısında teknik sorumluluk",
+      "AVM bölümünün elektrik altyapısında teknik sorumluluk",
       "Zayıf akım sistemlerinin proje bütününe entegrasyonunun takibi",
       "Mimari ve mekanik disiplinlerle saha koordinasyonu",
       "Sistemlerin test ve devreye alma süreçlerinde teknik yönetim",
@@ -87,7 +88,7 @@ export const projects = [
       "Alçak gerilim elektrik tesisatı ve dağıtım altyapısı",
       "Yangın algılama ve acil anons sistemleri",
       "CCTV ve kartlı geçiş kontrol sistemleri",
-      "Otel ve AVM ortak alanları için zayıf akım altyapısı",
+      "AVM ortak alanları için zayıf akım altyapısı",
       "Disiplinler arası entegrasyon ve alarm senaryoları",
     ],
   },

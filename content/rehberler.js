@@ -796,7 +796,7 @@ export const guides = [
         "Yazılım yedeklerini ve parametre listelerini almadan kabul etmek",
       ] },
       { t: "p", x: "**Bizimle süreç:** Planlama, QA/QC ve ön testler, ekipman ve fonksiyon testleri, entegre testler, kabul ve teslim dosyası. Ölçümleri kendi cihazlarımızla yapıyoruz: termal kamera, enerji analizörü, izolasyon ve döngü empedansı test cihazı, kablo sertifikasyon test cihazı. Programlamayı proje bazlı entegratör yapar; testleri biz planlar ve kayda alırız. Teklif için: [[/kesif-iste/|Keşif İste]] formu." },
-      { t: "p", x: "**Deneyim:** Kurucumuz Mehmet Bilal Oktay; Emaar Square'de uygulama ve devreye almada teknik sorumlulukla görev aldı." },
+      { t: "p", x: "**Deneyim:** Kurucumuz Mehmet Bilal Oktay; Emaar Square AVM'de uygulama ve devreye almada teknik sorumlulukla görev aldı." },
       { t: "note", x: "Not: Bu belge bilgilendirme amaçlıdır; örnek değerler ve sorumluluklar varsayımdır. Nihai plan sözleşme, şartname ve üretici verisiyle yapılır. Dayanak: ASHRAE Guideline 0 (devreye alma süreci), IEC 62381 (FAT, SAT ve SIT) ve IEC 62337 (devreye alma aşamaları) ilkeleri; kontrol noktası türleri yaygın QA/QC uygulamasıdır." },
     ],
     related: [
@@ -2988,7 +2988,7 @@ export const guides = [
         "Açılışa bir hafta kala as-built hazırlamaya başlamak",
       ] },
       { t: "h2", x: "Kurucu deneyimi" },
-      { t: "p", x: "Kurucumuz Mehmet Bilal Oktay; Metropol İstanbul'da teknik ofis ve saha koordinasyonunda, Emaar Square'de uygulama ve devreye almada teknik sorumlulukla, Zorlu Center'da keşif, metraj, dizayn ve saha yönlendirmesinde görev aldı. Medine Havalimanı'nda HBMS ve mekanik otomasyon işlerinde şantiye şefi olarak, BTA için 2 döner dükkânı ile 5 kafenin elektrik işleri sorumlusu olarak görev aldı. AVM yönetimlerinin beklediği belge, test ve kabul düzenini bu deneyimle baştan kuruyoruz." },
+      { t: "p", x: "Kurucumuz Mehmet Bilal Oktay; Metropol İstanbul'da teknik ofis ve saha koordinasyonunda, Emaar Square AVM'de uygulama ve devreye almada teknik sorumlulukla, Zorlu Center'da keşif, metraj, dizayn ve saha yönlendirmesinde görev aldı. Medine Havalimanı'nda HBMS ve mekanik otomasyon işlerinde şantiye şefi olarak, BTA için 2 döner dükkânı ile 5 kafenin elektrik işleri sorumlusu olarak görev aldı. AVM yönetimlerinin beklediği belge, test ve kabul düzenini bu deneyimle baştan kuruyoruz." },
       { t: "p", x: "**Bizimle süreç:** Teslim alma tespiti, MEP projeleri, AVM onay süreci, uygulama ve koordinasyon, entegrasyon testleri ve kabul dosyası." },
       { t: "note", x: "Not: Bu belge bilgilendirme amaçlıdır; süreler örnektir. Her AVM'nin şartnamesi ve onay süreleri farklıdır." },
     ],
