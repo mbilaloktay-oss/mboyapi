@@ -4591,6 +4591,7 @@ export const guides = [
       { label: "Yurt Dışı Şantiyede Teknik Ofis: Submittal, RFI, ITP ve Method Statement", href: "/dokuman-merkezi/yurt-disi-teknik-ofis/" },
       { label: "Körfez'de MEP Tasarım Koşulları: Sıcaklık, Toz, Korozyon ve Şebeke", href: "/dokuman-merkezi/korfez-mep-tasarim-kosullari/" },
       { label: "Elektrik Panoları, Yangın Algılama ve Gazlı Söndürme Sistemleri: Bina Güvenliğinin Temeli", href: "/dokuman-merkezi/panolar-yangin-algilama-gazli-sondurme/" },
+      { label: "Yurt Dışı Projelerde Teknik Ofis, QA/QC ve Devreye Alma Desteği", href: "/hizmetler/yurt-disi-projeler/" },
     ],
   },
   {
@@ -4660,6 +4661,7 @@ export const guides = [
       { label: "NFPA, BS ve EN: Yurt Dışı Projede Hangi Standart Geçerli?", href: "/dokuman-merkezi/nfpa-bs-en-standartlari/" },
       { label: "Yurt Dışı Şantiyede Teknik Ofis: Submittal, RFI, ITP ve Method Statement", href: "/dokuman-merkezi/yurt-disi-teknik-ofis/" },
       { label: "Elektrik Panoları, Yangın Algılama ve Gazlı Söndürme Sistemleri: Bina Güvenliğinin Temeli", href: "/dokuman-merkezi/panolar-yangin-algilama-gazli-sondurme/" },
+      { label: "Yurt Dışı Projelerde Teknik Ofis, QA/QC ve Devreye Alma Desteği", href: "/hizmetler/yurt-disi-projeler/" },
       { label: "BMS, zayıf akım ve yangın güvenliği hizmeti", href: "/hizmetler/bms-zayif-akim-yangin-guvenligi/" },
     ],
   },
@@ -4716,6 +4718,7 @@ export const guides = [
       { label: "Hidrofor Seçimi: Debi, Basınç ve Tank Hesabı", href: "/dokuman-merkezi/hidrofor-secimi/" },
       { label: "Yangın Söndürme Sistemleri: Sprinkler, Yangın Dolabı, Pompa ve Gazlı Söndürme", href: "/dokuman-merkezi/yangin-sondurme-sistemleri/" },
       { label: "NFPA, BS ve EN: Yurt Dışı Projede Hangi Standart Geçerli?", href: "/dokuman-merkezi/nfpa-bs-en-standartlari/" },
+      { label: "Yurt Dışı Projelerde Teknik Ofis, QA/QC ve Devreye Alma Desteği", href: "/hizmetler/yurt-disi-projeler/" },
     ],
   },
   {
@@ -4762,6 +4765,7 @@ export const guides = [
       { label: "Topraklama, Paratoner ve UPS: Kritik Yükleri Korumanın Üç Katmanı", href: "/dokuman-merkezi/topraklama-paratoner-ups/" },
       { label: "NFPA, BS ve EN: Yurt Dışı Projede Hangi Standart Geçerli?", href: "/dokuman-merkezi/nfpa-bs-en-standartlari/" },
       { label: "Körfez'de MEP Tasarım Koşulları: Sıcaklık, Toz, Korozyon ve Şebeke", href: "/dokuman-merkezi/korfez-mep-tasarim-kosullari/" },
+      { label: "Yurt Dışı Projelerde Teknik Ofis, QA/QC ve Devreye Alma Desteği", href: "/hizmetler/yurt-disi-projeler/" },
       { label: "Elektrik Taahhüt ve Güç Sistemleri", href: "/hizmetler/elektrik-taahhut-guc-sistemleri/" },
     ],
   },
@@ -4826,6 +4830,7 @@ export const guides = [
       { label: "NFPA, BS ve EN: Yurt Dışı Projede Hangi Standart Geçerli?", href: "/dokuman-merkezi/nfpa-bs-en-standartlari/" },
       { label: "Shop-Drawing Nedir? Uygulama Projesi Sahada Neyi Değiştirir?", href: "/dokuman-merkezi/shop-drawing-uygulama-projesi-nedir/" },
       { label: "Devreye Alma (Commissioning): Bir Tesis Nasıl Kontrollü İşletmeye Alınır?", href: "/dokuman-merkezi/devreye-alma-commissioning-sureci/" },
+      { label: "Yurt Dışı Projelerde Teknik Ofis, QA/QC ve Devreye Alma Desteği", href: "/hizmetler/yurt-disi-projeler/" },
       { label: "Test, Devreye Alma ve QA/QC", href: "/hizmetler/test-devreye-alma/" },
     ],
   },
@@ -4896,6 +4901,7 @@ export const guides = [
       { label: "Topraklama, Paratoner ve UPS: Kritik Yükleri Korumanın Üç Katmanı", href: "/dokuman-merkezi/topraklama-paratoner-ups/" },
       { label: "NFPA, BS ve EN: Yurt Dışı Projede Hangi Standart Geçerli?", href: "/dokuman-merkezi/nfpa-bs-en-standartlari/" },
       { label: "BS 7671 Nedir? İngiliz Elektrik Yönetmeliği ve IEC 60364", href: "/dokuman-merkezi/bs-7671-iec-60364/" },
+      { label: "Yurt Dışı Projelerde Teknik Ofis, QA/QC ve Devreye Alma Desteği", href: "/hizmetler/yurt-disi-projeler/" },
     ],
   },
 ];

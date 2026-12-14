@@ -1235,6 +1235,73 @@ export const services = [
     },
     service: true,
   },
+
+  {
+    slug: "yurt-disi-projeler",
+    index: "16",
+    title: "Yurt Dışı Projeler",
+    pageTitle: "Yurt Dışı Projelerde Teknik Ofis, QA/QC ve Devreye Alma Desteği",
+    seoTitle: "Yurt Dışı Projeler: Teknik Ofis ve QA/QC Desteği – MBO",
+    description:
+      "Körfez ve yurt dışı projelerde Türk yüklenicilere teknik ofis, QA/QC ve devreye alma desteği: onay dosyası, ITP, test planı, as-built ve teslim dosyası.",
+    summary:
+      "Körfez ve yurt dışı projelerde Türk yüklenicilere teknik ofis, QA/QC ve devreye alma desteği: onay dosyası, ITP, test planı, as-built ve teslim dosyası.",
+    lead:
+      "Körfez'de ve diğer yurt dışı pazarlarda iş yapan Türk yüklenicilerin ve MEP alt yüklenicilerinin projelerinde teknik ofis, kalite kontrol ve devreye alma tarafını destekliyoruz. İşin büyük bölümü İstanbul'dan, proje belgeleri üzerinde yürür; kritik testler, devreye alma ve teslim için sahaya kısa süreli gidilir.",
+    blocks: [
+      { t: "h2", x: "Ne zaman çağrılırız?" },
+      { t: "ul", x: [
+        "Onay dosyaları birikmiş, danışman yorumları kapanmıyorsa",
+        "Şartname NFPA ya da BS istiyor, ekibiniz TS EN ile çalışmaya alışkınsa",
+        "Devreye alma ve teslim dosyası iş programının gerisinde kaldıysa",
+        "As-built ve işletme-bakım kılavuzları eksikse",
+        "Saha ekibiniz uygulamada, belge yükünü taşıyacak teknik ofis kapasitesi yoksa",
+        "Havalimanı, AVM ya da otelde kiracı alanı (kafe, restoran, mağaza) işiniz varsa",
+      ] },
+      { t: "h2", x: "Kapsam" },
+      { t: "table", head: ["İş", "Ne yapıyoruz"], rows: [
+        ["Şartname ve standart incelemesi", "NFPA, BS, IEC/EN ve yerel yönetmelik gereklerinin listesi; teklif ve tasarım için uyarı listesi"],
+        ["Onay dosyaları", "Malzeme onay dosyaları (uygunluk tablosuyla), uygulama çizimi paketleri, onay dosyası kayıt defteri"],
+        ["İş yöntemi ve ITP", "Method statement, muayene ve test planları, bekleme ve tanıklık noktaları"],
+        ["QA/QC", "Muayene talepleri, uygunsuzluk ve punch takibi, saha kontrol listeleri"],
+        ["Test ve devreye alma", "Test formları, devreye alma planı, nokta ve senaryo testleri, yangın matrisi testleri, kayıtlar"],
+        ["Teslim", "As-built, işletme ve bakım kılavuzları, eğitim kayıtları, teslim dosyası"],
+        ["Dil", "Onay dosyaları, method statement, ITP, test formları ve raporlar İngilizce hazırlanır"],
+      ] },
+      { t: "h2", x: "Nasıl çalışıyoruz" },
+      { t: "ol", x: [
+        "**İnceleme:** sözleşme ekleri, şartname, standart listesi ve onay süreleri okunur. Teslim: uyarı listesi ve iş planı.",
+        "**Kurulum:** belge numaralandırma, kayıt defteri, şablonlar ve haftalık rapor düzeni.",
+        "**Uzaktan üretim:** onay dosyaları, method statement, ITP ve test formları İstanbul'da hazırlanır; danışman yorumları takip edilir.",
+        "**Saha:** kritik testler, devreye alma ve otorite testlerine hazırlık için kısa süreli görev.",
+        "**Teslim:** teslim dosyası ve açık işler listesi.",
+      ] },
+      { t: "h2", x: "Sınırlarımız" },
+      { t: "p", x: "Yerel lisans, mühür ya da otorite kaydı gerektiren işler (tasarım onayı, otorite başvuruları) projenin yerel lisanslı danışmanı ve yüklenicisi üzerinden yürür; bu kayıtlar bizde yok ve dosyayı onlarla birlikte hazırlarız. Saha görevleri işe göre planlanır; sabit saha ekibi taahhüdü vermiyoruz." },
+      { t: "h2", x: "Deneyim" },
+      { t: "p", x: "Medine Havalimanı'nda HBMS ve mekanik otomasyon işlerinde şantiye şefi olarak, BTA için 2 döner dükkânı ile 5 kafenin elektrik işleri sorumlusu olarak, Emaar Square AVM'de uygulama ve devreye almada teknik sorumlulukla görev almış mühendislik kadromuz, onay dosyası, test ve teslim düzenini sahadan bilir. Address Hotel İstanbul'da ise otelin elektrik tesisat işlerinin saha uygulamasında teknik sorumluluğu MBO olarak üstlendik." },
+    ],
+    faq: [
+      { q: "Sahaya ekip gönderiyor musunuz?", a: "Test, devreye alma ve kritik kontroller için kısa süreli görev alıyoruz; süre ve kişi sayısı işe göre planlanır." },
+      { q: "Otorite başvurusunu siz mi yapıyorsunuz?", a: "Hayır. Başvuru projenin yerel lisanslı danışmanı ya da yüklenicisi üzerinden yapılır; dosyayı birlikte hazırlarız." },
+      { q: "Hangi standartlarla çalışıyorsunuz?", a: "Proje şartnamesinde yazanla: NFPA, BS, IEC/EN ve yerel yönetmelik. Baskıyı şartnameden teyit ederiz." },
+      { q: "Dubai'de şirketiniz var mı?", a: "Hayır. İstanbul'dan çalışıyoruz; saha görevleri işe göre planlanır." },
+    ],
+    quote: "Yurt Dışı Projeler",
+    quoteHeading: "Yurt dışı projeniz için bilgi ve teklif",
+    related: [
+      { label: "NFPA, BS ve EN: Yurt Dışı Projede Hangi Standart Geçerli?", href: "/dokuman-merkezi/nfpa-bs-en-standartlari/" },
+      { label: "Yangın Algılama: NFPA 72 ile BS 5839-1 Karşılaştırması", href: "/dokuman-merkezi/nfpa-72-bs-5839-karsilastirma/" },
+      { label: "Sprinkler ve Yangın Pompası: NFPA 13 ve NFPA 20 ile EN 12845", href: "/dokuman-merkezi/nfpa-13-20-en-12845/" },
+      { label: "BS 7671 Nedir? İngiliz Elektrik Yönetmeliği ve IEC 60364", href: "/dokuman-merkezi/bs-7671-iec-60364/" },
+      { label: "Yurt Dışı Şantiyede Teknik Ofis: Submittal, RFI, ITP ve Method Statement", href: "/dokuman-merkezi/yurt-disi-teknik-ofis/" },
+      { label: "Körfez'de MEP Tasarım Koşulları: Sıcaklık, Toz, Korozyon ve Şebeke", href: "/dokuman-merkezi/korfez-mep-tasarim-kosullari/" },
+      { label: "Test, Devreye Alma ve QA/QC", href: "/hizmetler/test-devreye-alma/" },
+      { label: "MEP Koordinasyon ve Teknik Ofis", href: "/hizmetler/mep-koordinasyon/" },
+      { label: "BMS, zayıf akım ve yangın güvenliği hizmeti", href: "/hizmetler/bms-zayif-akim-yangin-guvenligi/" },
+    ],
+    service: true,
+  },
 ];
 
 // /hizmetler sayfasındaki 5 grup (EK 9). Grup ve kart sırası buradaki gibidir.
@@ -1243,7 +1310,7 @@ export const serviceGroups = [
     id: "proje-ve-koordinasyon",
     title: "Proje ve Koordinasyon",
     text: "Ruhsattan uygulama projesine, koordinasyondan mevcut durum tespitine.",
-    slugs: ["proje-tasarimi-muhendislik", "ruhsat-projeleri", "mep-koordinasyon", "as-built-projeleri"],
+    slugs: ["proje-tasarimi-muhendislik", "ruhsat-projeleri", "mep-koordinasyon", "as-built-projeleri", "yurt-disi-projeler"],
   },
   {
     id: "taahhut-ve-uygulama",
