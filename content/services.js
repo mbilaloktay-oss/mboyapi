@@ -621,13 +621,14 @@ export const services = [
     lead:
       "Cadde mağazaları, restoran ve kafeler için elektrik ve mekanik proje ve uygulama. AVM içindeki mağazalar için: AVM Mağaza Projeleri.",
     blocks: [
-      { t: "p", x: "Bir mağazanın ya da restoranın tesisatı, iç mimari tasarımın görünmeyen yarısıdır: aydınlatma, priz ve cihaz noktaları, klima ve egzoz yerleşimle birlikte planlanmazsa değişiklik sahaya ve açılış takvimine yansır. İç mimari projeye ve cihaz listesine göre elektrik ve mekanik projeyi hazırlıyor, uygulamayı yönetiyor, sistemleri test edip kayıtlarıyla teslim ediyoruz. Elektrik ve mekanik tarafta tasarımdan devreye almaya tek muhatap oluruz ve işi açılış takvimine göre planlıyoruz. Dekorasyon ve mobilya işveren ya da iç mimarın yüklenicisindedir; biz onlarla koordinasyonu yürütürüz." },
+      { t: "p", x: "Bir mağazanın ya da restoranın tesisatı, iç mimari tasarımın görünmeyen yarısıdır: aydınlatma, priz ve cihaz noktaları, klima ve egzoz yerleşimle birlikte planlanmazsa değişiklik sahaya ve açılış takvimine yansır. İç mimari projeye ve cihaz listesine göre elektrik ve mekanik projeyi hazırlıyor, uygulamayı yönetiyor, sistemleri test edip kayıtlarıyla teslim ediyoruz. Elektrik ve mekanik tarafta tasarımdan devreye almaya tek muhatap oluruz ve işi açılış takvimine göre planlıyoruz. Teknik tarafı ağır işlerde (mutfak egzozu, havalandırma, yoğun elektrik yükü) ana yüklenici olarak işi tek elden yürütebilir, ince işleri (dekorasyon, mobilya) mimar iş ortaklarımızla birlikte sağlarız; kendi iç mimarınız ve yükleniciniz varsa onlarla koordinasyonu yürütürüz." },
       { t: "h2", x: "Ne zaman çağrılırız?" },
       { t: "ul", x: [
         "Yeni bir mağaza, restoran ya da kafe için mekân kiraladıysanız ve elektrik ve mekanik işler projelendirilip uygulanacaksa",
         "Kiralamadan önce mekânın bağlantı gücünü, klima ve egzoz imkânlarını kontrol ettirmek istiyorsanız",
         "Mevcut mekânınızı yeni bir konsepte göre yeniliyor ve tesisatı yeni yerleşime uyarlamanız gerekiyorsa",
         "İç mimarınız ve dekorasyon yüklenicinizle çalışırken elektrik ve mekanik tarafta tek muhatap istiyorsanız",
+        "Teknik tarafı ağır bir kafe, restoran ya da mağaza işini ince işler dahil tek ana yükleniciye vermek istiyorsanız",
       ] },
       { t: "h2", x: "Kapsam" },
       { t: "table", head: ["Başlık", "Kapsam"], rows: [
@@ -644,7 +645,7 @@ export const services = [
       { t: "h2", x: "İş bölümü: kim ne yapar" },
       { t: "table", head: ["İş", "Kimde", "Bizim rolümüz"], rows: [
         ["Mimari ve iç mimari proje", "İç mimar", "Armatür, priz, menfez ve cihaz noktalarını projeyle birlikte netleştiririz"],
-        ["Dekorasyon, mobilya ve ince işler", "İşveren ya da iç mimarın yüklenicisi", "İş sırasını ve tesisat noktalarını onlarla koordine ederiz"],
+        ["Dekorasyon, mobilya ve ince işler", "İşverenin tercihine göre: iç mimarın yüklenicisi ya da MBO üzerinden mimar iş ortaklarımız", "Ana yüklenici olduğumuz işlerde ince işleri mimar iş ortaklarımızla sağlar, iş sırasını tek programda yönetiriz"],
         ["Elektrik ve mekanik proje ve uygulama", "MBO Yapı Sistem", "Proje, uygulama yönetimi, test ve devreye alma"],
         ["Mutfak yerleşimi ve cihaz listesi", "Mutfak tasarımcısı ya da işveren", "Cihaz listesine göre güç, su, gider ve egzoz bağlantıları"],
         ["Davlumbaz ve ekoloji ünitesinin üretimi ve kurulumu", "Uzman imalatçı", "Projelendirme, entegrasyon ve testler"],
@@ -678,7 +679,6 @@ export const services = [
       ] },
       { t: "h2", x: "Kapsam dışı" },
       { t: "ul", x: [
-        "Dekorasyon, mobilya ve ince işlerin imalatı ve uygulaması",
         "Mimari, iç mimari ve mutfak ekipman tasarımı",
         "Davlumbaz ve ekoloji ünitesinin üretimi ve kurulumu (uzman imalatçıda)",
         "Doğalgaz iç tesisatı (dağıtım şirketinin yetkilendirdiği firmalarca yapılır); cihaz bağlantısını ve gaz kesme entegrasyonunu koordine ederiz",
@@ -686,10 +686,10 @@ export const services = [
       ] },
       { t: "h2", x: "Deneyim" },
       { t: "p", x: "Mühendislik kadromuz, Medine Havalimanı'nda BTA için 2 döner dükkânı ve 5 kafenin elektrik işleri sorumlusu olarak görev aldı." },
-      { t: "p", x: "MBO'nun kendi işleri arasında restoran ve kafe ile mağaza ve perakende fit-out projeleri var; müşteri adlarını izin olmadan paylaşmıyoruz. Bu işlerdeki ilkemiz, yerleşimi ve cihaz listesini proje başında netleştirmektir: sonradan eklenen tek bir cihaz pano gücünü ve hat düzenini değiştirebilir." },
+      { t: "p", x: "MBO'nun kendi işleri arasında Big Chefs ve The House Cafe restoran-kafe projelerinin elektrik ve mekanik işleri ile mağaza ve perakende fit-out projeleri var. Bu işlerdeki ilkemiz, yerleşimi ve cihaz listesini proje başında netleştirmektir: sonradan eklenen tek bir cihaz pano gücünü ve hat düzenini değiştirebilir." },
     ],
     faq: [
-      { q: "Dekorasyon ve mobilyayı da yapıyor musunuz?", a: "Hayır. Dekorasyon, mobilya ve ince işler işveren ya da iç mimarın yüklenicisindedir. Biz tesisat noktalarını ve iş sırasını onlarla koordine eder, elektrik ve mekanik tarafı yürütürüz." },
+      { q: "Dekorasyon ve mobilyayı da yapıyor musunuz?", a: "Teknik tarafı ağır işlerde (mutfak egzozu, havalandırma, yoğun elektrik yükü) ana yüklenici olarak ince işleri de üstlenebiliriz: dekorasyon ve mobilya mimar iş ortaklarımızca yapılır, iş programını ve koordinasyonu biz yönetiriz. Kendi iç mimarınız ve yükleniciniz varsa onlarla koordineli çalışırız." },
       { q: "Restoranımızın mutfağı da kapsamda mı?", a: "Evet. Mutfak cihazlarının elektrik ve mekanik bağlantıları, mutfak egzozu ve ekoloji ünitesi entegrasyonu kapsamdadır. Davlumbaz ve ekoloji ünitesi uzman imalatçılarca üretilir ve kurulur; projelendirme, entegrasyon ve testleri biz yönetiriz. Mutfak ağırlıklı projelerin ayrıntısı Endüstriyel Mutfak Projeleri sayfasındadır." },
       { q: "Açılış tarihimize yetişir mi?", a: "İş programını açılış tarihine göre geriye doğru kurarız. Süre mekânın durumuna, onaylara ve cihaz teslimlerine bağlıdır; keşiften sonra teklifte birlikte netleşir." },
       { q: "Devraldığımız mekânın tesisatını kullanabilir miyiz?", a: "Keşifte mevcut pano, hatlar ve mekanik tesisat incelenir; ölçümle kullanılabilecek kısımlar yenilenmesi gerekenlerden ayrılır. Kayıt yoksa önce mevcut durum tespiti öneririz." },
