@@ -6326,6 +6326,8 @@ export const guides = [
       { label: "Sirkülasyon Pompası Seçimi: Debi ve Basma Yüksekliği", href: "/dokuman-merkezi/sirkulasyon-pompasi-secimi/" },
       { label: "Genleşme Tankı Seçimi ve Hesabı", href: "/dokuman-merkezi/genlesme-tanki-secimi/" },
       { label: "Test, Devreye Alma ve QA/QC", href: "/hizmetler/test-devreye-alma/" },
+      { label: "Paralel Pompalarda Kademe Mantığı: Devir, Debi ve Basınç", href: "/dokuman-merkezi/paralel-pompa-kademe-mantigi/" },
+      { label: "Sirkülasyon Pompa Grubu: Asıl-Yedek Düzeni, Ekipman ve Kontrol", href: "/dokuman-merkezi/sirkulasyon-pompa-grubu-asil-yedek/" },
     ],
   },
   {
