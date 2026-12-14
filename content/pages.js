@@ -32,7 +32,7 @@ export const home = {
   team: [
     "Metropol İstanbul: teknik ofis ve saha koordinasyonu",
     "Zorlu Center: keşif, metraj, dizayn ve saha yönlendirmesi",
-    "Emaar Square: uygulama ve devreye almada teknik sorumluluk",
+    "Emaar Square AVM: uygulama ve devreye almada teknik sorumluluk",
     "Medine Havalimanı: şantiye şefi",
   ],
   projectsLink: "Tüm projeler ve rollerimiz",
