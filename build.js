@@ -119,8 +119,7 @@ function buildHome() {
       <div class="grid-services">
         ${hubSystems
           .map(
-            (s) => `<a class="svc${s.hub ? " svc--wide" : ""}" href="/sistemler/${s.slug}/">
-          <span class="svc__num">${esc(s.index)}</span>
+            (s) => `<a class="svc${s.hub ? " svc--wide" : ""}" href="/sistemler/${s.slug}/" data-no="${esc(s.index)}">
           <span class="svc__title">${esc(s.title)}</span>
           <span class="svc__text">${esc(s.summary)}</span>
           <span class="svc__more">Paketi incele →</span>
@@ -269,8 +268,7 @@ function buildServices() {
         ${g.slugs
           .map((slug) => services.find((s) => s.slug === slug))
           .map(
-            (s) => `<a class="svc" href="/hizmetler/${s.slug}/">
-          <span class="svc__num">${esc(s.index)}</span>
+            (s) => `<a class="svc" href="/hizmetler/${s.slug}/" data-no="${esc(s.index)}">
           <span class="svc__title">${esc(s.title)}</span>
           <span class="svc__text">${esc(s.summary)}</span>
           <span class="svc__more">Detaylı bilgi →</span>
@@ -304,7 +302,7 @@ function buildServices() {
     const sbody = `
   <section class="pagehead">
     <div class="wrap">
-      <span class="label">Hizmet ${esc(s.index)} — ${esc(s.title)}</span>
+      <span class="label">Hizmet — ${esc(s.title)}</span>
       <h1>${esc(s.pageTitle)}</h1>
       ${s.subtitle ? `<p class="lead">${esc(s.subtitle)}</p>` : ""}
     </div>
@@ -436,8 +434,7 @@ function buildServices() {
       <div class="grid-services">
         ${others
           .map(
-            (o) => `<a class="svc" href="/hizmetler/${o.slug}/">
-          <span class="svc__num">${esc(o.index)}</span>
+            (o) => `<a class="svc" href="/hizmetler/${o.slug}/" data-no="${esc(o.index)}">
           <span class="svc__title">${esc(o.title)}</span>
           <span class="svc__text">${esc(o.summary)}</span>
           <span class="svc__more">Detaylı bilgi →</span>
@@ -484,8 +481,7 @@ function buildSystems() {
   const cards = (list) =>
     list
       .map(
-        (s) => `<a class="svc${s.hub ? " svc--wide" : ""}" href="/sistemler/${s.slug}/">
-          <span class="svc__num">${esc(s.index)}</span>
+        (s) => `<a class="svc${s.hub ? " svc--wide" : ""}" href="/sistemler/${s.slug}/" data-no="${esc(s.index)}">
           <span class="svc__title">${esc(s.title)}</span>
           <span class="svc__text">${esc(s.description)}</span>
           <span class="svc__more">Paketi incele →</span>
@@ -579,7 +575,7 @@ function buildSystems() {
     const body = `
   <section class="pagehead">
     <div class="wrap">
-      <span class="label">Sistem Çözümleri ${esc(s.index)} — ${esc(s.title)}</span>
+      <span class="label">Sistem Çözümleri — ${esc(s.title)}</span>
       <h1>${esc(s.pageTitle)}</h1>
     </div>
   </section>
@@ -1348,8 +1344,7 @@ function buildDocuments() {
         ${c.nos
           .map((n) => guides.find((g) => g.no === n))
           .map(
-            (g) => `<a class="index__row" href="/dokuman-merkezi/${g.slug}/">
-          <span class="index__num">${String(g.no).padStart(2, "0")}</span>
+            (g) => `<a class="index__row" href="/dokuman-merkezi/${g.slug}/" data-no="${String(g.no).padStart(2, "0")}">
           <span class="index__name">${esc(g.title)}<span class="index__sub">${esc(g.description)}</span></span>
           <span class="index__arrow">→</span>
         </a>`
@@ -1466,7 +1461,7 @@ function buildGuides() {
     const body = `
   <section class="pagehead">
     <div class="wrap">
-      <span class="label">Rehber ${String(g.no).padStart(2, "0")} — ${esc(g.category)}</span>
+      <span class="label">Rehber — ${esc(g.category)}</span>
       <h1>${esc(g.title)}</h1>
       <p class="lead">${rich(g.lead)}</p>
       <p class="byline">Yazar: <strong>${esc(guideAuthor)}</strong></p>
