@@ -6328,6 +6328,8 @@ export const guides = [
       { label: "Test, Devreye Alma ve QA/QC", href: "/hizmetler/test-devreye-alma/" },
       { label: "Paralel Pompalarda Kademe Mantığı: Devir, Debi ve Basınç", href: "/dokuman-merkezi/paralel-pompa-kademe-mantigi/" },
       { label: "Sirkülasyon Pompa Grubu: Asıl-Yedek Düzeni, Ekipman ve Kontrol", href: "/dokuman-merkezi/sirkulasyon-pompa-grubu-asil-yedek/" },
+      { label: "Primer-Sekonder ve Değişken Primer: Soğuk Su Pompa Düzenleri", href: "/dokuman-merkezi/primer-sekonder-pompa-sistemleri/" },
+      { label: "Pompa Enerji Verimliliği: Devir Kontrolü, Set Değeri ve Ölçüm", href: "/dokuman-merkezi/pompa-enerji-verimliligi/" },
     ],
   },
   {
@@ -6476,6 +6478,7 @@ export const guides = [
       { label: "Sirkülasyon Pompası Seçimi: Debi ve Basma Yüksekliği", href: "/dokuman-merkezi/sirkulasyon-pompasi-secimi/" },
       { label: "Motorlu Vana Seçimi: Kvs ve Vana Otoritesi", href: "/dokuman-merkezi/motorlu-vana-secimi/" },
       { label: "Test, Devreye Alma ve QA/QC", href: "/hizmetler/test-devreye-alma/" },
+      { label: "Hidrofor Grubu İşletmesi: Basınç Ayarı, Basınç Tankı ve Kuru Çalışma Koruması", href: "/dokuman-merkezi/hidrofor-grubu-isletmesi/" },
     ],
   },
   {
@@ -6569,6 +6572,7 @@ export const guides = [
       { label: "Pompa Grup Panosu: Frekans Konvertörü, Bypass, Yerel Kontrol ve BMS", href: "/dokuman-merkezi/pompa-grup-panosu/" },
       { label: "Sirkülasyon Pompası Seçimi: Debi ve Basma Yüksekliği", href: "/dokuman-merkezi/sirkulasyon-pompasi-secimi/" },
       { label: "Genleşme Tankı Seçimi ve Hesabı", href: "/dokuman-merkezi/genlesme-tanki-secimi/" },
+      { label: "Kapalı Devrede Basınçlandırma ve Hava: Bağlantı Noktası, Basınç ve Hava Ayırma", href: "/dokuman-merkezi/kapali-devre-basinclandirma-hava/" },
     ],
   },
   {
@@ -6664,6 +6668,8 @@ export const guides = [
       { label: "Paralel Pompalarda Kademe Mantığı: Devir, Debi ve Basınç", href: "/dokuman-merkezi/paralel-pompa-kademe-mantigi/" },
       { label: "Fark Basınç Sensörü: Pompa Kontrolünde Doğru Yer ve Montaj", href: "/dokuman-merkezi/fark-basinc-sensoru-pompa-kontrolu/" },
       { label: "Pano Çözümleri", href: "/sistemler/pano-cozumleri/" },
+      { label: "Pompa Sistemi Devreye Alma ve Arıza Teşhis Listesi", href: "/dokuman-merkezi/pompa-devreye-alma-ariza-teshis/" },
+      { label: "Drenaj ve Atık Su Dalgıç Pompa Grupları: Kuyu, Seviye Kontrolü ve Alarm", href: "/dokuman-merkezi/drenaj-dalgic-pompa-grubu/" },
     ],
   },
   {
@@ -6744,6 +6750,7 @@ export const guides = [
       { label: "Fark Basınç Sensörü: Pompa Kontrolünde Doğru Yer ve Montaj", href: "/dokuman-merkezi/fark-basinc-sensoru-pompa-kontrolu/" },
       { label: "Paralel Pompalarda Kademe Mantığı: Devir, Debi ve Basınç", href: "/dokuman-merkezi/paralel-pompa-kademe-mantigi/" },
       { label: "Mekanik Tesisat ve HVAC", href: "/hizmetler/mekanik-hvac-sistemleri/" },
+      { label: "Pompa Enerji Verimliliği: Devir Kontrolü, Set Değeri ve Ölçüm", href: "/dokuman-merkezi/pompa-enerji-verimliligi/" },
     ],
   },
   {
@@ -6817,6 +6824,7 @@ export const guides = [
       { label: "Kollektör ve Denge Kabı Boyutlandırma", href: "/dokuman-merkezi/kollektor-ve-denge-kabi/" },
       { label: "Sirkülasyon Pompa Grubu: Asıl-Yedek Düzeni, Ekipman ve Kontrol", href: "/dokuman-merkezi/sirkulasyon-pompa-grubu-asil-yedek/" },
       { label: "Mekanik Tesisat ve HVAC", href: "/hizmetler/mekanik-hvac-sistemleri/" },
+      { label: "Pompa Sistemi Devreye Alma ve Arıza Teşhis Listesi", href: "/dokuman-merkezi/pompa-devreye-alma-ariza-teshis/" },
     ],
   },
   {
@@ -6985,6 +6993,7 @@ export const guides = [
       { label: "Pompa Grup Panosu: Frekans Konvertörü, Bypass, Yerel Kontrol ve BMS", href: "/dokuman-merkezi/pompa-grup-panosu/" },
       { label: "Kapalı Devrede Basınçlandırma ve Hava: Bağlantı Noktası, Basınç ve Hava Ayırma", href: "/dokuman-merkezi/kapali-devre-basinclandirma-hava/" },
       { label: "Test, Devreye Alma ve QA/QC", href: "/hizmetler/test-devreye-alma/" },
+      { label: "Drenaj ve Atık Su Dalgıç Pompa Grupları: Kuyu, Seviye Kontrolü ve Alarm", href: "/dokuman-merkezi/drenaj-dalgic-pompa-grubu/" },
     ],
   },
   {
